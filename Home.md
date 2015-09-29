@@ -16,8 +16,8 @@
 3. Add the new MIDI2LR plugin by going to File>Plugin-Manager>Add and navigating to and selecting the MIDI2LR.lrplugin folder
 
 
-# Known Issues
-1. Motorized faders stop working after upgrading MIDI2LR. Restarting LR or rebooting the computer should fix this. This appears to be a LR issue.
+# FAQ/Known Issues
+1. Motorized faders stop working after upgrading MIDI2LR. Closing the MIDI2LR app then restarting LR or rebooting the computer should fix this. This appears to be a LR issue.
 2. Motorized faders move slightly when new picture selected. This appears to be due to rounding error in current version. Planning to change handling of MIDI:LR parameter conversion to address this.
 
 # Project Plan: Next Steps
