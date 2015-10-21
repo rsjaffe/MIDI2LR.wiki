@@ -1,3 +1,8 @@
+## Version 0.4.2
+*Significant increase in number of resets
+*Added new commands
+*Added increment/decrement last parameter
+
 ## Version 0.4.1
 *Added individual parameter reset buttons
 *Parameter updates are stored, and sent to MIDI controllers when switching profiles
