@@ -1,4 +1,4 @@
-The two tables below list the commands currently active in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus.
+The two tables below list the commands currently active in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
 
 | HSL / Color / B&W |    |
 | ----------- | ------------ |
@@ -38,35 +38,35 @@ The two tables below list the commands currently active in MIDI2LR for the **HSL
 
 | Reset HSL / Color / B&W |    |
 | ------ | ------------ |
-|Reset Saturation Adjustment Red|  Reset to default. |
-|Reset Saturation Adjustment Orange| Reset to default.  |
-|Reset Saturation Adjustment Yellow|  Reset to default. |
-|Reset Saturation Adjustment Green|  Reset to default. |
-|Reset Saturation Adjustment Aqua| Reset to default.  |
-|Reset Saturation Adjustment Blue| Reset to default.  |
-|Reset Saturation Adjustment Purple| Reset to default.  |
-|Reset Saturation Adjustment Magenta| Reset to default.  |
-|Reset Hue Adjustment Red|  Reset to default. |
-|Reset Hue Adjustment Orange| Reset to default.  |
-|Reset Hue Adjustment Yellow| Reset to default.  |
-|Reset Hue Adjustment Green| Reset to default.  |
-|Reset Hue Adjustment Aqua|  Reset to default. |
-|Reset Hue Adjustment Blue|  Reset to default. |
-|Reset Hue Adjustment Purple| Reset to default.  |
-|Reset Hue Adjustment Magenta| Reset to default.  |
-|Reset Luminance Adjustment Red| Reset to default.  |
-|Reset Luminance Adjustment Orange| Reset to default.  |
-|Reset Luminance Adjustment Yellow|  Reset to default. |
-|Reset Luminance Adjustment Green| Reset to default.  |
-|Reset Luminance Adjustment Aqua|  Reset to default. |
-|Reset Luminance Adjustment Blue| Reset to default.  |
-|Reset Luminance Adjustment Purple| Reset to default.  |
-|Reset Luminance Adjustment Magenta| Reset to default.  |
-|Reset Gray Mixer Red|  Reset to default. |
-|Reset Gray Mixer Orange| Reset to default.  |
-|Reset Gray Mixer Yellow| Reset to default.  |
-|Reset Gray Mixer Green| Reset to default.  |
-|Reset Gray Mixer Aqua|  Reset to default. |
-|Reset Gray Mixer Blue| Reset to default.  |
-|Reset Gray Mixer Purple| Reset to default.  |
-|Reset Gray Mixer Magenta|  Reset to default. |
+|Reset Saturation Adjustment Red|  Reset to default. *button* |
+|Reset Saturation Adjustment Orange| Reset to default. *button*  |
+|Reset Saturation Adjustment Yellow|  Reset to default. *button* |
+|Reset Saturation Adjustment Green|  Reset to default. *button* |
+|Reset Saturation Adjustment Aqua| Reset to default. *button*  |
+|Reset Saturation Adjustment Blue| Reset to default. *button*  |
+|Reset Saturation Adjustment Purple| Reset to default. *button*  |
+|Reset Saturation Adjustment Magenta| Reset to default. *button*  |
+|Reset Hue Adjustment Red|  Reset to default. *button* |
+|Reset Hue Adjustment Orange| Reset to default. *button*  |
+|Reset Hue Adjustment Yellow| Reset to default. *button*  |
+|Reset Hue Adjustment Green| Reset to default. *button*  |
+|Reset Hue Adjustment Aqua|  Reset to default. *button* |
+|Reset Hue Adjustment Blue|  Reset to default. *button* |
+|Reset Hue Adjustment Purple| Reset to default. *button*  |
+|Reset Hue Adjustment Magenta| Reset to default. *button*  |
+|Reset Luminance Adjustment Red| Reset to default. *button*  |
+|Reset Luminance Adjustment Orange| Reset to default. *button*  |
+|Reset Luminance Adjustment Yellow|  Reset to default. *button* |
+|Reset Luminance Adjustment Green| Reset to default. *button*  |
+|Reset Luminance Adjustment Aqua|  Reset to default. *button* |
+|Reset Luminance Adjustment Blue| Reset to default. *button*  |
+|Reset Luminance Adjustment Purple| Reset to default. *button*  |
+|Reset Luminance Adjustment Magenta| Reset to default. *button*  |
+|Reset Gray Mixer Red|  Reset to default. *button* |
+|Reset Gray Mixer Orange| Reset to default. *button*  |
+|Reset Gray Mixer Yellow| Reset to default. *button*  |
+|Reset Gray Mixer Green| Reset to default. *button*  |
+|Reset Gray Mixer Aqua|  Reset to default. *button* |
+|Reset Gray Mixer Blue| Reset to default. *button*  |
+|Reset Gray Mixer Purple| Reset to default. *button*  |
+|Reset Gray Mixer Magenta|  Reset to default. *button* |
