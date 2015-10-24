@@ -1,0 +1,26 @@
+The table below lists the commands currently active in MIDI2LR for the **Basic Controls** submenu, along with the menu item the command can be found under.
+
+| Basic | |
+| ----- | -------|
+| Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors.   |
+| Tint |  Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta.  |
+| Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness.   |
+| Contrast |  Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast.  |
+| Highlights |  Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.  |
+| Shadows |  Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.  |
+| Whites |  Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping  |
+| Blacks |  Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights.  |
+| Clarity |  Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater.   |
+| Vibrance |  Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated.  |
+| Saturation |  Adjusts the saturation of all image colors equally from –100 (monochrome) to +100 (double the saturation).  |
+| Reset Temperature | Reset to default.   |
+| Reset Tint |  Reset to default.  |
+| Reset Exposure | Reset to default.   |
+| Reset Contrast |  Reset to default.  |
+| Reset Highlights | Reset to default.   |
+| Reset Shadows | Reset to default.   |
+| Reset Whites | Reset to default.   |
+| Reset Blacks | Reset to default.   |
+| Reset Clarity | Reset to default.   |
+| Reset Vibrance |  Reset to default.  |
+| Reset Saturation |  Reset to default.  |
