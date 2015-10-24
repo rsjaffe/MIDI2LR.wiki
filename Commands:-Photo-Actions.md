@@ -2,27 +2,27 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 
 | Photo Actions |    |
 | --------- | --------- |
-| Pick |   |
-| Reject |   |
-| Next Photo |   |
-| Previous Photo |   |
-| Remove Flag |   |
-| Increase Rating |   |
-| Decrease Rating |   |
-| Set Rating To 0 |   |
-| Set Rating To 1 |   |
-| Set Rating To 2 |   |
-| Set Rating To 3 |   |
-| Set Rating To 4 |   |
-| Set Rating To 5 |   |
-| Toggle Blue Label |   |
-| Toggle Green Label |   |
-| Toggle Red Label |   |
-| Toggle Purple Label |   |
-| Toggle Yellow Label |   |
+| Pick | *button*  |
+| Reject | *button*  |
+| Next Photo | *button*  |
+| Previous Photo | *button*  |
+| Remove Flag | *button*  |
+| Increase Rating | *button*  |
+| Decrease Rating | *button*  |
+| Set Rating To 0 | *button*  |
+| Set Rating To 1 |  *button* |
+| Set Rating To 2 | *button*  |
+| Set Rating To 3 | *button*  |
+| Set Rating To 4 | *button*  |
+| Set Rating To 5 | *button*  |
+| Toggle Blue Label |  *button* |
+| Toggle Green Label | *button*  |
+| Toggle Red Label | *button*  |
+| Toggle Purple Label | *button*  |
+| Toggle Yellow Label | *button*  |
 | Reset All Develop Adjustments |  Reset to defaults. *button* |
 | Reset Last Develop Parameter | Reset to default. *button*  |
-| Increment Last Develop Parameter |   |
-| Decrement Last Develop Parameter |   |
-| Undo |   |
-| Redo |   |
+| Increment Last Develop Parameter |  *button* |
+| Decrement Last Develop Parameter |  *button* |
+| Undo | *button*  |
+| Redo | *button*  |
