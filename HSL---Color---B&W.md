@@ -1,4 +1,4 @@
-The two tables below list the commands currently active in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
+The two tables below list the commands currently available in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
 
 | HSL / Color / B&W |    |
 | ----------- | ------------ |
