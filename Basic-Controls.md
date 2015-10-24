@@ -1,4 +1,4 @@
-The table below lists the commands currently active in MIDI2LR for the **Basic Controls** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
+The table below lists the commands currently available in MIDI2LR for the **Basic Controls** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
 
 | Basic | |
 | ----- | -------|
