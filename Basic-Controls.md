@@ -1,4 +1,4 @@
-The table below lists the commands currently active in MIDI2LR for the **Basic Controls** submenu.
+The table below lists the commands currently active in MIDI2LR for the **Basic Controls** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
 
 | Basic | |
 | ----- | -------|
@@ -13,14 +13,16 @@ The table below lists the commands currently active in MIDI2LR for the **Basic C
 | Clarity |  Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater.   |
 | Vibrance |  Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated.  |
 | Saturation |  Adjusts the saturation of all image colors equally from –100 (monochrome) to +100 (double the saturation).  |
-| Reset Temperature | Reset to default.   |
-| Reset Tint |  Reset to default.  |
-| Reset Exposure | Reset to default.   |
-| Reset Contrast |  Reset to default.  |
-| Reset Highlights | Reset to default.   |
-| Reset Shadows | Reset to default.   |
-| Reset Whites | Reset to default.   |
-| Reset Blacks | Reset to default.   |
-| Reset Clarity | Reset to default.   |
-| Reset Vibrance |  Reset to default.  |
-| Reset Saturation |  Reset to default.  |
+| Reset Temperature | Reset to default. *button*   |
+| Reset Tint |  Reset to default. *button*  |
+| Reset Exposure | Reset to default. *button*   |
+| Reset Contrast |  Reset to default. *button*  |
+| Reset Highlights | Reset to default. *button*   |
+| Reset Shadows | Reset to default. *button*   |
+| Reset Whites | Reset to default. *button*   |
+| Reset Blacks | Reset to default. *button*   |
+| Reset Clarity | Reset to default. *button*   |
+| Reset Vibrance |  Reset to default. *button*  |
+| Reset Saturation |  Reset to default. *button*  |
+
+
