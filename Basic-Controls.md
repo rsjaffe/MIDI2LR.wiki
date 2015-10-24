@@ -1,4 +1,4 @@
-The table below lists the commands currently active in MIDI2LR for the **Basic Controls** submenu, along with the menu item the command can be found under.
+The table below lists the commands currently active in MIDI2LR for the **Basic Controls** submenu.
 
 | Basic | |
 | ----- | -------|
