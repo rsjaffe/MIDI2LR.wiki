@@ -17,7 +17,7 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Perspective Rotate |  |
 | Perspective Scale |  |
 | Perspective Aspect |  |
-| Perspective Upright | |
+| Perspective Upright | Cycles through the upright modes: auto, level, vertical, full and off. |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* |
 | Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* |
