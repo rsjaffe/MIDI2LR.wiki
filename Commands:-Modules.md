@@ -4,10 +4,10 @@ Available *after* version 0.4.2.
 
 | Modules |    |
 | --------- | --------- |
-| Library |  *button* |
-| Develop | *button*  |
-| Map |  *button* |
-| Book |  *button* |
-| Slideshow | *button*  |
-| Print | *button*  |
-| Web | *button*  |
+| Library | Switch to Library module. *button* |
+| Develop | Switch to Develop module. *button*  |
+| Map |  Switch to Map module. *button* |
+| Book |  Switch to Book module. *button* |
+| Slideshow | Switch to Slideshow module. *button*  |
+| Print | Switch to Print module. *button*  |
+| Web | Switch to Web module. *button*  |
