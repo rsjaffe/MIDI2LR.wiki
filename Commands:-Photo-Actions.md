@@ -6,6 +6,7 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 | Reject | *button*  |
 | Next Photo | *button*  |
 | Previous Photo | *button*  |
+| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* (available versions after 0.4.2)|
 | Remove Flag | *button*  |
 | Increase Rating | *button*  |
 | Decrease Rating | *button*  |
