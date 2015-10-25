@@ -21,8 +21,8 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 | Toggle Purple Label | *button*  |
 | Toggle Yellow Label | *button*  |
 | Reset All Develop Adjustments |  Reset to defaults. *button* |
-| Reset Last Develop Parameter | Reset to default. *button*  |
-| Increment Last Develop Parameter |  *button* |
-| Decrement Last Develop Parameter |  *button* |
+| Reset Last Develop Parameter | Resets the last parameter that was adjusted by an encoder or fader to default. *button*  |
+| Increment Last Develop Parameter | Increments the last parameter that was adjusted by an encoder or fader. *button* |
+| Decrement Last Develop Parameter | Decrements the last parameter that was adjusted by an encoder or fader. *button* |
 | Undo | *button*  |
 | Redo | *button*  |
