@@ -11,4 +11,4 @@ The table below lists the commands currently available in MIDI2LR for the **Spli
 | Reset Split Toning Shadow Saturation |    Reset to default. *button*  |
 | Reset Split Toning Highlight Hue | Reset to default. *button*  |
 | Reset Split Toning Highlight Saturation | Reset to default. *button*  |
-| Reset Split Toning Balance Reset to default. button| Reset to default. *button*  |
+| Reset Split Toning Balance | Reset to default. *button*  |

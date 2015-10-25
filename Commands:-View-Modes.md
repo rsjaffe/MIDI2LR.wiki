@@ -10,4 +10,4 @@ The table below lists the commands currently available in MIDI2LR for the **View
 | Develop Loupe |  *button* |
 | Develop Bef/Aft Horizontal | *button*  |
 | Develop Bef/Aft Vertical | *button*  |
-| Develop Before|  *button*  |
+| Develop Before |  *button*  |
