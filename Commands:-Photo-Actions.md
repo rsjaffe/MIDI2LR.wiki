@@ -6,7 +6,7 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 | Reject | *button*  |
 | Next Photo | *button*  |
 | Previous Photo | *button*  |
-| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* (available only in versions after 0.4.2)|
+| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* |
 | Remove Flag | *button*  |
 | Increase Rating | *button*  |
 | Decrease Rating | *button*  |
@@ -27,5 +27,5 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 | Decrement Last Develop Parameter | Decrements the last parameter that was adjusted by an encoder or fader. *button* |
 | Undo | *button*  |
 | Redo | *button*  |
-| Copy Settings | Copy all develop settings. Application will remember last copy operation and use that for all paste operations until a new Copy Settings is done or the application is restarted. *button* (available only in versions after 0.4.2) |
-| Paste Settings | Paste all develop settings. *button* (available only in versions after 0.4.2) |
+| Copy Settings | Copy all develop settings. Application will remember last copy operation and use that for all paste operations until a new Copy Settings is done or the application is restarted. *button* (available only in versions after 0.4.3) |
+| Paste Settings | Paste all develop settings. *button* (available only in versions after 0.4.3) |
