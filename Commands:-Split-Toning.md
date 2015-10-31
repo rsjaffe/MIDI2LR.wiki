@@ -2,11 +2,11 @@ The table below lists the commands currently available in MIDI2LR for the **Spli
 
 | Split Toning |    |
 | --------- | --------- |
-| Split Toning Shadow Hue |    |
-| Split Toning Shadow Saturation |    |
-| Split Toning Highlight Hue |    |
-| Split Toning Highlight Saturation |    |
-| Split Toning Balance |    |
+| Split Toning Shadow Hue | Color of the tone for shadows. |
+| Split Toning Shadow Saturation | Strength of the effect.   |
+| Split Toning Highlight Hue | Color of the tone for highlights.   |
+| Split Toning Highlight Saturation |  Strength of the effect.  |
+| Split Toning Balance | Set the Balance slider to balance the effect between the Highlight and Shadow sliders. Positive values increase the effect of the Highlight sliders; negative values increase the effect of the Shadow sliders.   |
 | Reset Split Toning Shadow Hue |  Reset to default. *button*  |
 | Reset Split Toning Shadow Saturation |    Reset to default. *button*  |
 | Reset Split Toning Highlight Hue | Reset to default. *button*  |

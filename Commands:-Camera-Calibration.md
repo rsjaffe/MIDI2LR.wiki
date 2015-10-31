@@ -2,13 +2,13 @@ The table below lists the commands currently available in MIDI2LR for the **Came
 
 | Camera Calibration |  |
 | --------- | --------- |
-| Shadow Tint |  |
-| Red Hue |  |
-| Red Saturation |  |
-| Green Hue |  |
-| Green Saturation |  |
-| Blue Hue |  |
-| Blue Saturation |  |
+| Shadow Tint | Corrects for any green or magenta tint in the shadow areas of the photo. |
+| Red Hue | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move.  |
+| Red Saturation | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. |
+| Green Hue | For the green primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move.   |
+| Green Saturation | For the green primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. |
+| Blue Hue | For the blue primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move.   |
+| Blue Saturation | For the blue primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. |
 | Reset Shadow Tint | Reset to default. *button* |
 | Reset Red Hue | Reset to default. *button* |
 | Reset Red Saturation | Reset to default. *button* |

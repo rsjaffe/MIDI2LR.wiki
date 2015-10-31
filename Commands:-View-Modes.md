@@ -3,11 +3,11 @@ The table below lists the commands currently available in MIDI2LR for the **View
 
 | View Modes |    |
 | --------- | --------- |
-| Loupe | *button*  |
-| Grid |  *button* |
-| Compare | *button*  |
-| Survey |  *button* |
-| People | *button*  |
+| Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button*  |
+| Grid |  Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* |
+| Compare | Displays photos side by side so that you can evaluate them. *button*  |
+| Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* |
+| People | In the People view, the different faces are organized by people stacks. *button*  |
 | Develop Loupe |  *button* |
 | Develop Bef/Aft Horizontal | *button*  |
 | Develop Bef/Aft Vertical | *button*  |

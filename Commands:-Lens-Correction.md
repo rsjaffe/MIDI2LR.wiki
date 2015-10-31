@@ -5,17 +5,17 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Lens Profile Distortion Scale | |
 | Lens Profile Chromatic Aberration Scale |  |
 | Lens Profile Vignetting Scale |  |
-| Lens Manual Distortion Amount |  |
+| Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. |
 | Defringe Purple Amount |  |
 | Defringe Purple Hue Lo  |  |
 | Defringe Purple Hue Hi|  |
 | Defringe Green Amount  |  |
 | Defringe Green Hue Lo |  |
 | Defringe Green Hue Hi |  |
-| Perspective Vertical |  |
-| Perspective Horizontal |  |
-| Perspective Rotate |  |
-| Perspective Scale |  |
+| Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. |
+| Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. |
+| Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. |
+| Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. |
 | Perspective Aspect |  |
 | Perspective Upright | Cycles through the upright modes: auto, level, vertical, full and off. |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* |

@@ -2,7 +2,6 @@
 * See wiki for new commands
 * Refined button press handling to avoid double-presisng
 
-
 ## Version 0.4.2
 * Significant increase in number of resets
 * Added new commands
