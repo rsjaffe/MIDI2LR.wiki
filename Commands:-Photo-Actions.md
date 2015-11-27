@@ -27,5 +27,5 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 | Decrement Last Develop Parameter | Decrements the last parameter that was adjusted by an encoder or fader. *button* |
 | Undo | *button*  |
 | Redo | *button*  |
-| Copy Settings | Copy all develop settings. Application will remember last copy operation and use that for all paste operations until a new Copy Settings is done or the application is restarted. *button* (available only in versions after 0.50 and later) |
-| Paste Settings | Paste all develop settings. *button* (available only in versions 0.50 and later) |
+| Copy Settings | Copy all develop settings. Application will remember last copy operation and use that for all paste operations until a new Copy Settings is done or the application is restarted. *button* |
+| Paste Settings | Paste all develop settings. *button* |
