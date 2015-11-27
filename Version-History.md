@@ -1,6 +1,11 @@
+## Version 0.5.0
+* Added copy/paste settings
+* Significant Lua internal code improvememnts
+* Temperature limit handling improved
+
 ## Version 0.4.3
 * See wiki for new commands
-* Refined button press handling to avoid double-presisng
+* Refined button press handling to avoid double-pressing
 
 ## Version 0.4.2
 * Significant increase in number of resets
