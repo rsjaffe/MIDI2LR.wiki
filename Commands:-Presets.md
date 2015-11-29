@@ -1,0 +1,3 @@
+Lightroom develop presets are first assigned to actions in the [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog). Then, in MIDI2LR, assign the preset actions to your MIDI buttons, and you're all set. Remember to save your new mapping in MIDI2LR.
+
+Presets are saved by reference. So if you edit a preset, MIDI2LR will use the newest definition. Also, if you delete a preset, MIDI2LR will not be able to use it any more. 
