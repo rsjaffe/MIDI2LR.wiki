@@ -1,3 +1,8 @@
+## Version 0.6.0
+* Added Options dialog in Lightroom (File -> Plugin Extras -> MIDI2LR Set Options
+* Added paste presets
+* Added user-modifiable ranges for Temperature and Tint adjustments (accessed from Set Options dialog)
+
 ## Version 0.5.0
 * Added copy/paste settings
 * Significant Lua internal code improvememnts
