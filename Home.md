@@ -25,3 +25,4 @@ The rest of this wiki has details about the various software features.
 # FAQ/Known Issues
 1. Motorized faders stop working after upgrading MIDI2LR. Closing the MIDI2LR app then restarting LR should fix this. This is a LR issue.
 2. Motorized faders move slightly when new picture selected. This appears to be due to rounding error in current version. Planning to change handling of MIDI:LR parameter conversion to address this.
+3. Remember to save your mappings in the app. Any settings you make on the Options dialog are automatically saved by Lightroom. However, the button/knob mapping is managed by the app, so you need to hit the *Save* button in the app to save them.
