@@ -3,6 +3,9 @@
 2. Any USB MIDI controller (eg: Korg nanoKONTROL, etc.)
 3. Windows 7/8/10 or OSX 10.9+
 
+# Version History
+[See version history page of this wiki.](https://github.com/rsjaffe/MIDI2LR/wiki/Version-History)
+
 # Installation
 1. Download the MIDI2LR zip file.
 2. Unzip the plugin and move the MIDI2LR.lrplugin folder to the location where you want to store plugins.
