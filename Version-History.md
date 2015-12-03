@@ -1,7 +1,12 @@
+## version 0.7.0
+* Added selective copy/paste. Need to set paste options in [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog) 
+* Improved user interface on app
+* Many internal code improvements
+
 ## Version 0.6.0
 * Added Options dialog in Lightroom (File -> Plugin Extras -> MIDI2LR Set Options
 * Added paste presets
-* Added user-modifiable ranges for Temperature and Tint adjustments (accessed from Set Options dialog)
+* Added user-modifiable ranges for Temperature and Tint adjustments (accessed from [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog))
 
 ## Version 0.5.0
 * Added copy/paste settings
