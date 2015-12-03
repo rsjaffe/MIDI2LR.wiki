@@ -1,5 +1,6 @@
 ## version 0.7.0
 * Added selective copy/paste. Need to set paste options in [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog) 
+* Selectable auto-hide interval for app (press *settings* button on app to access this option)
 * Improved user interface on app
 * Many internal code improvements
 
