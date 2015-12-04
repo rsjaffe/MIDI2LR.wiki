@@ -4,6 +4,8 @@
 * Improved user interface on app
 * Many internal code improvements
 
+![Settings Dialog](http://rsjaffe.github.io/MIDI2LR/images/SettingsDialog.png)
+
 ## Version 0.6.0
 * Added Options dialog in Lightroom (File -> Plugin Extras -> MIDI2LR Set Options
 * Added paste presets
@@ -47,6 +49,7 @@
 * Add color label actions
 * Added relaying param changes to MIDI2LR, which then issues the appropriate CCs
 * Added application autostarting from plugin (Windows only for now)
+
 
 ## Version 0.2.1
 * Fixed tool selection bug when using mouse/keyboard
