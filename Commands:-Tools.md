@@ -1,5 +1,10 @@
 The table below lists the commands currently available in MIDI2LR for the **Tools** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
 
+Note that the crop adjustments are affected by whether the aspect ratio is locked or not. If locked, adjustment of any side will affect the other sides as well, just as it does when you drag the rectangle in Lightroom.
+
+"Toggle" controls turn on adjustment if it was off, off if it was on.
+
+
 | Tools |  |
 | --------- | --------- |
 | Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* |
@@ -14,3 +19,27 @@ The table below lists the commands currently available in MIDI2LR for the **Tool
 | Zoom Out Small Step | *button* |
 | Zoom Out Large Step | *button* |
 | Toggle Zoom Off/On | *button* |
+| Crop Angle | Rotate crop rectangle |
+| Crop Bottom | Adjust bottom of crop rectangle |
+| Crop Left | Adjust left side of crop rectangle |
+| Crop Right | Adjust right side of crop rectangle |
+| Crop Top | Adjust top of crop rectangle |
+| Reset Crop | Reset the crop angle and frame for the current photo. *button* |
+| Toggle Calibration | Enable or disable custom camera calibration. *button*  |
+| Toggle Circular Gradient-Based Corrections | Enable or disable radial filter. *button*  |
+| Toggle Color Adjustments | Enable or disable color adjustments. *button*  |
+| Toggle Detail | Enable or disable noise reduction and sharpening. *button*  |
+| Toggle Effects | Enable or disable effects. *button*  |
+| Toggle Gradient-Based Corrections | Enable or disable graduated filter. *button*  |
+| Toggle Grayscale Mix | Enable or disable black and white mix. *button*  |
+| Toggle Lens Corrections | Enable or disable lens corrections. *button*  |
+| Toggle Paint-Based Corrections | Enable or disable brush adjustments. *button*  |
+| Toggle Red-Eye | Enable or disable red eye correction. *button*  |
+| Toggle Retouch | Enable or disable spot removal. *button*  |
+| Toggle Split Toning | Enable or disable split toning effects. *button*  |
+| Reset Circular Gradient-Based Corrections | Delete radial filter. *button*  |
+| Reset Gradient-Based Corrections | Delete graduated filter. *button*  |
+| Reset Paint-Based Corrections | Delete brush adjustments. *button*  |
+| Reset Red-Eye | Delete red eye correction. *button*  |
+| Reset Retouch | Delete spot removal. *button*  |
+

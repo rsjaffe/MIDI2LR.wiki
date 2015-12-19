@@ -26,6 +26,7 @@ The two tables below list the commands currently available in MIDI2LR for the **
 |Luminance Adjustment Blue| Changes the brightness of the color range. |
 |Luminance Adjustment Purple| Changes the brightness of the color range. |
 |Luminance Adjustment Magenta| Changes the brightness of the color range. |
+|Toggle Convert to Grayscale | Enable/disable gray scale conversion. *button* |
 |Gray Mixer Red| Red contribution to luminance. |
 |Gray Mixer Orange| Orange contribution to luminance.  |
 |Gray Mixer Yellow| Yellow contribution to luminance.  |

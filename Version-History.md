@@ -1,3 +1,18 @@
+## version 0.8.0
+* Application now automatically terminates when Lightroom is terminated. Plugin also has new termination code, as Lightroom has trouble reloading a plugin with a long-lasting main loop, such as MIDI2LR.
+* New adjustments for crop and for turning on/off sections of the Develop panel. New resets for some develop adjustments. See https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Tools for details.
+* Major changes to how control limits are managed. See https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog.
+* Paste list dialog now has set all and clear all buttons.
+* The plugin interface now has translatable strings. Currently have a translation for German (de).
+* Distribution directories reorganized to improve usability.
+* Toggle between gray scale and color.
+* Select white balance type.
+* Juce library updated to 4.0.2.
+* The 5 upright modes now selectable by button rather than using one knob. (Off Auto Level Vertical Full).
+* Can now map multiple buttons to same action. However, do not map multiple sliders or knobs to the same parameter, as unexpected results may ensue.
+* Bug fixes: Failure to save control mapping, often caused by trying to save to a restricted directory, used to be silent. Now a dialog box is shown asking user to try to save to a different location. Also, parameter limits were misbehaving on program start because Lightroom does not return valid data for control ranges until shortly after startup. Now there is a delay before control ranges are checked.
+* Behavior improvement (sort of a bug). When in pickup mode, plugin would stop tracking control if user moved it too quickly. Now, plugin is aware of which control was last used and when, so can identify large rapid movements and follow them.
+
 ## version 0.7.0
 * Added selective copy/paste. Need to set paste options in [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog) 
 * Selectable auto-hide interval for app (press *settings* button on app to access this option: see image of Settings dialog below)

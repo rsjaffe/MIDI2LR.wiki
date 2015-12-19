@@ -1,9 +1,44 @@
 The *Set options* dialog is in Lightroom under *File ⇢ Plug-in Extras ⇢ MIDI2LR Set options*. There are three main tabs: *Presets*, *Paste Selections* and *Other settings*. Changes made in this dialog will be discarded if you press the *cancel* button.
 
+## Presets
+
 The *Presets* tab allows you to assign up to 20 predefined presets to actions in MIDI2LR. Each list represents one preset. As you select a preset in the scrolling list, the *Selected presets* box to the right will update its list of actions assignments. The [Commands: Presets page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Presets) has full instructions for editing and using presets.
 
-The *Paste selections* dialog allows you to specify which settings will be pasted using the *Paste Selected Settings* action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not.
+## Paste selections
 
-The *Other settings* tab, surprisingly enough, accesses other settings. Currently, there are two settings on the page: *Temperature Limits* and *Tint Limits*. Moving the sliders will change the minimum and maximum limits for each. Fine changes can be made with the left and right arrow keys, coarser changes with holding the shift key down while using the arrow keys. If you accidentally make the minimum greater than the maximum, the program will simply swap the two when you save it. *Reset to defaults* sets the limits to the program defaults: 3000-9000 for temperature, and -150 to 150 for tint.
+The *Paste selections* dialog allows you to specify which settings will be pasted using the *Paste Selected Settings* action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not. The *clear all* button unchecks all boxes, the *set all* button checks all boxes.
+
+## Other settings
+
+The *Other settings* tab, surprisingly enough, accesses other settings. Currently, there are settings for limits. Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
+
+### Limits
+
+Limits allows you to reduce the total range a control can be moved to allow for finer adjustments. For example, most people would not use the broad Temperature range (all the way to 50000 for digital negatives and HDR images), so restricting it is worthwhile. Moving the sliders will change the minimum and maximum limits for each parameter. Fine changes can be made with the left and right arrow keys, coarser changes by holding the shift key down while using the arrow keys. If you accidentally make the minimum greater than the maximum, the program will simply swap the two when you save it. *Reset to defaults* sets the limits to the program defaults.
+
+Note that the range for a given parameter varies according to what type of image you are working with, such as jpg, DNG, or HDR. 
+
+Because range does vary, the limits dialog will sense the ranges applicable to the currently-selected photo and display that for adjustment. If no photo is selected, the limits options will be hidden, since the program will be unable to identify the appropriate range.
+
+If you change to a different type of photo, only previously-set parameter limits that are still applicable will be used. To adjust other parameters, return to the limits section of the dialog. For example, an HDR photo has an exposure range of -10 to +10 and a Temperature range of 2000 to 50000, while a DNG has an exposure range of -5 to +5 and a Temperature range of 2000 to 50000. Since the range for Temperature is identical, adjusting the limits for a DNG will also adjust the limits for an HDR image. Conversely, adjusting the exposure range only affects the DNG range. If you switch to an HDR image, the exposure limits will change to whatever you have set up for HDR images, or -10 to +10 if no limits have been set for that mode.
+
+The three types of images that have different parameter ranges are:
+1. High bit-depth HDR images
+2. Digital negatives
+3. "Non negatives" like jpg
+
+Whenever you're in doubt about whether a particular type of image has the appropriate ranges set, just open up the Options dialog and take a look.
+
+#### Customizing the limits dialog
+
+The limits dialog defaults to showing only _Temperature_, _Tint_, and _Exposure_. It is very easy to experiment with other parameter limits as well. First, on the *Paste selections* tab of the options dialog, find the adjustment for which you want to set limits. Be aware that some of the items in the right-most column (such as _ToneCurveName_) are not numeric adjustments and not appropriate for limits. Copy down the exact spelling and capitalization of the control. Then, using a text editor, open up Limits.lua from the plugin directory. Near the top of the file you will see the following code:
+```lua
+--hidden 
+local DisplayOrder           = {'Temperature','Tint','Exposure'}
+```
+
+Add an adjustment by first, placing a comma immediately after 'Exposure', then typing the name of the adjustment enclosed in quote marks. You can add as many parameters as you wish. Just remember to have a comma between each item and quote marks around each name. The closing } comes after the last limit. The order of limit controls in the dialog box will be controlled by the order of the words in this list. Save the file, close and restart Lightroom, and your new set of limits should be active. Please contact me if any of these other adjustment limits are particularly useful, as we can include them in subsequent releases.
+
+
 
 
