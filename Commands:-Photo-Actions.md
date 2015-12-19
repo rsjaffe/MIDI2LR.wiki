@@ -29,4 +29,4 @@ The table below lists the commands currently available in MIDI2LR for the **Phot
 | Redo | *button*  |
 | Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* |
 | Paste Settings | Pastes all develop settings. *button* |
-| Paste Selected Settings | Pastes only those settings checked in the **Options⇢Paste Selections** dialog *button* |
+| Paste Selected Settings | Pastes only those settings checked in the **Options⇢Paste Selections** dialog. *button* |
