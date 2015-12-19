@@ -2,7 +2,7 @@ The table below lists the commands currently available in MIDI2LR for the **Basi
 
 | Basic | |
 | ----- | -------|
-{ White Balance Auto | Have Lightroom determine Temperature and Tint. *button* |
+| White Balance Auto | Have Lightroom determine Temperature and Tint. *button* |
 | White Balance Daylight | Use daylight white balance. *button* |
 | White Balance Cloudy | Use cloudy white balance. *button* |
 | White Balance Shade | Use shade white balance. *button* |
