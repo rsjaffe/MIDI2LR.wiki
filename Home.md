@@ -9,7 +9,7 @@
 # Installation
 1. Download the MIDI2LR zip file.
 2. Unzip the plugin and move the MIDI2LR.lrplugin folder to the location where you want to store plugins.
-3. In Lightroom, add the MIDI2LR plugin by going to File>Plugin-Manager>Add and navigating to and selecting the MIDI2LR.lrplugin folder.
+3. In Lightroom, add the MIDI2LR plugin by going to File⇢Plugin-Manager⇢Add and navigating to and selecting the MIDI2LR.lrplugin folder.
 4. The MIDI2LR application should automatically launch. If it is closed, it can be launched by going to File>Plug-in Extras>Start MIDI2LR
 5. Moving any controllers will populate the mapping table and allow you to set functions. You can also save/load mappings.
 
