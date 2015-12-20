@@ -31,13 +31,19 @@ Whenever you're in doubt about whether a particular type of image has the approp
 
 #### Customizing the limits dialog
 
-The limits dialog defaults to showing only _Temperature_, _Tint_, and _Exposure_. It is very easy to experiment with other parameter limits as well. First, on the *Paste selections* tab of the options dialog, find the adjustment for which you want to set limits. Be aware that some of the items in the right-most column (such as _ToneCurveName_) are not numeric adjustments and not appropriate for limits. Copy down the exact spelling and capitalization of the control. Then, using a text editor, open up Limits.lua from the plugin directory. Near the top of the file you will see the following code:
+The limits dialog defaults to showing only _Temperature_, _Tint_, and _Exposure_. It is very easy to experiment with other parameter limits as well. First, on the *Paste selections* tab of the options dialog, find the adjustment for which you want to set limits. Be aware that some of the items (such as _ToneCurveName_) are not numeric adjustments and not appropriate for limits. Copy down the exact spelling and capitalization of the control. Then, using a text editor, open up Limits.lua from the plugin directory. Near the top of the file you will see the following code:
 ```lua
 --hidden 
 local DisplayOrder           = {'Temperature','Tint','Exposure'}
 ```
 
 Add an adjustment by first, placing a comma immediately after 'Exposure', then typing the name of the adjustment enclosed in quote marks. You can add as many parameters as you wish. Just remember to have a comma between each item and quote marks around each name. The closing } comes after the last limit. The order of limit controls in the dialog box will be controlled by the order of the words in this list. Save the file, close and restart Lightroom, and your new set of limits should be active. Please contact me if any of these other adjustment limits are particularly useful, as we can include them in subsequent releases.
+
+For example, if you wanted to add _Vibrance_ limits, the lines in Limits.lua after editing would be:
+```lua
+--hidden 
+local DisplayOrder           = {'Temperature','Tint','Exposure','Vibrance'}
+```
 
 
 
