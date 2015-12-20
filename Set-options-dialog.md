@@ -22,9 +22,9 @@ Because range does vary, the limits dialog will sense the ranges applicable to t
 
 If you change to a different type of photo, only previously-set parameter limits that are still applicable will be used. To adjust other parameters, return to the limits section of the dialog. For example, an HDR photo has an exposure range of -10 to +10 and a Temperature range of 2000 to 50000, while a DNG has an exposure range of -5 to +5 and a Temperature range of 2000 to 50000. Since the range for Temperature is identical, adjusting the limits for a DNG will also adjust the limits for an HDR image. Conversely, adjusting the exposure range only affects the DNG range. If you switch to an HDR image, the exposure limits will change to whatever you have set up for HDR images, or -10 to +10 if no limits have been set for that mode.
 
-The three types of images that have different parameter ranges are:
-1. High bit-depth HDR images
-2. Digital negatives
+At least three types of images have different parameter ranges, but there may be more:
+1. High bit-depth HDR images produced by Lightroom's merge to HDR
+2. Camera raw negatives or DNGs
 3. "Non negatives" like jpg
 
 Whenever you're in doubt about whether a particular type of image has the appropriate ranges set, just open up the Options dialog and take a look.
