@@ -11,7 +11,7 @@ The table below lists the commands currently available in MIDI2LR for the **Deta
 | Luminance Noise Reduction Contrast| Controls luminance contrast. Useful for very noisy photos. Higher values preserve contrast but may produce noisy blotches or mottling. Lower values produce smoother results but may also have less contrast. |
 | Color Noise Reduction| Reduces color noise. |
 | Color Noise Reduction Detail| Controls the color noise threshold. Higher values protect thin, detailed color edges but may result in color speckling. Lower values remove color speckles but may result in color bleeding. |
-| Color Noise Reduction Smoothness|  |
+| Color Noise Reduction Smoothness| Increasing this can prevent artifacts especially in the lower frequencies. |
 | Reset Sharpness| Reset to default. *button*  |
 | Reset Sharpen Radius| Reset to default. *button*   |
 | Reset Sharpen Detail| Reset to default. *button* |

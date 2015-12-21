@@ -2,14 +2,14 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 
 | Lens Correction |  |
 | --------- | --------- |
-| Lens Profile Distortion Scale | |
-| Lens Profile Chromatic Aberration Scale |  |
-| Lens Profile Vignetting Scale |  |
+| Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. |
+| Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. |
+| Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. |
 | Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. |
-| Defringe Purple Amount |  |
+| Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. |
 | Defringe Purple Hue Lo  |  |
 | Defringe Purple Hue Hi|  |
-| Defringe Green Amount  |  |
+| Defringe Green Amount  | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. |
 | Defringe Green Hue Lo |  |
 | Defringe Green Hue Hi |  |
 | Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. |
