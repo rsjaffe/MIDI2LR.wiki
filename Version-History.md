@@ -1,4 +1,4 @@
-## version 0.8.0
+## version 0.8.0/0.8.1
 * Application now automatically terminates when Lightroom is terminated. Plugin also has new termination code, as Lightroom has trouble reloading a plugin with a long-lasting main loop, such as MIDI2LR.
 * New adjustments for crop and for turning on/off sections of the Develop panel. New resets for some develop adjustments. See https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Tools for details.
 * Major changes to how control limits are managed. See https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog.
