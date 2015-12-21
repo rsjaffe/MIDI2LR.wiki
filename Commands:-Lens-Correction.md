@@ -16,7 +16,7 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. |
 | Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. |
 | Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. |
-| Perspective Aspect |  |
+| Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. |
 | Perspective Upright | Cycles through the upright modes: auto, level, vertical, full and off. **This is removed as of version 0.8.0**. See next rows for replacements |
 | Perspective Upright Off | Upright mode off. *button* |
 | Perspective Upright Auto | Balanced level, aspect ratio, and perspective corrections. *button* |
