@@ -26,7 +26,8 @@ The rest of this wiki has details about the various software features.
 5. Start Lightroom
 
 # FAQ/Known Issues
-1. Motorized faders stop working after upgrading MIDI2LR. Closing the MIDI2LR app then restarting LR should fix this. This is a LR issue.
-2. Motorized faders move slightly when new picture selected. This appears to be due to rounding error in current version. Planning to change handling of MIDI:LR parameter conversion to address this.
-3. Remember to save your mappings in the app. Any settings you make on the Options dialog are automatically saved by Lightroom. However, the button/knob mapping is managed by the app, so you need to hit the *Save* button in the app to save them.
-5. Version 0.7.0 only. If limits not set for tint slider, tint control won't work. Workaround: reload the plugin from the Plugin Manager menu, _or_, open up limits section of options dialog (see https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog for details) then press the OK button. This was fixed in 0.8.0. This problem came from a timing bug in Lightroom during program startup.
+1. **Motorized faders stop working** after upgrading MIDI2LR. Closing the MIDI2LR app then restarting LR should fix this. This is a LR issue.
+2. **Motorized faders move slightly when new picture selected**. This appears to be due to rounding error in current version. Planning to change handling of MIDI:LR parameter conversion to address this.
+3. Remember to **save your mappings in the app**. Any settings you make on the Options dialog are automatically saved by Lightroom. However, the button/knob mapping is managed by the app, so you need to hit the *Save* button in the app to save them.
+1. **Error Assertion failed: err == noErr**. This will occur in OSX if the app does not have execution privilege for the user. A quick fix is to, in Terminal do `chmod +x "MIDI2LR.lrplugin/MIDI2LR.app/Contents/MacOS/MIDI2LR"`. If you encounter this, please [open up an issue](https://github.com/rsjaffe/MIDI2LR/issues) to notify me, so I can fix the distribution files.
+1. Lightroom crashes upon starting the app. This can occur if you put the plugin in a directory in which you don't have full privileges (appears to be mainly a Windows 10 issue). Place the plugin in another directory. I suggest using a subdirectory off your **Documents** folder, as then it will be easily accessible for updating.
