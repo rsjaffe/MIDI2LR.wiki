@@ -3,7 +3,7 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 
 | Lens Correction |  |
 | --------- | --------- |
-| Basic Tab |  |
+| | **Basic Tab**  |
 | Perspective Upright | Cycles through the upright modes: auto, level, vertical, full and off. **This is removed as of version 0.8.0**. See next rows for replacements |
 | Perspective Upright Off | Upright mode off. *button* |
 | Perspective Upright Auto | Balanced level, aspect ratio, and perspective corrections. *button* |
@@ -11,14 +11,14 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Perspective Upright Vertical | Perspective corrections are weighted toward vertical details and level corrections. *button* |
 | Perspective Upright Full | Combination of full Level, Vertical, and Auto perspective corrections. *button* |
 | Reset Perspective Upright | Reset to default. *button* |
-| Profile Tab |  |
+| | **Profile Tab**  |
 | Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. |
 | Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. |
 | Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* |
 | Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* |
-| Color Tab |  |
+| | **Color Tab**  |
 | Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. |
 | Defringe Purple Hue Lo  |  |
 | Defringe Purple Hue Hi|  |
@@ -31,7 +31,7 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Reset Defringe Green Amount | Reset to default. *button* |
 | Reset Defringe Green Hue Lo | Reset to default. *button* |
 | Reset Defringe Green Hue Hi | Reset to default. *button* |
-| Manual Tab |  |
+| | **Manual Tab**   |
 | Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. |
 | Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. |
 | Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. |
