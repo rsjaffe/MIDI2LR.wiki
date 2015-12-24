@@ -2,15 +2,15 @@ The table below lists the commands currently available in MIDI2LR for the **Came
 
 | Camera Calibration |  |
 | --------- | --------- |
-| Camera Profile Adobe Standard^ | To be added in version 0.8.2.|
-| Camera Profile Clear^ | To be added in version 0.8.2.|
-| Camera Profile Deep^ | To be added in version 0.8.2.|
-| Camera Profile Landscape^ | To be added in version 0.8.2.|
-| Camera Profile Light^ | To be added in version 0.8.2.|
-| Camera Profile Neutral^ | To be added in version 0.8.2.|
-| Camera Profile Portrait^ | To be added in version 0.8.2.|
-| Camera Profile Standard^ | To be added in version 0.8.2. |
-| Camera Profile Vivid^ | To be added in version 0.8.2. |
+| Camera Profile Adobe Standard^ | To be added in version 0.8.2. *button* |
+| Camera Profile Clear^ | To be added in version 0.8.2. *button* |
+| Camera Profile Deep^ | To be added in version 0.8.2. *button* |
+| Camera Profile Landscape^ | To be added in version 0.8.2. *button* |
+| Camera Profile Light^ | To be added in version 0.8.2. *button* |
+| Camera Profile Neutral^ | To be added in version 0.8.2. *button* |
+| Camera Profile Portrait^ | To be added in version 0.8.2. *button* |
+| Camera Profile Standard^ | To be added in version 0.8.2. *button* |
+| Camera Profile Vivid^ | To be added in version 0.8.2. *button* |
 | Shadow Tint | Corrects for any green or magenta tint in the shadow areas of the photo. |
 | Red Hue | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move.  |
 | Red Saturation | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. |
