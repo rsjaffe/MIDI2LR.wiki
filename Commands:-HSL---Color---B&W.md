@@ -1,4 +1,4 @@
-The two tables below list the commands currently available in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
+The two tables below list the commands currently available in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.  Actions marked **^** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
 
 | HSL / Color / B&W |  |
 | ----------- | ------------ |
@@ -26,7 +26,7 @@ The two tables below list the commands currently available in MIDI2LR for the **
 |Luminance Adjustment Blue| Changes the brightness of the color range. |
 |Luminance Adjustment Purple| Changes the brightness of the color range. |
 |Luminance Adjustment Magenta| Changes the brightness of the color range. |
-|Toggle Convert to Grayscale | Enable/disable gray scale conversion. *button* |
+|Toggle Convert to Grayscale^ | Enable/disable gray scale conversion. *button* |
 |Gray Mixer Red| Red contribution to luminance. |
 |Gray Mixer Orange| Orange contribution to luminance.  |
 |Gray Mixer Yellow| Yellow contribution to luminance.  |

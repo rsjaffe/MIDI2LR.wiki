@@ -1,4 +1,4 @@
-The table below lists the commands currently available in MIDI2LR for the **View Modes** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.
+The table below lists the commands currently available in MIDI2LR for the **View Modes** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **^** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
 
 
 | View Modes |    |
