@@ -1,5 +1,7 @@
 The table below lists the commands currently available in MIDI2LR for the **Basic Controls** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **^** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
 
+*Note*: The treatment control (Color, Black & White) is located on the MIDI2LR [HSL Color B&W menu](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-HSL---Color---B&W).
+
 | Basic | |
 | ----- | -------|
 | White Balance Auto^ | Have Lightroom determine Temperature and Tint. *button* |
