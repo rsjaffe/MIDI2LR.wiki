@@ -19,7 +19,7 @@ Note that the crop adjustments are affected by whether the aspect ratio is locke
 | Zoom Out Small Step | *button* |
 | Zoom Out Large Step | *button* |
 | Toggle Zoom Off/On | *button* |
-| Crop Angle | Rotate crop rectangle |
+| Crop Angle | Rotate crop rectangle. This control is constrained to picture boundaries even when "constrain to image" is not selected. It also causes the aspect ratio of the crop to change. It may be better to use the [Perspective Rotate in the Lens Corrections](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Lens-Correction) set of actions. |
 | Crop Bottom | Adjust bottom of crop rectangle |
 | Crop Left | Adjust left side of crop rectangle |
 | Crop Right | Adjust right side of crop rectangle |
