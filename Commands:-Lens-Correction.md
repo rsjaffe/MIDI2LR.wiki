@@ -4,6 +4,8 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Lens Correction |  |
 | --------- | --------- |
 | | **Basic Tab**  |
+| Enable/Disable Profile Corrections^ | To be added in version 0.8.2. |
+| Enable/Disable Remove Chromatic Aberration^ | To be added in version 0.8.2. |
 | Perspective Upright | Cycles through the upright modes: auto, level, vertical, full and off. **This is removed as of version 0.8.0**. See next rows for replacements |
 | Perspective Upright Off | Upright mode off. *button* |
 | Perspective Upright Auto | Balanced level, aspect ratio, and perspective corrections. *button* |
