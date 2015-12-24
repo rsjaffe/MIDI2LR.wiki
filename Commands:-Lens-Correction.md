@@ -38,6 +38,8 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. |
 | Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. |
 | Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. |
+| Lens Vignetting Amount^ | To be added in version 0.8.2.|
+| Lens Vignetting Midpoint^ | To be added in version 0.8.2. |
 | Reset Lens Manual Distortion Amount | Reset to default. *button* |
 | Reset Perspective Vertical | Reset to default. *button* |
 | Reset Perspective Horizontal | Reset to default. *button* |
