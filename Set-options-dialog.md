@@ -8,6 +8,8 @@ The *Presets* tab allows you to assign up to 20 predefined presets to actions in
 
 The **Paste selections** dialog allows you to specify which settings will be pasted using the **Paste Selected Settings** action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not. The **clear all** button unchecks all boxes, the **set all** button checks all boxes.
 
+Note that several of the basic develop parameters now have duplicates, with '2012' added. This is due to a quirk in Lightroom, which has an undocumented variation in how it labels a control. If you want to change a particular parameter that is paired with a 2012 parameter, check both to make sure. For example, check 'Exposure' and 'Exposure2012' if you want to copy Exposure.
+
 ## Other settings
 
 The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits. Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.

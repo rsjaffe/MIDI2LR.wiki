@@ -1,3 +1,10 @@
+## version 0.8.2
+* Bug fix: paste selected parameters now working. See [Set Options Dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog) on the wiki for revised instructions for use.
+* Camera Profile selections added (Adobe Standard, Clear, Deep, Landscape, Light, Neutral, Portrait, Standard, Vivid).
+* In the application, menu items that are alread mapped to a control will be highlighted in red.
+* Added Vignette to lens corrections.
+* Added ability to toggle profile corrections and turn on/off automatic lateral chromatic abberation correction.
+
 ## version 0.8.0/0.8.1
 * Application now automatically terminates when Lightroom is terminated. Plugin also has new termination code, as Lightroom has trouble reloading a plugin with a long-lasting main loop, such as MIDI2LR.
 * New adjustments for crop and for turning on/off sections of the Develop panel. New resets for some develop adjustments. See https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Tools for details.
