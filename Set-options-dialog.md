@@ -24,10 +24,22 @@ Because range does vary, the limits dialog will sense the ranges applicable to t
 
 If you change to a different type of photo, only previously-set parameter limits that are still applicable will be used. To adjust other parameters, return to the limits section of the dialog. For example, an HDR photo has an exposure range of -10 to +10 and a Temperature range of 2000 to 50000, while a DNG has an exposure range of -5 to +5 and a Temperature range of 2000 to 50000. Since the range for Temperature is identical, adjusting the limits for a DNG will also adjust the limits for an HDR image. Conversely, adjusting the exposure range only affects the DNG range. If you switch to an HDR image, the exposure limits will change to whatever you have set up for HDR images, or -10 to +10 if no limits have been set for that mode.
 
-At least three types of images have different parameter ranges, but there may be more:
-1. High bit-depth HDR images produced by Lightroom's merge to HDR
-2. Camera raw negatives or DNGs
-3. "Non negatives" like jpg
+#### More about limits for different types of files
+
+I've poked around a little, and found that at least the following are available ranges, depending upon the quality of the file. Note that png, tiff, jpg and dng files all can have different ranges--the file extension only tells part of the story. Ranges I've found with some of my files:
+
+| Parameter | DNG  | PNG TIFF JPG | PNG TIFF JPG | HDR DNG made by LR |
+| -------- | :------: | :-------: | :----------: | :------------: |
+| Temperature | 2000 50000 | -100 100 | -100 100 | 2000 50000 |
+| Tint | -150 150 | -100 100 | -100 100 | -150 150 |
+| Exposure | -5 5 | -4 4 | -5 5 | -10 10 |
+| Contrast | -100 100 | -50 100 | -100 100 | -100 100 |
+| Saturation | -100 100 | -100 100 | -100 100 | -100 100 |
+| Clarity | -100 100 | -100 100 | -100 100 | -100 100 |
+
+For Temperature and Tint, DNGs will have one set of limits since all DNGs tested had the same range limits, PNG/TIFF/JPG files another since they all shared range limits different than that for DNGs. For Exposure, there are three sets of limits: one for HDR DNG files, one for DNG or high-bit depth PNG/TIFF/JPG files, and one for other PNG/TIFF/JPG files.
+
+All files tested will share the same Contrast limit, because MIDI2LR only looks at the upper end of the range to see which limits should apply. I'm a bit surprised by contrast having a range change only at the lower end, but will not change the program's behavior unless this becomes a big issue, as I may then have to track down the behaviors for all of the possible controls.
 
 Whenever you're in doubt about whether a particular type of image has the appropriate ranges set, just open up the Options dialog and take a look.
 
