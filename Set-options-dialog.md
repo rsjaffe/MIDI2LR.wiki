@@ -39,7 +39,7 @@ The limits dialog defaults to showing only **Temperature**, **Tint**, and **Expo
 local DisplayOrder           = {'Temperature','Tint','Exposure'}
 ```
 
-Add an adjustment by first, placing a comma immediately after 'Exposure', then typing the name of the adjustment enclosed in quote marks. You can add as many parameters as you wish. Just remember to have a comma between each item and quote marks around each name. The closing } comes after the last limit. The order of limit controls in the dialog box will be controlled by the order of the words in this list. Save the file, close and restart Lightroom, and your new set of limits should be active. Please contact me if any of these other adjustment limits are particularly useful, as we can include them in subsequent releases.
+Add an adjustment by placing a comma immediately after 'Exposure' then typing the name of the adjustment enclosed in quote marks. You can add as many parameters as you wish. Just remember to have a comma between each item and quote marks around each name. The closing } comes after the last limit. The order of limit controls in the dialog box will be controlled by the order of the words in this list. Save the file, close and restart Lightroom, and your new set of limits should be active. Please contact me if any of these other adjustment limits are particularly useful, as we can include them in subsequent releases.
 
 For example, if you wanted to add *Vibrance* limits, the lines in Limits.lua after editing would be:
 ```lua
