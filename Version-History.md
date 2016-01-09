@@ -1,3 +1,13 @@
+## version 0.9.0
+* Profile switching added! Carefully review the instructions at https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles and https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog before using.
+* Significant increase in Adobe's built in translations capability to make vast majority of plugin interface automatically translated to user's language (for the languages supported by Adobe).
+* Major rewrite of code that eliminates the plugin's need to switch to Develop module to obtain information about the current photo. One effect of this is that, when opening the Options dialog, Limits settings will be unavailable unless you are in the Develop module and a photo is selected. This change eliminates a number of bugs and annoyances.
+* Major rewrite of saved preferences--preferences from versions prior to 0.8.9 will be loaded properly, but any changes to preferences made in 0.8.9 or later will be ignored by prior versions of the plugin. This is only relevant to those who switch back to earlier versions.
+* Set all/clear all added for paste options.
+* Paste options dialog simplified by merging the 2012 versions of settings with the prior version. For example, to ensure that *Exposure* settings were copied, you used to have to check both *Exposure* and *Exposure2012*. The plugin now hides the *Exposure2012* option, and checks/unchecks it according to how you set *Exposure*.
+* Selective paste can now be set to appear each time selective paste button pressed if you want to adjust paste each time.
+* Open develop panel actions added (useful to have along with profile switching).
+
 ## version 0.8.2
 * Bug fix: paste selected parameters now working. See [Set Options Dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog) on the wiki for revised instructions for use.
 * Bug fix: Lightroom crash when rapidly changing target photo in Library module. Note that now your MIDI control sliders will only move while you're in Develop module. This is a Lightroom limitation.
