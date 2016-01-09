@@ -32,9 +32,9 @@ MIDI2LR understand the following situations in Lightroom, and you can assign a p
 | Library | Dust  | Color Adjustments | Profile 3 |
 | Map | Graduated Filter | Detail | Profile 4 |
 | Print | Loupe | Effects | Profile 5 |
-| Slideshow |  Lens Corrections | Profile 6 |
-| Web | Red-Eye | Radial Filter | Profile 7 |
-|  |  |  Split Toning | Profile 8 |
-|  |  | Tone Curve | Profile 9 |
+| Slideshow |   Radial Filter | Lens Corrections | Profile 6 |
+| Web | Red-Eye | Split Toning |Profile 7 |
+|  |  |  Tone Curve | Profile 8 |
+|  |  |  | Profile 9 |
 |  |  |  |  Profile 10 |
 
