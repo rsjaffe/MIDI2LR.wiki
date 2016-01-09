@@ -10,9 +10,12 @@ The **Paste selections** dialog allows you to specify which settings will be pas
 
 ## Profiles (version 0.8.9 and later only)
 
-The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Commands: Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles) for more information on how the program will behave when Profiles are used. There are two types of assignments:
-1. to be activated by app commands, such as **Profile 1**,
-1. to be activated when Lightroom changes to a specific mode, whether it is a module like **Library**, a tool like **Spot Removal** or a Develop Panel like **Mixer Panel**.
+The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Commands: Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles) for more information on how the program will behave when Profiles are used. There are three types of profile changes:
+
+1. You press a button assigned to a profile action, such as *Profile 1*.
+1. You change to a different module or develop tool, either through an action on your MIDI controller, or directly in Lightroom.
+1. You change to a different develop panel by pressing a button or adjusting a value on your MIDI controller. Lightroom doesn't provide information about which panel is currently active, so the application will not be able to detect any changes you make directly in Lightroom.
+
 
 All profile files need to be in the same directory. If you want to assign the file *MIDI2LRProfA.xml* to *Profile 1*, you would type *MIDI2LRProfA.xml* in the box to the right of *Profile 1*. The dialog box is aware of the .xml files in your current profile directory, and will assist in completing the file's name. You can always add a file name that isn't currently in the directory by ignoring the autocomplete suggestions, but will need to have the file in the proper location when using it later.
 
