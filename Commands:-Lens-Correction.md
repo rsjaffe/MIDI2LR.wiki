@@ -3,6 +3,7 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 
 | Lens Correction |  |
 | --------- | --------- |
+| Enable/Disable All Lens Corrections^ | Enable or disable all lens corrections. *button*  |
 | | **Basic Tab**  |
 | Enable/Disable Profile Corrections^ | Automatic correction using a stored lens profile. |
 | Enable/Disable Remove Chromatic Aberration^ | Automatically corrects blue-yellow and red-green fringes (lateral chromatic aberration). |

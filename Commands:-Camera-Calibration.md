@@ -2,6 +2,7 @@ The table below lists the commands currently available in MIDI2LR for the **Came
 
 | Camera Calibration |  |
 | --------- | --------- |
+| Enable/Disable Calibration^ | Enable or disable custom camera calibration. *button*  |
 | Camera Profile Adobe Standard^ | Applies the Adobe Standard profile. *button* |
 | Camera Profile Clear^ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
 | Camera Profile Deep^ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |

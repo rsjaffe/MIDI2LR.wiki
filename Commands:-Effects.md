@@ -2,6 +2,7 @@ The table below lists the commands currently available in MIDI2LR for the **Effe
 
 | Effects |  |
 | --------- | --------- |
+| Enable/Disable Effects^ | Enable or disable effects. *button*  |
 | Dehaze | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. |

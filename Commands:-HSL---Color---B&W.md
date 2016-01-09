@@ -2,6 +2,7 @@ The two tables below list the commands currently available in MIDI2LR for the **
 
 | HSL / Color / B&W |  |
 | ----------- | ------------ |
+| Enable/Disable Color Adjustments^ | Enable or disable color adjustments. *button*  |
 |Saturation Adjustment Red| Changes the color vividness or purity of the color. |
 |Saturation Adjustment Orange| Changes the color vividness or purity of the color. |
 |Saturation Adjustment Yellow| Changes the color vividness or purity of the color. |
