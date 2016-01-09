@@ -9,6 +9,7 @@ MIDI2OR allows you to switch profiles, which is very useful, as Lightroom has ma
 Each person will have their own preferred sets of controls, but as you develop your "favorite profiles", please consider sharing them with us (posting on the [Issues Page](https://github.com/rsjaffe/MIDI2LR/issues) so we can all benefit.
 
 Profile switching is triggered by one of three different types of events:
+
 1. You press a button assigned to a profile action, such as *Profile 1*.
 1. You change to a different module or develop tool, either through an action on your MIDI controller, or directly in Lightroom.
 1. You change to a different develop panel by pressing a button or adjusting a value on your MIDI controller. Lightroom doesn't provide information about which panel is currently active, so the application will not be able to detect any changes you make directly in Lightroom.
