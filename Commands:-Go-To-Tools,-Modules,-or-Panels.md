@@ -20,11 +20,11 @@ If a profile is set [(see Commands: Profiles page for details)](https://github.c
 | Print Module | Switch to Print module. *button*  |
 | Web Module | Switch to Web module. *button*  |
 | Basic Adjustments Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Tone Curve Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Mixer Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Split Toning Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Detail Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Lens Corrections Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Effects Panel | Open Basic Adjustments Panel in Develop Module. *button* |
-| Camera Calibration Panel | Open Basic Adjustments Panel in Develop Module. *button* |
+| Tone Curve Panel | Open Tone Curve Panel in Develop Module. *button* |
+| Mixer Panel | Open Mixer Panel in Develop Module. *button* |
+| Split Toning Panel | Open Split Toning Panel in Develop Module. *button* |
+| Detail Panel | Open Detail Panel in Develop Module. *button* |
+| Lens Corrections Panel | Open Lens Corrections Panel in Develop Module. *button* |
+| Effects Panel | Open Effects Panel in Develop Module. *button* |
+| Camera Calibration Panel | Open Camera Calibration Panel in Develop Module. *button* |
 
