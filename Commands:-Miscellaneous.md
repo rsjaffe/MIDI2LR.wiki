@@ -18,15 +18,15 @@ Note that the crop adjustments are affected by whether the aspect ratio is locke
 | Crop Right^ | Adjust right side of crop rectangle |
 | Crop Top^ | Adjust top of crop rectangle |
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* |
-| Enable/Disable Circular Gradient-Based Corrections^ (will be Toggle Radial Filter in future versions) | Enable or disable radial filter. *button*  |
-| Enable/Disable Gradient-Based Corrections^ (will be Toggle Graduated Filter in future versions) | Enable or disable graduated filter. *button*  |
+| Enable/Disable Radial Filter^  | Enable or disable radial filter. *button*  |
+| Enable/Disable Graduated Filter^ | Enable or disable graduated filter. *button*  |
 | Enable/Disable Grayscale Mix^ | Enable or disable black and white mix. *button*  |
-| Enable/Disable Paint-Based Corrections^ (will be Toggle Brush Adjustments in future versions) | Enable or disable brush adjustments. *button*  |
+| Enable/Disable Brush Adjustments^ | Enable or disable brush adjustments. *button*  |
 | Enable/Disable Red-Eye^ | Enable or disable red eye correction. *button*  |
-| Enable/Disable Retouch^ (will be Toggle Spot Removal in future versions) | Enable or disable spot removal. *button*  |
-| Reset Circular Gradient-Based Corrections | Delete radial filter. *button*  |
-| Reset Gradient-Based Corrections | Delete graduated filter. *button*  |
-| Reset Paint-Based Corrections | Delete brush adjustments. *button*  |
+| Enable/Disable Spot Removal^ | Enable or disable spot removal. *button*  |
+| Reset Radial Filter | Delete radial filter. *button*  |
+| Reset Graduated Filter | Delete graduated filter. *button*  |
+| Reset Brush Adjustments | Delete brush adjustments. *button*  |
 | Reset Red-Eye | Delete red eye correction. *button*  |
-| Reset Retouch | Delete spot removal. *button*  |
+| Reset Spot Removal | Delete spot removal. *button*  |
 
