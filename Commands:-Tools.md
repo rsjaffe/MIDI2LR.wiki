@@ -25,18 +25,18 @@ Note that the crop adjustments are affected by whether the aspect ratio is locke
 | Crop Right^ | Adjust right side of crop rectangle |
 | Crop Top^ | Adjust top of crop rectangle |
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* |
-| Toggle Calibration^ | Enable or disable custom camera calibration. *button*  |
-| Toggle Circular Gradient-Based Corrections^ (will be Toggle Radial Filter in future versions) | Enable or disable radial filter. *button*  |
-| Toggle Color Adjustments^ | Enable or disable color adjustments. *button*  |
-| Toggle Detail^ | Enable or disable noise reduction and sharpening. *button*  |
-| Toggle Effects^ | Enable or disable effects. *button*  |
-| Toggle Gradient-Based Corrections^ (will be Toggle Graduated Filter in future versions) | Enable or disable graduated filter. *button*  |
-| Toggle Grayscale Mix^ | Enable or disable black and white mix. *button*  |
-| Toggle Lens Corrections^ | Enable or disable lens corrections. *button*  |
-| Toggle Paint-Based Corrections^ (will be Toggle Brush Adjustments in future versions) | Enable or disable brush adjustments. *button*  |
-| Toggle Red-Eye^ | Enable or disable red eye correction. *button*  |
-| Toggle Retouch^ (will be Toggle Spot Removal in future versions) | Enable or disable spot removal. *button*  |
-| Toggle Split Toning^ | Enable or disable split toning effects. *button*  |
+| Enable/Disable Calibration^ | Enable or disable custom camera calibration. *button*  |
+| Enable/Disable Circular Gradient-Based Corrections^ (will be Toggle Radial Filter in future versions) | Enable or disable radial filter. *button*  |
+| Enable/Disable Color Adjustments^ | Enable or disable color adjustments. *button*  |
+| Enable/Disable Detail^ | Enable or disable noise reduction and sharpening. *button*  |
+| Enable/Disable Effects^ | Enable or disable effects. *button*  |
+| Enable/Disable Gradient-Based Corrections^ (will be Toggle Graduated Filter in future versions) | Enable or disable graduated filter. *button*  |
+| Enable/Disable Grayscale Mix^ | Enable or disable black and white mix. *button*  |
+| Enable/Disable Lens Corrections^ | Enable or disable lens corrections. *button*  |
+| Enable/Disable Paint-Based Corrections^ (will be Toggle Brush Adjustments in future versions) | Enable or disable brush adjustments. *button*  |
+| Enable/Disable Red-Eye^ | Enable or disable red eye correction. *button*  |
+| Enable/Disable Retouch^ (will be Toggle Spot Removal in future versions) | Enable or disable spot removal. *button*  |
+| Enable/Disable Split Toning^ | Enable or disable split toning effects. *button*  |
 | Reset Circular Gradient-Based Corrections | Delete radial filter. *button*  |
 | Reset Gradient-Based Corrections | Delete graduated filter. *button*  |
 | Reset Paint-Based Corrections | Delete brush adjustments. *button*  |
