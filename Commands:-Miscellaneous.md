@@ -20,7 +20,7 @@ Note that the crop adjustments are affected by whether the aspect ratio is locke
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* |
 | Enable/Disable Radial Filter^  | Enable or disable radial filter. *button*  |
 | Enable/Disable Graduated Filter^ | Enable or disable graduated filter. *button*  |
-| Enable/Disable Grayscale Mix^ | Enable or disable black and white mix. *button*  |
+
 | Enable/Disable Brush Adjustments^ | Enable or disable brush adjustments. *button*  |
 | Enable/Disable Red-Eye^ | Enable or disable red eye correction. *button*  |
 | Enable/Disable Spot Removal^ | Enable or disable spot removal. *button*  |
