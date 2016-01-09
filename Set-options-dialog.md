@@ -1,4 +1,4 @@
-The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR Set options**. There are three main tabs: **Presets**, **Paste Selections** and **Other settings**. Changes made in this dialog will be discarded if you press the **cancel** button.
+The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR Set options**. There are four main tabs: **Presets**, **Paste Selections**, **Profiles** and **Other settings**. Changes made in this dialog will be discarded if you press the **cancel** button.
 
 ## Presets
 
@@ -8,7 +8,14 @@ The *Presets* tab allows you to assign up to 20 predefined presets to actions in
 
 The **Paste selections** dialog allows you to specify which settings will be pasted using the **Paste Selected Settings** action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not. The **clear all** button unchecks all boxes, the **set all** button checks all boxes.
 
-Note that several of the basic develop parameters now have duplicates, with '2012' added. This is due to a quirk in Lightroom, which has an undocumented variation in how it labels a control. If you want to change a particular parameter that is paired with a 2012 parameter, check both to make sure. For example, check 'Exposure' and 'Exposure2012' if you want to copy Exposure.
+## Profiles (version 0.8.9 and later only)
+
+The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Commands: Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles) for more information on how the program will behave when Profiles are used. There are two types of assignments:
+1. to be activated by app commands, such as **Profile 1**,
+1. to be activated when Lightroom changes to a specific mode, whether it is a module like **Library**, a tool like **Spot Removal** or a Develop Panel like **Mixer Panel**.
+
+All profile files need to be in the same directory. If you want to assign the file *MIDI2LRProfA.xml* to *Profile 1*, you would type *MIDI2LRProfA.xml* in the box to the right of *Profile 1*. The dialog box is aware of the .xml files in your current profile directory, and will assist in completing the file's name. You can always add a file name that isn't currently in the directory by ignoring the autocomplete suggestions, but will need to have the file in the proper location when using it later.
+
 
 ## Other settings
 
