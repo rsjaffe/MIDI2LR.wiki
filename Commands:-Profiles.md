@@ -20,7 +20,7 @@ Be careful when setting profiles. For example, if you have a basic develop profi
 
 All profiles must be in the same directory. Ideally, this would be a directory that doesn't have other .xml files, as the auto-complete function in the Options dialog box picks up all .xml files in the directory, and would give you more choices than you need.
 
-In the develop module, switching from a specialized profile (e.g., color mixer profile) to a profile assigned to the develop module will not occur unless you leave the module and return to it. The application cannot guess when you are finished with the specialized profile. The best way to manage this is, if you are using specilized profiles, to assign the general develop module to all the develop panels and tools that don't have special profiles. That way, when you switch panels or switch tools, the general profile gets loaded. Don't worry about repetitive loading of the same profile: the program keeps track of the active profile file name, and won't reload it unless necessary.
+In the develop module, switching from a specialized profile (e.g., color mixer profile) to a profile assigned to the develop module will not occur unless you leave the module and return to it. The application cannot guess when you are finished with the specialized profile. The best way to manage this is, if you are using specialized profiles, to assign the general develop module to all the develop panels and tools that don't have special profiles. That way, when you switch panels or switch tools, the general profile gets loaded. Don't worry about repetitive loading of the same profile: the program keeps track of the active profile file name, and won't reload it unless necessary.
 
 ## Profile assignments
 
