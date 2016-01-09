@@ -36,7 +36,7 @@ If you change to a different type of photo, only previously-set parameter limits
 
 #### More about limits for different types of files
 
-I've poked around a little, and found that at least the following are available ranges, depending upon the quality of the file. Note that png, tiff, jpg and dng files all can have different ranges--the file extension only tells part of the story. Ranges I've found with some of my files:
+I've poked around a little, and found that at least the following are available ranges, depending upon the quality of the file. Note that png, tiff, jpg and dng files all can have different ranges—the file extension only tells part of the story. Ranges I've found with some of my files:
 
 | Parameter | DNG  | PNG TIFF JPG | PNG TIFF JPG | HDR DNG made by LR |
 | -------- | :------: | :-------: | :----------: | :------------: |
