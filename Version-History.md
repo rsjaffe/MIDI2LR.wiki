@@ -7,6 +7,7 @@
 * Paste options dialog simplified by merging the 2012 versions of settings with the prior version. For example, to ensure that *Exposure* settings were copied, you used to have to check both *Exposure* and *Exposure2012*. The plugin now hides the *Exposure2012* option, and checks/unchecks it according to how you set *Exposure*.
 * Selective paste can now be set to appear each time selective paste button pressed if you want to adjust paste each time.
 * Open develop panel actions added (useful to have along with profile switching).
+* Added White Balance As Shot to basic commands.
 
 ## version 0.8.2
 * Bug fix: paste selected parameters now working. See [Set Options Dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog) on the wiki for revised instructions for use.
