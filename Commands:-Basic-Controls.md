@@ -4,14 +4,14 @@ The table below lists the commands currently available in MIDI2LR for the **Basi
 
 | Basic | |
 | ----- | -------|
-| White Balance Auto‽ | Have Lightroom determine Temperature and Tint. *button* |
-| White Balance As Shot‽ | Use white balance as determined by camera. *button* |
-| White Balance Daylight‽ | Use daylight white balance. *button* |
-| White Balance Cloudy‽ | Use cloudy white balance. *button* |
-| White Balance Shade‽ | Use shade white balance. *button* |
-| White Balance Tungsten‽ | Use tungsten white balance. *button* |
-| White Balance Fluorescent‽ | Use fluorescent white balance. *button* |
-| White Balance Flash‽ | Use flash white balance. *button* |
+| White Balance Auto**‽** | Have Lightroom determine Temperature and Tint. *button* |
+| White Balance As Shot**‽** | Use white balance as determined by camera. *button* |
+| White Balance Daylight**‽** | Use daylight white balance. *button* |
+| White Balance Cloudy**‽** | Use cloudy white balance. *button* |
+| White Balance Shade**‽** | Use shade white balance. *button* |
+| White Balance Tungsten**‽** | Use tungsten white balance. *button* |
+| White Balance Fluorescent**‽** | Use fluorescent white balance. *button* |
+| White Balance Flash**‽** | Use flash white balance. *button* |
 | Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors.  |
 | Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. |
 | Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness.  |
