@@ -1,17 +1,17 @@
-The table below lists the commands currently available in MIDI2LR for the **Camera Calibration** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **^** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
+The table below lists the commands currently available in MIDI2LR for the **Camera Calibration** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **‽** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
 
 | Camera Calibration |  |
 | --------- | --------- |
-| Enable/Disable Calibration^ | Enable or disable custom camera calibration. *button*  |
-| Camera Profile Adobe Standard^ | Applies the Adobe Standard profile. *button* |
-| Camera Profile Clear^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Deep^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Landscape^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Light^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Neutral^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Portrait^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Standard^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
-| Camera Profile Vivid^ | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. *button* |
+| Enable/Disable Calibration‽ | Enable or disable custom camera calibration. *button*  |
+| Camera Profile Adobe Standard‽ | Applies the Adobe Standard profile. *button* |
+| Camera Profile Clear‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Deep‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Landscape‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Light‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Neutral‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Portrait‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Standard‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
+| Camera Profile Vivid‽ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. *button* |
 | Shadow Tint | Corrects for any green or magenta tint in the shadow areas of the photo. |
 | Red Hue | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move.  |
 | Red Saturation | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. |
