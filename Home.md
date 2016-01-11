@@ -1,3 +1,11 @@
+#On this Page
+* <a href="#prerequisites">Prerequisites</a>
+* <a href="#version-history">Version History</a>
+* <a href="#installation">Installation</a>
+* <a href="#instructions">Instructions</a>
+* <a href="#updating-from-a-previous-version">Updating from a Previous Version</a>
+* <a href="#faqknown-issues">Faq/Known Issues</a>
+
 # Prerequisites
 1. Lightroom 6+ or Lightroom CC
 2. Any USB MIDI controller (e.g. Korg nanoKONTROL, behringer BCF2000)
