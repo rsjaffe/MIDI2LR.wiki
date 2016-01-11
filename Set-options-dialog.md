@@ -8,6 +8,8 @@ The *Presets* tab allows you to assign up to 20 predefined presets to actions in
 
 The **Paste selections** dialog allows you to specify which settings will be pasted using the **Paste Selected Settings** action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not. The **clear all** button unchecks all boxes, the **set all** button checks all boxes.
 
+Checking **Ask each time** will cause the Paste selections dialog to pop up whenever executing a **Paste Selected Settings** action. This allows you to customize the selections for each paste. By design, changes made in the pop up will not be saved to disk, as this may represent temporary preferences. Only changes made in the Options dialog will be saved. If you want to save a set of settings for **Paste selections**, open it up in the Options dialog then press ok.
+
 ## Profiles (version 0.8.9 and later only)
 
 The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Commands: Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles) for more information on how the program will behave when Profiles are used. There are three types of profile changes:
