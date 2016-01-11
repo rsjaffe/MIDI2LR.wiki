@@ -2,7 +2,7 @@ The table below lists the commands currently available in MIDI2LR for the **Deta
 
 | Detail |  |
 | --------- | --------- |
-| Enable/Disable Detail‽ | Enable or disable noise reduction and sharpening. *button*  |
+| Enable/Disable Detail**‽** | Enable or disable noise reduction and sharpening. *button*  |
 | Sharpness| Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixels’ contrast by the amount you specify. |
 | Sharpen Radius| Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. |
 | Sharpen Detail| Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. |
