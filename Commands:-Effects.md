@@ -1,12 +1,12 @@
-The table below lists the commands currently available in MIDI2LR for the **Effects** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **^** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
+The table below lists the commands currently available in MIDI2LR for the **Effects** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **‽** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
 
 | Effects |  |
 | --------- | --------- |
-| Enable/Disable Effects^ | Enable or disable effects. *button*  |
+| Enable/Disable Effects‽ | Enable or disable effects. *button*  |
 | Dehaze | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette�s surrounding pixels. Higher values increase the softening. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette’s surrounding pixels. Higher values increase the softening. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. |
 | Post Crop Vignette Style | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. |
 | Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps.  |
