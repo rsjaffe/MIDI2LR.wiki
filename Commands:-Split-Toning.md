@@ -2,7 +2,7 @@ The table below lists the commands currently available in MIDI2LR for the **Spli
 
 | Split Toning |    |
 | --------- | --------- |
-| Enable/Disable Split Toning‽ | Enable or disable split toning effects. *button*  |
+| Enable/Disable Split Toning**‽** | Enable or disable split toning effects. *button*  |
 | Split Toning Shadow Hue | Color of the tone for shadows. |
 | Split Toning Shadow Saturation | Strength of the effect.   |
 | Split Toning Highlight Hue | Color of the tone for highlights.   |
