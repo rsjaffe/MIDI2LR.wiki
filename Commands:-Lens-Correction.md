@@ -3,10 +3,10 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 
 | Lens Correction |  |
 | --------- | --------- |
-| Enable/Disable All Lens Corrections‽ | Enable or disable all lens corrections. *button*  |
+| Enable/Disable All Lens Corrections**‽** | Enable or disable all lens corrections. *button*  |
 | | **Basic Tab**  |
-| Enable/Disable Profile Corrections‽ | Automatic correction using a stored lens profile. |
-| Enable/Disable Remove Chromatic Aberration‽ | Automatically corrects blue-yellow and red-green fringes (lateral chromatic aberration). |
+| Enable/Disable Profile Corrections**‽** | Automatic correction using a stored lens profile. |
+| Enable/Disable Remove Chromatic Aberration**‽** | Automatically corrects blue-yellow and red-green fringes (lateral chromatic aberration). |
 | Perspective Upright | Cycles through the upright modes: auto, level, vertical, full and off. **This is removed as of version 0.8.0**. See next rows for replacements |
 | Perspective Upright Off | Upright mode off. *button* |
 | Perspective Upright Auto | Balanced level, aspect ratio, and perspective corrections. *button* |
@@ -41,14 +41,14 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. |
 | Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. |
 | Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. |
-| Lens Vignetting Amount‽ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. |
-| Lens Vignetting Midpoint‽ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. |
+| Lens Vignetting Amount**‽** | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. |
+| Lens Vignetting Midpoint**‽** | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. |
 | Reset Lens Manual Distortion Amount | Reset to default. *button* |
 | Reset Perspective Vertical | Reset to default. *button* |
 | Reset Perspective Horizontal | Reset to default. *button* |
 | Reset Perspective Rotate | Reset to default. *button* |
 | Reset Perspective Scale | Reset to default. *button* |
 | Reset Perspective Aspect | Reset to default. *button* |
-| Reset Lens Vignetting Amount‽ | Reset to default. *button* |
-| Reset Lens Vignetting Midpoint‽ | Reset to default. *button*  |
+| Reset Lens Vignetting Amount**‽** | Reset to default. *button* |
+| Reset Lens Vignetting Midpoint**‽** | Reset to default. *button*  |
 
