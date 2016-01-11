@@ -1,8 +1,8 @@
-The table below lists the commands currently available in MIDI2LR for the **Split Toning** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **^** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
+The table below lists the commands currently available in MIDI2LR for the **Split Toning** submenu. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders. Actions marked **‽** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
 
 | Split Toning |    |
 | --------- | --------- |
-| Enable/Disable Split Toning^ | Enable or disable split toning effects. *button*  |
+| Enable/Disable Split Toning‽ | Enable or disable split toning effects. *button*  |
 | Split Toning Shadow Hue | Color of the tone for shadows. |
 | Split Toning Shadow Saturation | Strength of the effect.   |
 | Split Toning Highlight Hue | Color of the tone for highlights.   |
@@ -13,4 +13,3 @@ The table below lists the commands currently available in MIDI2LR for the **Spli
 | Reset Split Toning Highlight Hue | Reset to default. *button*  |
 | Reset Split Toning Highlight Saturation | Reset to default. *button*  |
 | Reset Split Toning Balance | Reset to default. *button*  |
-
