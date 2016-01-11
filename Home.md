@@ -1,10 +1,5 @@
 #On this Page
-* <a href="#prerequisites">Prerequisites</a>
-* <a href="#version-history">Version History</a>
-* <a href="#installation">Installation</a>
-* <a href="#instructions">Instructions</a>
-* <a href="#updating-from-a-previous-version">Updating from a Previous Version</a>
-* <a href="#faqknown-issues">Faq/Known Issues</a>
+[Prerequisites](#prerequisites) | [Version History](#version-history) | [Installation](#installation) | [Instructions](#instructions) | [Updating from a Previous Version](#updating-from-a-previous-version) | [Faq/Known Issues](#faqknown-issues)
 
 # Prerequisites
 1. Lightroom 6+ or Lightroom CC
