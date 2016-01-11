@@ -25,15 +25,15 @@ In the develop module, switching from a specialized profile (e.g., color mixer p
 MIDI2LR understand the following situations in Lightroom, and you can assign a profile to one or more of these.
 
 | Change to Module | Change to Develop Tool | Change to Develop Panel | MIDI2LR Profile Command |
-| --- | ----- | ---------- | ----------- |
-| Book | Brush Adjustments | Basic Adjustments | Profile 1 |
-| Develop | Crop | Camera Calibration | Profile 2 |
-| Library | Dust  | Color Adjustments | Profile 3 |
-| Map | Graduated Filter | Detail | Profile 4 |
-| Print | Loupe | Effects | Profile 5 |
-| Slideshow |   Radial Filter | Lens Corrections | Profile 6 |
-| Web | Red-Eye | Split Toning |Profile 7 |
-|  |  |  Tone Curve | Profile 8 |
-|  |  |  | Profile 9 |
-|  |  |  |  Profile 10 |
+| --------  | ----------------  | -----------------  | ---------- |
+| Book      | Brush Adjustments | Basic Adjustments  | Profile 1  |
+| Develop   | Crop              | Camera Calibration | Profile 2  |
+| Library   | Dust              | Color Adjustments  | Profile 3  |
+| Map       | Graduated Filter  | Detail             | Profile 4  |
+| Print     | Loupe             | Effects            | Profile 5  |
+| Slideshow | Radial Filter     | Lens Corrections   | Profile 6  |
+| Web       | Red-Eye           | Split Toning       | Profile 7  |
+|           |                   | Tone Curve         | Profile 8  |
+|           |                   |                    | Profile 9  |
+|           |                   |                    | Profile 10 |
 
