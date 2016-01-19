@@ -30,9 +30,7 @@ The **Other settings** tab, surprisingly enough, accesses other settings. Curren
 
 Limits allows you to reduce the total range a control can be moved to allow for finer adjustments. For example, most people would not use the broad Temperature range (all the way to 50000 for digital negatives and HDR images), so restricting it is worthwhile. Moving the sliders will change the minimum and maximum limits for each parameter. Fine changes can be made with the left and right arrow keys, coarser changes by holding the shift key down while using the arrow keys. If you accidentally make the minimum greater than the maximum, the program will simply swap the two when you save it. *Reset to defaults* sets the limits to the program defaults.
 
-Note that the range for a given parameter varies according to what type of image you are working with, such as jpg, DNG, or HDR. 
-
-Because range does vary, the limits dialog will sense the ranges applicable to the currently-selected photo and display that for adjustment. If no photo is selected, the limits options will be hidden, since the program will be unable to identify the appropriate range.
+Note that the range for a given parameter varies according to what type of image you are working with, such as jpg, DNG, or HDR. Because range does vary, the limits dialog will sense the ranges applicable to the currently-selected photo and display that for adjustment. If no photo is selected or you are not in the Develop module, the limits options will be hidden, since the program will be unable to identify the appropriate range.
 
 If you change to a different type of photo, only previously-set parameter limits that are still applicable will be used. To adjust other parameters, return to the limits section of the dialog. For example, an HDR photo has an exposure range of -10 to +10 and a Temperature range of 2000 to 50000, while a DNG has an exposure range of -5 to +5 and a Temperature range of 2000 to 50000. Since the range for Temperature is identical, adjusting the limits for a DNG will also adjust the limits for an HDR image. Conversely, adjusting the exposure range only affects the DNG range. If you switch to an HDR image, the exposure limits will change to whatever you have set up for HDR images, or -10 to +10 if no limits have been set for that mode.
 
@@ -70,7 +68,6 @@ For example, if you wanted to add *Vibrance* limits, the lines in Limits.lua aft
 --hidden 
 local DisplayOrder           = {'Temperature','Tint','Exposure','Vibrance'}
 ```
-
 
 
 
