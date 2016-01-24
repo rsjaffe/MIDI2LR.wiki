@@ -1,4 +1,4 @@
-The two tables below list the commands currently available in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.  Actions marked **‽** are experimental. The function is not documented in the Lightroom Software Development Kit (SDK), and may not always function as expected.
+The two tables below list the commands currently available in MIDI2LR for the **HSL / Color / B&W** and the **Reset HSL / Color / B&W** submenus. Controls marked *button* are intended to be used with a button or key, and unmarked controls are for faders or encoders.  Actions marked **‽** are experimental: those actions are not documented in the Lightroom Software Development Kit (SDK), and may not always behave as expected.
 
 | HSL / Color / B&W |  |
 | ----------- | ------------ |
