@@ -16,7 +16,7 @@
 4. The MIDI2LR application should automatically launch. If it is closed, it can be launched by going to File⇢Plug-in Extras⇢Start MIDI2LR
 5. Moving any controllers will populate the mapping table and allow you to set functions. You can also save/load mappings.
 
-If you need more details, <a href="http://regex.info/blog/lightroom-goodies/plugin-installation" target="_blank">Jeffrey Friedl has extensive plugin installation instructions</a>.
+If you need more details, <a href="http://regex.info/blog/lightroom-goodies/plugin-installation" target="_blank">Jeffrey Friedl has extensive generic plugin installation instructions</a>.
 
 # Instructions
 The rest of this wiki has details about the various software features.

@@ -69,4 +69,7 @@ For example, if you wanted to add *Vibrance* limits, the lines in Limits.lua aft
 local DisplayOrder           = {'Temperature','Tint','Exposure','Vibrance'}
 ```
 
+### Show Status and Activity
+
+If you enable the **Show Status and Activity** checkbox, each time you adjust a slider or knob, the name of the control and the current value will be temporarily displayed on the Lightroom Screen in a small overlay of the picture. If the control is being ignored because Pickup Mode is enabled and the control is too far from the current setting, the current setting will also be displayed, to the right of the control value. This makes it easier to see which direction the control has to be moved to enable pickup.
 

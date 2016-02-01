@@ -1,3 +1,20 @@
+## version 0.9.5
+* Significant under-the-hood changes to increase reliability. For example, recursion guard for change observer, use of cross-platform string and file system Lightroom functions in place of Lua built-ins.
+* Application switched to database-driven model: this tames the complexity and allows for more program logic verification.
+* Documentation is also driven by the database, for consistent terminology and ease of updating.
+* Can show notification in Lightroom window when profile changed ([configurable in Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog)).
+* Selective paste group toggle buttons added (Basic Tone, Color, Noise Reduction, Lens Corrections, Effects).
+* Actions added: Extend selection one to the left or right.
+* Action handling modified to increase application speed. (mainly by going to hash table for command mapping).
+* Application startup sped up by putting startup completely inside asynchronous task.
+* Parameters added: Local adjustments (for brush, radial filter, gradient filter). These only work when the local adjustment tool is active.
+* Can show notification in Lightroom window of parameter and value when changed, with additional information when pickup mode is enabled and control is outside of pickup range ([configurable in Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog)).
+* Icon updated (thank you Brad Siefert).
+* A number of bugs squashed.
+
+## versions 0.9.1 to 0.9.4
+* Assorted bug fixes
+
 ## version 0.9.0
 * Profile switching added! Carefully review the instructions at https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles and https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog before using.
 * Significant increase in Adobe's built in translations capability to make vast majority of plugin interface automatically translated to user's language (for the languages supported by Adobe).
