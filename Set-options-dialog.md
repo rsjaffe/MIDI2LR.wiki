@@ -21,6 +21,8 @@ The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR a
 
 All profile files need to be in the same directory. If you want to assign the file *MIDI2LRProfA.xml* to *Profile 1*, you would type *MIDI2LRProfA.xml* in the box to the right of *Profile 1*. The dialog box is aware of the .xml files in your current profile directory, and will assist in completing the file's name. You can always add a file name that isn't currently in the directory by ignoring the autocomplete suggestions, but will need to have the file in the proper location when using it later.
 
+Selecting the *Notify when profile changes* checkbox will cause Lightroom to show a brief notification in part of its window when the profile changes.
+
 
 ## Other settings
 
