@@ -2,7 +2,7 @@
 * Significant under-the-hood changes to increase reliability. For example, recursion guard for change observer, use of cross-platform string and file system Lightroom functions in place of Lua built-ins.
 * Application switched to database-driven model: this tames the complexity and allows for more program logic verification.
 * Documentation is also driven by the database, for consistent terminology and ease of updating.
-* Can show notification in Lightroom window when profile changed ([configurable in Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog#show-status-and-activity)).
+* Can show notification in Lightroom window when profile changed ([configurable in Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog#profiles)).
 * Selective paste group toggle buttons added (Basic Tone, Color, Noise Reduction, Lens Corrections, Effects).
 * Actions added: Extend selection one to the left or right.
 * Action handling modified to increase application speed. (mainly by going to hash table for command mapping).
