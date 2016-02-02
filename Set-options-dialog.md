@@ -57,7 +57,7 @@ Whenever you're in doubt about whether a particular type of image has the approp
 
 #### Customizing the limits dialog
 
-The limits dialog defaults to showing only **Temperature**, **Tint**, and **Exposure**. It is very easy to experiment with other parameter limits as well. First, on the **[Limits: Available Parameters page of the wiki](https://github.com/rsjaffe/MIDI2LR/wiki/Limits:-Available-Parameters)**, find the adjustment for which you want to set limits. Be aware that some of the items (such as *ToneCurveName*) are not numeric adjustments and not appropriate for limits. Copy down the exact spelling and capitalization of the control. Then, using a text editor, open up Limits.lua from the plugin directory. Near the top of the file you will see the following code:
+The limits dialog defaults to showing only **Temperature**, **Tint**, and **Exposure**. It is very easy to experiment with other parameter limits as well. First, on the **[Limits: Available Parameters page of the wiki](https://github.com/rsjaffe/MIDI2LR/wiki/Limits:-Available-Parameters)**, find the adjustment for which you want to set limits. Copy down the exact spelling and capitalization of the control. Then, using a text editor, open up Limits.lua from the plugin directory. Near the top of the file you will see the following code:
 ```lua
 --hidden 
 local DisplayOrder           = {'Temperature','Tint','Exposure'}
