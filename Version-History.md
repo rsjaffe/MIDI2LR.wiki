@@ -4,6 +4,7 @@
 * Enable/disable tone curve toggle added.
 * Blacks, Whites and Dehaze added to local adjustments.
 * Even more code cleanup.
+* Fix for LR bug, where basic adjustments panel not revealed when Contrast is adjusted.
 
 ## version 0.9.5
 * Significant under-the-hood changes to increase reliability. For example, recursion guard for change observer, use of cross-platform string and file system Lightroom functions in place of Lua built-ins.
