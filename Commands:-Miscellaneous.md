@@ -11,11 +11,13 @@ Note that the crop adjustments are affected by whether the aspect ratio is locke
 | Zoom In Some | *button* |
 | Zoom Out Some | *button* |
 | Zoom Out | *button* |
-| Toggle Zoom Off/On | *button* |
-| Crop Angle※ | Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. It may be better to use the [Perspective Rotate in the Lens Corrections](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Lens-Correction) set of actions. |
+| Enable/Disable Zoom | *button* |
+| Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. |
+| Crop Angle※ | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. |
 | Crop - Bottom※ | Adjust bottom of crop rectangle. |
 | Crop - Left※ | Adjust left side of crop rectangle. |
 | Crop - Right※ | Adjust right side of crop rectangle. |
 | Crop - Top※ | Adjust top of crop rectangle. |
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* |
+| Reset Straighten Angle | Reset crop angle. *button* |
 

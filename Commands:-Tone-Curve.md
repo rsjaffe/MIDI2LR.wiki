@@ -4,6 +4,7 @@ The table below lists the commands currently available in MIDI2LR for the **Tone
 
 | Tone Curve | |
 | ----- | -------|
+| Enable Tone Curve※ | Enable or disable tone curve. *button* |
 | Dark Tones | Adjust darks. |
 | Light Tones | Adjust lights. |
 | Shadow Tones | Adjust shadows. |
