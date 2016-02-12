@@ -8,7 +8,7 @@ Following is a list of all commands that can be added to the Limits dialog follo
 | Tint | Tint |
 | Exposure | Exposure |
 | Contrast | Contrast |
-| Highlights | Highlights (Recovery in PV2003 and PV2010) |
+| Highlights | Highlights (Highlight Recovery in PV2003 and PV2010) |
 | Brightness | Brightness |
 | Shadows | Shadows (Fill Light in PV2003 and PV2010) |
 | Whites | Whites (no effect in PV2003 and PV2010) |
@@ -104,22 +104,25 @@ Following is a list of all commands that can be added to the Limits dialog follo
 | GreenSaturation | Green Saturation Calibration |
 | BlueHue | Blue Hue Calibration |
 | BlueSaturation | Blue Saturation Calibration |
-| local_Temperature | Local Temperature (PV2012) |
-| local_Tint | Local Tint (PV2012) |
-| local_Exposure | Local Exposure (PV2010 and PV2012) |
-| local_Contrast | Local Contrast (PV2010 and PV2012) |
-| local_Highlights | Local Highlights (PV2012) |
-| local_Shadows | Local Shadows (PV2012) |
-| local_Clarity | Local Clarity (PV2010 and PV2012) |
-| local_Saturation | Local Saturation (PV2010 and PV2012) |
-| local_Sharpness | Local Sharpness (PV2010 and PV 2012) |
-| local_LuminanceNoise | Local Luminance Noise (PV2012) |
-| local_Moire | Local Moire (PV2012) |
-| local_Defringe | Local Defringe (PV2012) |
+| local_Temperature | Local Adjustments Temp. (PV2012) |
+| local_Tint | Local Adjustments Tint (PV2012) |
+| local_Exposure | Local Adjustments Exposure (PV2010 and PV2012) |
+| local_Contrast | Local Adjustments Contrast (PV2010 and PV2012) |
+| local_Highlights | Local Adjustments Highlights (PV2012) |
+| local_Shadows | Local Adjustments Shadows (PV2012) |
+| local_Whites2012 | Local Adjustments Whites (PV2012) |
+| local_Blacks2012 | Local Adjustments Blacks (PV2012) |
+| local_Clarity | Local Adjustments Clarity (PV2010 and PV2012) |
+| local_Dehaze | Local Adjustments Dehaze (PV2012) |
+| local_Saturation | Local Adjustments Saturation (PV2010 and PV2012) |
+| local_Sharpness | Local Adjustments Sharpness (PV2010 and PV2012) |
+| local_LuminanceNoise | Local Adjustments Luminence Noise Reduction (PV2012) |
+| local_Moire | Local Adjustments Moire (PV2012) |
+| local_Defringe | Local Adjustments Defringe (PV2012) |
 | local_ToningLuminance | Local Toning Luminance (PV2010) |
+| straightenAngle | Straighten Angle |
 | CropAngle | Crop Angle |
 | CropBottom | Crop - Bottom |
 | CropLeft | Crop - Left |
 | CropRight | Crop - Right |
 | CropTop | Crop - Top |
-
