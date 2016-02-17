@@ -1,3 +1,11 @@
+## version 0.9.7
+Primary reason for this release is to correct an important bug in the last release. Turns out that Lightroom has a bug--if you change panels shortly before moving a control, the control is ignored. This occurs with Contrast, as Lightroom has another bug that doesn't properly change panels when Contrast is adjusted. Moving the panel change to after moving the control fixed this bug.
+
+Also in this release,
+
+* Updated version notification will only show the first time a new version appears. This is for those people who do not want to update to a particular version, so they won't keep getting bugged by the update notification.
+* Work done to reduce chance of OS X app shutdown error when manually closing the app. This is a benign error, but annoying. Changes have been made to the shutdown logic that should avert this.
+
 ## version 0.9.6
 * *Straighten Angle* added as replacement for hard-to-use *Crop Angle*.
 * More translations for plugin.
