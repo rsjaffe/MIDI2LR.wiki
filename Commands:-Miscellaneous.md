@@ -70,7 +70,7 @@ OS X users do not have access to the keystroke commands unless they [follow the 
 | Increase Size | Increase Spot or Brush size (**]**). *button* |
 | Decrease Size | Decrease Spot or Brush size (**[**). *button* |
 | Increase Feathering | Increase brush feathering (**shift ]**). *button* |
-| Decrease Feathering | Decrease brush feathering (**shift [. *button* |
+| Decrease Feathering | Decrease brush feathering (**shift [**). *button* |
 | HDR... | Merge to HDR with Dialog (**control/command h**). *button* |
 | HDR | Merge to HDR, skip dialog (**control/command shift h**). *button* |
 | Panorama... | Merge to Panorama with dialog (**control/command m**). *button* |
