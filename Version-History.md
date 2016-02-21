@@ -1,5 +1,5 @@
 ## version 0.9.8
-*Sending Keys to Lightroom added! Note that this is still in beta for OS X. If you are using OS X, please read information at end of 0.9.8 release notes for instructions. All commands sending keys are currently in the *miscellaneous* menu. They will be moved to other menus after people are comfortable with their functionality. [See the documentation for the miscellaneous menu for details](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Miscellaneous).
+* Sending Keys to Lightroom added! Note that this is still in beta for OS X. If you are using OS X, please read information at end of 0.9.8 release notes for instructions. All commands sending keys are currently in the *miscellaneous* menu. They will be moved to other menus after people are comfortable with their functionality. [See the documentation for the miscellaneous menu for details](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Miscellaneous).
 
 ###OS X Users
 I have not received sufficient feedback from the alpha test to verify that this works in OS X, and I do not have an OS X version of Lightroom to test this on, so I depend upon feedback. The default application in this distribution omits send keys functionality. If you want to test it and provide feedback, please do the following:
