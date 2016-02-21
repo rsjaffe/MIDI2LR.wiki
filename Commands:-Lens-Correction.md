@@ -46,4 +46,3 @@ The table below lists the commands currently available in MIDI2LR for the **Lens
 | Reset Perspective Aspect | Reset to default. *button* |
 | Reset Vignette Amount※ | Reset to default. *button* |
 | Reset Vignette Midpoint※ | Reset to default. *button* |
-
