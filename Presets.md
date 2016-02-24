@@ -1,4 +1,4 @@
-Step 1: Follow the instructions at [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog). This assigns preset numbers to selected presets.
+Step 1: Follow the instructions at [Plugin Options Dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog). This assigns preset numbers to selected presets.
 
 Step 2: In the app, assign the preset numbers to buttons.
 
