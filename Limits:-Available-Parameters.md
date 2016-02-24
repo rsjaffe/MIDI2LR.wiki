@@ -1,4 +1,4 @@
-You can add other parameters to the Limits dialog if you wish. [The limits section of the Options Dialog wiki page has details](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog#customizing-the-limits-dialog).
+You can add other parameters to the Limits dialog if you wish. [The limits section of the Plugin Options Dialog wiki page has details](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#limits).
 
 Following is a list of all commands that can be added to the Limits dialog following the instructions on that page. Please use this sparingly, as adding many limits might slow down the application. If you find some parameters for which limits are particularly useful, please [open an issue](https://github.com/rsjaffe/MIDI2LR/issues) so I can set it up for inclusion in the baseline application.
 
