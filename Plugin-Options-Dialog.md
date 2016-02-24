@@ -2,7 +2,7 @@ The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ M
 
 ## Presets
 
-The *Presets* tab allows you to assign up to 20 predefined develop presets to actions in MIDI2LR. Each list represents one preset. As you select a preset in the scrolling list, the *Selected presets* box to the right will update its list of actions assignments. The [Commands: Presets page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Presets) has full instructions for editing and using presets.
+The *Presets* tab allows you to assign up to 20 predefined develop presets to actions in MIDI2LR. Each list represents one preset. As you select a preset in the scrolling list, the *Selected presets* box to the right will update its list of actions assignments. The [Commands: Presets page](https://github.com/rsjaffe/MIDI2LR/wiki/Presets) has full instructions for editing and using presets.
 
 ## Paste selections
 
@@ -12,7 +12,7 @@ Checking **Ask each time** will cause the Paste selections dialog to pop up when
 
 ## Profiles
 
-The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Commands: Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands:-Profiles) for more information on how the program will behave when Profiles are used. There are three types of profile changes:
+The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Commands: Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Profiles) for more information on how the program will behave when Profiles are used. There are three types of profile changes:
 
 1. You press a button assigned to a profile action, such as *Profile 1*.
 1. You change to a different module or develop tool, either through an action on your MIDI controller, or directly in Lightroom.
