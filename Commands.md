@@ -6,7 +6,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 ###Key Strokes
 
-Key stroke commands are distinguished by having in their descriptions the keystrokes shown within parentheses. All commands sending keystrokes should be considered experimental for OS X users, as this has not been fully tested in that operating system. If you do not see a function here you want, please [open an issue](https://github.com/rsjaffe/MIDI2LR/issues) and I'll look to add it. I won't be added keystroke commands that duplicate commands already in MIDI2LR, as the commands already in the program directly interact with Lightroom, instead of sending keys, and are therefor more reliable and more likely to work cross-platforms. Please read the release notes if you have OS X, and help us get keystrokes working by following the directions and submitting feedback. Thanks.
+Key stroke commands are distinguished by having in their descriptions the keystrokes shown within parentheses. All commands sending keystrokes should be considered experimental for OS X users, as this has not been fully tested in that operating system. If you do not see a function here you want, please [open an issue](https://github.com/rsjaffe/MIDI2LR/issues) and I'll look to add it. I won't be adding keystroke commands that duplicate commands already in MIDI2LR, as the commands already in the program directly interact with Lightroom, instead of sending keys, and are therefor more reliable and more likely to work cross-platforms. Please read the release notes if you have OS X, and help us get keystrokes working by following the directions and submitting feedback. Thanks.
 
 
 
