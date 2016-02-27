@@ -1,3 +1,15 @@
+## version 0.9.9
+
+Version 0.9.8, because of its major changes, was in beta for the whole cycle. This version, 0.9.9, has few changes from 0.9.8, but there is more assurance that the new functions work. Please note the information below (under 0.9.8) regarding OS X. If there are key strokes you'd like to see in the app, [please post an issue](https://github.com/rsjaffe/MIDI2LR/issues) with the request. Also, if you are using a keyboard other than US/UK and have issues with the keystroke buttons, [please post an issue](https://github.com/rsjaffe/MIDI2LR/issues) and list the commands that worked and those that didn't, along with your keyboard language and system language.
+
+Improvements include:
+
+* Sending Keys to Lightroom added! Note that this is still in beta for OS X. If you are using OS X, please read information below. Sending Keys works slightly differently in windows and OS X. In windows, LR does not have to be the "foreground" application for this to work. Pressing a button associated with a keystroke will bring LR to the foreground. In OS X, LR must be in the foreground. Otherwise, whatever application is in the foreground will be the one receiving the keystrokes. This shouldn't be an issue normally, but if you are having problems in OS X, click on the LR application to ensure it is in the foreground.
+* Contrast bug fixed as is the issue with saving Limits.
+* Menus are significantly rearranged to make it easier to find commands. All commands are now listed on a single page in the Wiki. See https://github.com/rsjaffe/MIDI2LR/wiki/Commands for a comprehensive list of the commands and their menus.
+* You can have 40 presets, instead of just 20. (Yes, someone really needed this change.)
+* Reliability improvements, including more guards against reentering functions too early in response to events.
+
 ## version 0.9.8
 * Sending Keys to Lightroom added! Note that this is still in beta for OS X. If you are using OS X, please read information at end of 0.9.8 release notes for instructions. 
 * This second beta fixes the Contrast bug and the issue with saving Limits. It also rearranges the menus. See https://github.com/rsjaffe/MIDI2LR/wiki/Commands for a comprehensive list of the commands and their menus.
