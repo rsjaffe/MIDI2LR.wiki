@@ -7,7 +7,7 @@ Improvements include:
 * Sending Keys to Lightroom added! Note that this is still in beta for OS X. If you are using OS X, please read information below. Sending Keys works slightly differently in windows and OS X. In windows, LR does not have to be the "foreground" application for this to work. Pressing a button associated with a keystroke will bring LR to the foreground. In OS X, LR must be in the foreground. Otherwise, whatever application is in the foreground will be the one receiving the keystrokes. This shouldn't be an issue normally, but if you are having problems in OS X, click on the LR application to ensure it is in the foreground.
 * Contrast bug fixed as is the issue with saving Limits.
 * Menus are significantly rearranged to make it easier to find commands. All commands are now listed on a single page in the Wiki. See https://github.com/rsjaffe/MIDI2LR/wiki/Commands for a comprehensive list of the commands and their menus.
-* You can have 40 presets, instead of just 20. (Yes, someone really needed this change.)
+* You can have 40 presets, instead of just 20. (Yes, someone really ~~needed~~ <u>wanted</u> this change.)
 * Reliability improvements, including more guards against reentering functions too early in response to events.
 
 ## version 0.9.8
