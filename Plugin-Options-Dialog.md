@@ -2,15 +2,21 @@ The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ M
 
 ## Presets
 
+![Preset Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogPreset.png)
+
 The *Presets* tab allows you to assign up to 40 predefined develop presets to actions in MIDI2LR. Each list represents one preset. As you select a preset in the scrolling list, the *Selected presets* box to the right will update its list of actions assignments. The [Presets page](https://github.com/rsjaffe/MIDI2LR/wiki/Presets) has full instructions for editing and using presets.
 
 ## Paste selections
+
+![Paste Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogPaste.png)
 
 The **Paste selections** dialog allows you to specify which settings will be pasted using the **Paste Selected Settings** action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not. The **clear all** button unchecks all boxes, the **set all** button checks all boxes.
 
 Checking **Ask each time** will cause the Paste selections dialog to pop up whenever executing a **Paste Selected Settings** action. This allows you to customize the selections for each paste. By design, changes made in the pop up will not be saved to disk, as this may represent temporary preferences. Only changes made in the Options dialog will be saved. If you want to save a set of settings for **Paste selections**, open it up in the Options dialog then press ok.
 
 ## Profiles
+
+![Profiles Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogProfiles.png)
 
 The **Profiles** tab allows you to assign control-map profiles for the MIDI2LR app. Please review the [wiki's Profiles page](https://github.com/rsjaffe/MIDI2LR/wiki/Profiles) for more information on how the program will behave when Profiles are used. There are three types of profile changes:
 
@@ -26,7 +32,9 @@ Selecting the *Notify when profile changes* checkbox will cause Lightroom to sho
 
 ## Other settings
 
-The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits. Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
+![Other Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogOther.png)
+
+The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits and a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity). Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
 
 ### Limits
 
@@ -74,4 +82,3 @@ local DisplayOrder           = {'Temperature','Tint','Exposure','Vibrance'}
 ### Show Status and Activity
 
 If you enable the **Show Status and Activity** checkbox, each time you adjust a slider or knob, the name of the control and the current value will be temporarily displayed on the Lightroom Screen in a small overlay of the picture. If the control is being ignored because Pickup Mode is enabled and the control is too far from the current setting, the current setting will also be displayed, to the right of the control value. This makes it easier to see which direction the control has to be moved to enable pickup.
-
