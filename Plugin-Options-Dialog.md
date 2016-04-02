@@ -34,7 +34,7 @@ Selecting the *Notify when profile changes* checkbox will cause Lightroom to sho
 
 ![Other Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogOther.png)
 
-The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits and a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity). Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
+The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), control for tracking delay, and shortcut key assignments. Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
 
 ### Limits
 
@@ -82,3 +82,11 @@ local DisplayOrder           = {'Temperature','Tint','Exposure','Vibrance'}
 ### Show Status and Activity
 
 If you enable the **Show Status and Activity** checkbox, each time you adjust a slider or knob, the name of the control and the current value will be temporarily displayed on the Lightroom Screen in a small overlay of the picture. If the control is being ignored because Pickup Mode is enabled and the control is too far from the current setting, the current setting will also be displayed, to the right of the control value. This makes it easier to see which direction the control has to be moved to enable pickup.
+
+### Tracking Delay
+
+This controls how long LR waits before committing changes you have made with MIDI2LR controls. The shorter the delay, the more history entries there will be, which may be a good thing or a bad thing. I recommend leaving it at the default setting unless you have particular issues with how history is being recorded.
+
+### Keyboard Shortcuts
+
+This allows you to assign custom keyboard shortcuts to commands *Key 1* through *Key 40*. In any module, you can display module shortcuts by going to the LR help menu. The Lightroom Queen has an excellent [listing of shortcuts (for English keyboards)](http://www.lightroomqueen.com/keyboard-shortcuts/).
