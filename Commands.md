@@ -6,7 +6,53 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 ###Key Strokes
 
-Key stroke commands are distinguished by having in their descriptions the keystrokes shown within parentheses. All commands sending keystrokes should be considered experimental for OS X users, as this has not been fully tested in that operating system. If you do not see a function here you want, please [open an issue](https://github.com/rsjaffe/MIDI2LR/issues) and I'll look to add it. I won't be adding keystroke commands that duplicate commands already in MIDI2LR, as the commands already in the program directly interact with Lightroom, instead of sending keys, and are therefor more reliable and more likely to work cross-platforms. Please read the release notes if you have OS X, and help us get keystrokes working by following the directions and submitting feedback. Thanks.
+Key stroke commands are distinguished by having in their descriptions the keystrokes shown within parentheses. See note below as these key stroke commands will be replaced in the next version with the "Key 1...Key 40" commands. All commands sending keystrokes should be considered experimental for OS X users, as this has not been fully tested in that operating system. If you do not see a function here you want, please [open an issue](https://github.com/rsjaffe/MIDI2LR/issues) and I'll look to add it. I won't be adding keystroke commands that duplicate commands already in MIDI2LR, as the commands already in the program directly interact with Lightroom, instead of sending keys, and are therefor more reliable and more likely to work cross-platforms. Please read the release notes if you have OS X, and help us get keystrokes working by following the directions and submitting feedback. Thanks.
+
+**Note**: Please use the "Key 1...Key 40" key assignments and define the keystrokes used in the Options dialog of the plugin under "other". The predefined keystroke commands were confusing to some and are not applicable across languages, as Adobe uses different key assignments for different languages.
+
+| General |  |
+| Keyboard Shortcuts for User |  |
+| ---- | ---- |
+| Key 1 | Key 1. *button* |
+| Key 2 | Key 2. *button* |
+| Key 3 | Key 3. *button* |
+| Key 4 | Key 4. *button* |
+| Key 5 | Key 5. *button* |
+| Key 6 | Key 6. *button* |
+| Key 7 | Key 7. *button* |
+| Key 8 | Key 8. *button* |
+| Key 9 | Key 9. *button* |
+| Key 10 | Key 10. *button* |
+| Key 11 | Key 11. *button* |
+| Key 12 | Key 12. *button* |
+| Key 13 | Key 13. *button* |
+| Key 14 | Key 14. *button* |
+| Key 15 | Key 15. *button* |
+| Key 16 | Key 16. *button* |
+| Key 17 | Key 17. *button* |
+| Key 18 | Key 18. *button* |
+| Key 19 | Key 19. *button* |
+| Key 20 | Key 20. *button* |
+| Key 21 | Key 21. *button* |
+| Key 22 | Key 22. *button* |
+| Key 23 | Key 23. *button* |
+| Key 24 | Key 24. *button* |
+| Key 25 | Key 25. *button* |
+| Key 26 | Key 26. *button* |
+| Key 27 | Key 27. *button* |
+| Key 28 | Key 28. *button* |
+| Key 29 | Key 29. *button* |
+| Key 30 | Key 30. *button* |
+| Key 31 | Key 31. *button* |
+| Key 32 | Key 32. *button* |
+| Key 33 | Key 33. *button* |
+| Key 34 | Key 34. *button* |
+| Key 35 | Key 35. *button* |
+| Key 36 | Key 36. *button* |
+| Key 37 | Key 37. *button* |
+| Key 38 | Key 38. *button* |
+| Key 39 | Key 39. *button* |
+| Key 40 | Key 40. *button* |
 
 | General |  |
 | ---- | ---- |
@@ -98,9 +144,10 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Develop |  |
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* |
+| Enable Auto Sync | Toggle Auto Sync (**control/command alt/option shift a**). *button* |
 | Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* |
 | Paste Settings | Pastes all develop settings. *button* |
-| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* |
+| Paste Selected Settings | Pastes only those settings checked in the **Options�Paste Selections** dialog. *button* |
 | Paste From Previous | Paste settings from previous (**control/command alt/option v**). *button* |
 | Match Exposures | Match exposures (**control/command alt/option shift m**). *button* |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* |
@@ -121,19 +168,19 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Basic Tone |  |
 | ---- | ---- |
 | Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* |
-| White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* |
-| White Balance Auto※ | Have Lightroom determine Temperature and Tint. *button* |
-| White Balance Cloudy※ | Use cloudy white balance. *button* |
-| White Balance Daylight※ | Use daylight white balance. *button* |
-| White Balance Flash※ | Use flash white balance. *button* |
-| White Balance Fluorescent※ | Use fluorescent white balance. *button* |
-| White Balance Shade※ | Use shade white balance. *button* |
-| White Balance Tungsten※ | Use tungsten white balance. *button* |
+| White Balance As Shot? | Use Temperature and Tint as determined by camera. *button* |
+| White Balance Auto? | Have Lightroom determine Temperature and Tint. *button* |
+| White Balance Cloudy? | Use cloudy white balance. *button* |
+| White Balance Daylight? | Use daylight white balance. *button* |
+| White Balance Flash? | Use flash white balance. *button* |
+| White Balance Fluorescent? | Use fluorescent white balance. *button* |
+| White Balance Shade? | Use shade white balance. *button* |
+| White Balance Tungsten? | Use tungsten white balance. *button* |
 | Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. |
 | Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. |
 | Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. |
 | Contrast | Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast. |
-| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. |
+| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover �blown out� highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. |
 | Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV2003 or PV2010) |
 | Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. |
 | Whites (no effect in PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. |
@@ -156,7 +203,7 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Tone Curve |  |
 | ---- | ---- |
 | Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* |
-| Enable Tone Curve※ | Enable or disable tone curve. *button* |
+| Enable Tone Curve? | Enable or disable tone curve. *button* |
 | Dark Tones | Adjust darks. |
 | Light Tones | Adjust lights. |
 | Shadow Tones | Adjust shadows. |
@@ -175,7 +222,7 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Color Adjustments |  |
 | ---- | ---- |
 | Show Color Adjustments | Open Mixer Panel in Develop Module. *button* |
-| Enable Color Adjustments※ | Enable or disable color adjustments. *button* |
+| Enable Color Adjustments? | Enable or disable color adjustments. *button* |
 | Saturation Adjustment Red | Changes the color vividness or purity of the color. |
 | Saturation Adjustment Orange | Changes the color vividness or purity of the color. |
 | Saturation Adjustment Yellow | Changes the color vividness or purity of the color. |
@@ -200,8 +247,8 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Luminance Adjustment Blue | Changes the brightness of the color range. |
 | Luminance Adjustment Purple | Changes the brightness of the color range. |
 | Luminance Adjustment Magenta | Changes the brightness of the color range. |
-| Convert to Grayscale※ | Enable/disable gray scale conversion. *button* |
-| Enable Grayscale Mix※ | Enable or disable black and white mix. *button* |
+| Convert to Grayscale? | Enable/disable gray scale conversion. *button* |
+| Enable Grayscale Mix? | Enable or disable black and white mix. *button* |
 | Gray Mixer Red | Red contribution to luminance. |
 | Gray Mixer Orange | Orange contribution to luminance. |
 | Gray Mixer Yellow | Yellow contribution to luminance. |
@@ -249,7 +296,7 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Split Toning |  |
 | ---- | ---- |
 | Show Split Toning | Open Split Toning Panel in Develop Module. *button* |
-| Enable Split Toning※ | Enable or disable split toning effects. *button* |
+| Enable Split Toning? | Enable or disable split toning effects. *button* |
 | Shadow Hue | Color of the tone for shadows. |
 | Shadow Saturation | Strength of the effect. |
 | Highlight Hue | Color of the tone for highlights. |
@@ -264,8 +311,8 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Detail |  |
 | ---- | ---- |
 | Show Detail | Open Detail Panel in Develop Module. *button* |
-| Enable Detail※ | Enable or disable noise reduction and sharpening. *button* |
-| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. |
+| Enable Detail? | Enable or disable noise reduction and sharpening. *button* |
+| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixels’ contrast by the amount you specify. |
 | Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. |
 | Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. |
 | Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. |
@@ -289,7 +336,7 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Lens Corrections |  |
 | ---- | ---- |
 | Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* |
-| Enable Lens Corrections※ | Enable or disable all lens corrections. *button* |
+| Enable Lens Corrections? | Enable or disable all lens corrections. *button* |
 | Perspective Correction Off | Upright mode off. *button* |
 | Perspective Correction Auto | Balanced level, aspect ratio, and perspective corrections. *button* |
 | Perspective Correction Level | Perspective corrections are weighted toward horizontal details. *button* |
@@ -320,25 +367,25 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. |
 | Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. |
 | Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. |
-| Vignette Amount※ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. |
-| Vignette Midpoint※ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. |
+| Vignette Amount? | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. |
+| Vignette Midpoint? | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. |
 | Reset Lens Manual Distortion Amount | Reset to default. *button* |
 | Reset Perspective Vertical | Reset to default. *button* |
 | Reset Perspective Horizontal | Reset to default. *button* |
 | Reset Perspective Rotate | Reset to default. *button* |
 | Reset Perspective Scale | Reset to default. *button* |
 | Reset Perspective Aspect | Reset to default. *button* |
-| Reset Vignette Amount※ | Reset to default. *button* |
-| Reset Vignette Midpoint※ | Reset to default. *button* |
+| Reset Vignette Amount? | Reset to default. *button* |
+| Reset Vignette Midpoint? | Reset to default. *button* |
 
 | Effects |  |
 | ---- | ---- |
 | Show Effects | Open Effects Panel in Develop Module. *button* |
-| Enable Effects※ | Enable or disable effects. *button* |
+| Enable Effects? | Enable or disable effects. *button* |
 | Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette’s surrounding pixels. Higher values increase the softening. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. |
 | Post Crop Vignette Style | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. |
 | Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. |
@@ -359,28 +406,28 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Calibration |  |
 | ---- | ---- |
 | Show Calibration | Open Camera Calibration Panel in Develop Module. *button* |
-| Enable Calibration※ | Enable or disable custom camera calibration. *button* |
-| Adobe Standard※ | Applies the Adobe Standard profile. *button* |
-| Camera Clear※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Deep※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Landscape※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Light※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. button* |
-| Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Standard※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Vivid※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* |
-| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
-| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Enable Calibration? | Enable or disable custom camera calibration. *button* |
+| Adobe Standard? | Applies the Adobe Standard profile. *button* |
+| Camera Clear? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Darker Skin Tone? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Deep? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Faithful? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Flat? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Landscape? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Light? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Lighter Skin Tone? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Monochrome? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Monotone? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Muted? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Natural? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. button* |
+| Camera Neutral? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Portrait? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Positive Film? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Standard? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Vivid? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. *button* |
+| Camera Vivid Blue? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Vivid Green? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
+| Camera Vivid Red? | These profiles attempt to match the camera manufacturer�s color appearance under specific settings. If Adobe doesn�t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [file an issue](https://github.com/rsjaffe/MIDI2LR/issues) if this happens. *button* |
 | Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. |
 | Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. |
 | Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. |
@@ -456,10 +503,10 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Local Adjustments Contrast (PV2010 and PV2012) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Highlights (PV2012) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
-| Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
-| Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
+| Local Adjustments Whites (PV2012)? | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
+| Local Adjustments Blacks (PV2012)? | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
-| Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
+| Local Adjustments Dehaze (PV2012)? | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Sharpness (PV2010 and PV2012) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Luminence Noise Reduction (PV2012) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
@@ -472,21 +519,21 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Reset Local Adjustments Contrast (PV2010 and PV2012) | Reset to default. *button* |
 | Reset Local Adjustments Highlights (PV2012) | Reset to default. *button* |
 | Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* |
-| Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* |
-| Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* |
+| Reset Local Adjustments Whites (PV2012)? | Reset to default. *button* |
+| Reset Local Adjustments Blacks (PV2012)? | Reset to default. *button* |
 | Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* |
-| Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* |
+| Reset Local Adjustments Dehaze (PV2012)? | Reset to default. *button* |
 | Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* |
 | Reset Local Adjustments Sharpness (PV2010 and PV2012) | Reset to default. *button* |
 | Reset Local Adjustments Luminence Noise Reduction (PV2012) | Reset to default. *button* |
 | Reset Local Adjustments Moire (PV2012) | Reset to default. *button* |
 | Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* |
 | Reset Local Toning Luminance (PV2010) | Reset to default. *button* |
-| Enable Radial Filter※ | Enable or disable radial filter. *button* |
-| Enable Graduated Filter※ | Enable or disable graduated filter. *button* |
-| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* |
-| Enable Red-Eye※ | Enable or disable red eye correction. *button* |
-| Enable Spot Removal※ | Enable or disable spot removal. *button* |
+| Enable Radial Filter? | Enable or disable radial filter. *button* |
+| Enable Graduated Filter? | Enable or disable graduated filter. *button* |
+| Enable Brush Adjustments? | Enable or disable brush adjustments. *button* |
+| Enable Red-Eye? | Enable or disable red eye correction. *button* |
+| Enable Spot Removal? | Enable or disable spot removal. *button* |
 | Reset Radial Filters | Delete radial filter. *button* |
 | Reset Graduated Filters | Delete graduated filter. *button* |
 | Reset Brush Corrections | Delete brush adjustments. *button* |
@@ -496,14 +543,15 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Crop |  |
 | ---- | ---- |
 | Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. |
-| Crop Angle※ | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. |
-| Crop - Bottom※ | Adjust bottom of crop rectangle. |
-| Crop - Left※ | Adjust left side of crop rectangle. |
-| Crop - Right※ | Adjust right side of crop rectangle. |
-| Crop - Top※ | Adjust top of crop rectangle. |
+| Crop Angle? | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when �constrain to image� is not selected. It also causes the aspect ratio of the crop to change. |
+| Crop - Bottom? | Adjust bottom of crop rectangle. |
+| Crop - Left? | Adjust left side of crop rectangle. |
+| Crop - Right? | Adjust right side of crop rectangle. |
+| Crop - Top? | Adjust top of crop rectangle. |
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* |
 | Reset Straighten Angle | Reset crop angle. *button* |
 | Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* |
+| Switch Crop Orientation | Switch crop between portrait and landscape orientation (**x**). *button* |
 
 | Select Tools, Modules and Panels |  |
 | ---- | ---- |
@@ -514,7 +562,7 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Show Print | Switch to Print module. *button* |
 | Show Web | Switch to Web module. *button* |
 
-| View Modes |  |
+| Secondary Display |  |
 | ---- | ---- |
 | Secondary Display Loupe | Shows Loupe view on the secondary screen, or hides the secondary screen if Loupe view was previously being shown. *button* |
 | Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen, or hides the secondary screen if Live Loupe view was previously being shown. *button* |
