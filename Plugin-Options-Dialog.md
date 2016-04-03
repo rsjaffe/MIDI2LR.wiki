@@ -90,3 +90,26 @@ This controls how long LR waits before committing changes you have made with MID
 ### Keyboard Shortcuts
 
 This allows you to assign custom keyboard shortcuts to commands *Key 1* through *Key 40*. In any module, you can display module shortcuts by going to the LR help menu. The Lightroom Queen has an excellent [listing of shortcuts (for English keyboards)](http://www.lightroomqueen.com/keyboard-shortcuts/).
+
+Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows:
+
+* spacebar
+* return
+* escape
+* backspace
+* cursor left
+* cursor right
+* cursor up
+* cursor down
+* page up
+* page down
+* home
+* end
+* delete
+* insert
+* tab
+* play
+* stop
+* fast forward
+* rewind
+
