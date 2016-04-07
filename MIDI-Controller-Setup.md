@@ -10,7 +10,7 @@ MIDI2LR application receives CC messages from the controller, and converts that 
 
 When Lightroom signals MIDI2LR plugin that a develop value has changed, MIDI2LR plugin checks *all* develop values to see if they've changed, then sends the changed values to the MIDI2LR app. The app then checks to see if the user has registered a MIDI CC for that particular develop value (e.g., *exposure*). If so, the app converts the value to a MIDI CC change message, using the channel that was assigned by the user. If you have a controller that is set up to receive a particular develop parameter on a different channel than it sends it, your controller won't track LR changes.
 
-Currently, the app updates the first MIDI CC assigned to a particular value--if you've assigned two controllers to the same action (e.g., *exposure*), your controller won't track LR changes reliably. Do not use two channels for the same action.
+Currently, the app updates the first MIDI CC assigned to a particular value--if you've assigned two controllers to the same adjustment (e.g., *exposure*), your controller won't track LR changes reliably. Do not use two channels for the same adjustment. Since the buttons are not updated, assigning two buttons to the same command is fine.
 
 # General Setup
 
