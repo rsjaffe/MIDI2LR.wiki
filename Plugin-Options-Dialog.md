@@ -85,8 +85,31 @@ If you enable the **Show Status and Activity** checkbox, each time you adjust a 
 
 ### Tracking Delay
 
-This controls how long LR waits before committing changes you have made with MIDI2LR controls. The shorter the delay, the more history entries there will be, which may be a good thing or a bad thing. I recommend leaving it at the default setting unless you have particular issues with how history is being recorded.
+This controls how long LR waits before committing changes you have made with MIDI2LR controls. The shorter the delay, the more history entries there will be, which may be a good thing or a bad thing. I recommend leaving it at the default setting unless you have particular issues with how history is being recorded. One reason to shorten it is if you are having trouble editing photos that are synced to Lightroom Mobile. Lightroom will "snap back" to the basic develop settings if you make a basic change and another change before the tracking delay expires. Separating the two actions in the history by having a shorter delay fixes that weird issue.
 
 ### Keyboard Shortcuts
 
 This allows you to assign custom keyboard shortcuts to commands *Key 1* through *Key 40*. In any module, you can display module shortcuts by going to the LR help menu. The Lightroom Queen has an excellent [listing of shortcuts (for English keyboards)](http://www.lightroomqueen.com/keyboard-shortcuts/).
+
+Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows:
+
+* spacebar
+* return
+* escape
+* backspace
+* cursor left
+* cursor right
+* cursor up
+* cursor down
+* page up
+* page down
+* home
+* end
+* delete
+* insert
+* tab
+* play
+* stop
+* fast forward
+* rewind
+

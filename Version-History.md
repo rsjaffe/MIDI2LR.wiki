@@ -8,6 +8,8 @@
 
 *Note*: Predefined keystroke commands will be removed in next release. Please migrate to custom keystrokes to prepare for that.
 
+OS X keyboard support is still considered experimental.
+
 ## version 0.9.9
 
 Version 0.9.8, because of its major changes, was in beta for the whole cycle. This version, 0.9.9, has few changes from 0.9.8, but there is more assurance that the new functions work. Please note the information below (under 0.9.8) regarding OS X. If there are key strokes you'd like to see in the app, [please post an issue](https://github.com/rsjaffe/MIDI2LR/issues) with the request. Also, if you are using a keyboard other than US/UK and have issues with the keystroke buttons, [please post an issue](https://github.com/rsjaffe/MIDI2LR/issues) and list the commands that worked and those that didn't, along with your keyboard language and system language.
