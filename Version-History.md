@@ -1,3 +1,9 @@
+## version 1.0.0
+
+* Moved away from Juce framework for key handling. All keystroke shortcuts work for Windows. Still not completely tested for OS X. 
+* Juce framework updated to 4.2
+* Removed predefined keystroke commands. These were confusing for many, and did not work well on non-English keyboards as Adobe uses different shortcuts depending upon keyboard language. These are replaced with custom keystroke commands.
+
 ## version 0.9.10
 
 * Added commands for custom keystrokes
