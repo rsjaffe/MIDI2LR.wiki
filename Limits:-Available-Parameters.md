@@ -126,3 +126,4 @@ Following is a list of all commands that can be added to the Limits dialog follo
 | CropLeft | Crop - Left |
 | CropRight | Crop - Right |
 | CropTop | Crop - Top |
+
