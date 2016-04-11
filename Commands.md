@@ -6,11 +6,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 ###Key Strokes
 
-Key stroke commands are distinguished by having in their descriptions the keystrokes shown within parentheses. See note below as these key stroke commands will be replaced in the next version with the "Key 1...Key 40" commands. All commands sending keystrokes should be considered experimental for OS X users, as this has not been fully tested in that operating system. If you do not see a function here you want, please [open an issue](https://github.com/rsjaffe/MIDI2LR/issues) and I'll look to add it. I won't be adding keystroke commands that duplicate commands already in MIDI2LR, as the commands already in the program directly interact with Lightroom, instead of sending keys, and are therefor more reliable and more likely to work cross-platforms. Please read the release notes if you have OS X, and help us get keystrokes working by following the directions and submitting feedback. Thanks.
+All commands sending keystrokes should be considered experimental for OS X users, as this has not been fully tested in that operating system. **Note**: Please use the "Key 1...Key 40" key assignments and define the keystrokes used in the Options dialog of the plugin under "other". The predefined keystroke commands have been removed, as they were confusing to some and are not applicable across languages, as Adobe uses different key assignments for different languages.
 
-**Note**: Please use the "Key 1...Key 40" key assignments and define the keystrokes used in the Options dialog of the plugin under "other". The predefined keystroke commands were confusing to some and are not applicable across languages, as Adobe uses different key assignments for different languages.
-
-| General |  |
 | Keyboard Shortcuts for User |  |
 | ---- | ---- |
 | Key 1 | Key 1. *button* |
@@ -56,67 +53,23 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 
 | General |  |
 | ---- | ---- |
-| Import Photos and Videos | Imports photos and videos (**control/command shift i**). *button* |
-| Export | Exports photos and videos (**control/command shift e**). *button* |
 | Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* |
-| Increase Grid Size | Increase grid size (**=**). *button* |
-| Decrease Grid Size | Decrease grid size (**-**). *button* |
-| Show Extras | Show/Hide extras (**control/command shift h**). *button* |
-| Show Badges | Show/Hide badges (**control/command alt/option shift h**). *button* |
-| Cycle Grid View Style | Cycle grid view style (**j**). *button* |
 | Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* |
-| Primary Display Show Information | Show/Hide information overlay in Loupe view (**control/command + i**). *button* |
-| Primary Display Cycle Info Display | Cycle information display in Loupe view (**i**). *button* |
 | Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* |
-| Swap Images | Swaps select and candidate in compare view (**down arrow**). *button* |
 | Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* |
 | Enable/Disable Zoom | *button* |
 | Zoom In | *button* |
 | Zoom In Some | *button* |
 | Zoom Out Some | *button* |
 | Zoom Out | *button* |
-| Show/Hide Toolbar | Show/Hide toolbar (**t**). *button* |
-| Show/Hide Side Panels | Show/Hide side panels (**tab**). *button* |
-| Show/Hide All Panels | Show/Hide all panels (**shift tab**). *button* |
-| Select All | Select all photos (**control/command a**). *button* |
-| Select None | Select no photos (**control/command d**). *button* |
 | Add to Selection Left | Extend selection one picture to the left. *button* |
 | Add to Selection Right | Extend selection one picture to the right. *button* |
-| Select Only Active Photo | Select active photo only (**control/command shift d**). *button* |
-| Deselect Active Photo | Deselect active photo (**shift d**). *button* |
-| Select Flagged Photos | Select flagged photos (**control/command alt/option a**). *button* |
-| Deselect Unflagged Photos | Deselect unflagged photos (**control/command alt/option shift d**). *button* |
-| Previous Selected Photo | Go to previous selected photo (**control/command cursor left**). *button* |
-| Next Selected Photo | Go to next selected photo (**control/command cursor right**). *button* |
 | Next Photo | *button* |
 | Previous Photo | *button* |
-| Go Normal Mode | Go normal mode (**control/command alt/option f**). *button* |
-| Full Screen Hide Panels | Full screen hide panels (**control/command shift f**). *button* |
-| Full Screen Preview | Full screen preview (**f**). *button* |
-| Cycle Lights Out | Cycle lights out (**l**). *button* |
-| Go Lights Out Dim | Go lights out dim (**control/command shift l**). *button* |
-| HDR... | Merge to HDR with Dialog (**control/command h**). *button* |
-| HDR | Merge to HDR, skip dialog (**control/command shift h**). *button* |
-| Panorama... | Merge to Panorama with dialog (**control/command m**). *button* |
-| Panorama | Merge to Panorama, skip dialog (**control/command shift m**). *button* |
-| Edit in Photoshop | Edit in Photoshop (**control/command e**). *button* |
-| Edit in Other | Edit in Other Application (**control/command alt/option e**). *button* |
 
 | Library |  |
 | ---- | ---- |
 | Show Library | Switch to Library module. *button* |
-| Add To Quick Collection | Add to quick collection (**b**). *button* |
-| Add to Quick Collection/Next | Add to quick collection, go to next photo (**shift b**). *button* |
-| Show Quick Collection | Show quick collection (**control/command b**). *button* |
-| Save Quick Collection... | Save quick collection (**control/command alt/option b**). *button* |
-| Clear Quick Collection | Clear quick collection (**control/command shift b**). *button* |
-| Target Quick Collection | Set quick collection as the target collection (**control/command alt/option shift b**). *button* |
-| Stack Photos | Group into stack (**control/command g**). *button* |
-| Unstack Photos | Unstack (**control/command shift g**). *button* |
-| Toggle Stack | Collapse/Expand stack (**s**). *button* |
-| Move to Stack Top | Move to top of stack (**shift s**). *button* |
-| Move Up in Stack | Move up in stack (**shift [**). *button* |
-| Move Down in Stack | Move down in stack (**shift ]**). *button* |
 | Set Pick Flag | *button* |
 | Set Rejected Flag | *button* |
 | Unflagged | *button* |
@@ -133,23 +86,14 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Label Red Enable/Disable | *button* |
 | Label Purple Enable/Disable | *button* |
 | Label Yellow Enable/Disable | *button* |
-| Rotate Left | Rotate left (**control/command [**). *button* |
-| Rotate Right | Rotate right (**control command ]**). *button* |
-| Delete | Delete photo (**delete**). *button* |
-| Delete Rejected | Delete rejected photos (**control/command delete**). *button* |
-| Remove from Catalog | Remove photo from catalog (**alt/option delete**). *button* |
-| Trash Photo | Remove and trash photo (**control/command alt/option shift delete**). *button* |
 | Primary Display People | In the People view, the different faces are organized by people stacks. *button* |
 
 | Develop |  |
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* |
-| Enable Auto Sync | Toggle Auto Sync (**control/command alt/option shift a**). *button* |
 | Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* |
 | Paste Settings | Pastes all develop settings. *button* |
 | Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* |
-| Paste From Previous | Paste settings from previous (**control/command alt/option v**). *button* |
-| Match Exposures | Match exposures (**control/command alt/option shift m**). *button* |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* |
 | Reset Settings | Reset to defaults. *button* |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* |
@@ -160,9 +104,6 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Primary Display Before/After Left/Right | *button* |
 | Primary Display Before/After Top/Bottom | *button* |
 | Primary Display Before | *button* |
-| Before/After | Show before and after (**\**). *button* |
-| Auto Tone | Auto tone (**control/command u**). *button* |
-| Show Clipping | Show clipping (**j**). *button* |
 | Primary Display Loupe | *button* |
 
 | Basic Tone |  |
@@ -493,10 +434,6 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* |
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* |
-| Increase Size | Increase Spot or Brush size (**]**). *button* |
-| Decrease Size | Decrease Spot or Brush size (**[**). *button* |
-| Increase Feathering | Increase brush feathering (**shift ]**). *button* |
-| Decrease Feathering | Decrease brush feathering (**shift [**). *button* |
 | Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
 | Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. |
@@ -551,7 +488,6 @@ Key stroke commands are distinguished by having in their descriptions the keystr
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* |
 | Reset Straighten Angle | Reset crop angle. *button* |
 | Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* |
-| Switch Crop Orientation | Switch crop between portrait and landscape orientation (**x**). *button* |
 
 | Select Tools, Modules and Panels |  |
 | ---- | ---- |
