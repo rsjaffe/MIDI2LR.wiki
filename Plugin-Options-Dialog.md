@@ -93,23 +93,16 @@ This allows you to assign custom keyboard shortcuts to commands *Key 1* through 
 
 Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows:
 
-* spacebar
-* return
-* escape
-* backspace
+* cursor down
 * cursor left
 * cursor right
 * cursor up
-* cursor down
-* page up
-* page down
-* home
-* end
 * delete
-* insert
+* end
+* escape
+* home
+* page down
+* page up
+* return
 * tab
-* play
-* stop
-* fast forward
-* rewind
 
