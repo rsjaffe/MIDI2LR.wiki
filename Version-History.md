@@ -1,6 +1,6 @@
 ## version 1.0.0
 
-* * Moved away from Juce framework for key handling. All keystroke shortcuts work for Windows. Shortcut keys still not completely working for OS X. It appears that all work except those requiring the Command key. This appears to be a Lightroom bug (works in other OS X programs) so will be working on work-around.
+* Moved away from Juce framework for key handling. All keystroke shortcuts work for Windows. Shortcut keys still not completely working for OS X. It appears that all work except those requiring the Command key. This appears to be a Lightroom bug (works in other OS X programs) so will be working on work-around.
 * Juce framework updated to 4.2
 * Removed predefined keystroke commands. These were confusing for many, and did not work well on non-English keyboards as Adobe uses different shortcuts depending upon keyboard language. These are replaced with custom keystroke commands.
 
