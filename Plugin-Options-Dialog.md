@@ -97,16 +97,19 @@ This allows you to assign custom keyboard shortcuts to commands *Key 1* through 
 
 Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows:
 
-* cursor down
-* cursor left
-* cursor right
-* cursor up
-* delete
-* end
-* escape
-* home
-* page down
-* page up
-* return
-* tab
-
+| Version 1.0.0.0 | Version 1.0.0.1 and later |
+| ---------- | ---------------- |
+ cursor down | backspace (OS X delete)
+ cursor left | cursor down
+ cursor right | cursor left
+ cursor up | cursor right
+ delete | cursor up
+ end | delete (OS X delete right)
+ escape | end
+ home | escape
+ page down | home
+ page up | page down
+ return | page up
+ tab | return
+ | space
+ | tab
