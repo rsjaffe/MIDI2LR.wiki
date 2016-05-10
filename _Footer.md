@@ -1,1 +1,1 @@
-Contact [rsjaffe](mailto:rsjaffe@gmail.com) if you have any edits or corrections. If you are having problems with the application or have suggestions for improvement, [post a new issue online](https://github.com/rsjaffe/MIDI2LR/issues/new).
+Contact [rsjaffe](mailto:rsjaffe@gmail.com) if you have any wiki edits or corrections. If you are having problems with the application or have suggestions for improvement, [post a new issue online](https://github.com/rsjaffe/MIDI2LR/issues/new).
