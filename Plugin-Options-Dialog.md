@@ -95,7 +95,7 @@ This controls how long LR waits before committing changes you have made with MID
 
 This allows you to assign custom keyboard shortcuts to commands *Key 1* through *Key 40*. In any module, you can display module shortcuts by going to the LR help menu. The Lightroom Queen has an excellent [listing of shortcuts (for English keyboards)](http://www.lightroomqueen.com/keyboard-shortcuts/).
 
-Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows:
+Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows (don't enter the text in parentheses; it just indicates what the resulting key is named in OS X):
 
 | Version 1.0.0.0 | Version 1.0.0.1 and later |
 | ---------- | ---------------- |
