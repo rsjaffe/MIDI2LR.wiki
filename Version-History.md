@@ -3,6 +3,7 @@
 * Fixed non-responsive temperature and tint controls for jpg pictures by fixing limits code for uninitialized parameters.
 * Moving to standardized code format for app (using Google code naming conventions).
 * Fixed version display in update notification.
+* Fixed highlights paste selective bug.
 
 ## version 1.0.0
 
