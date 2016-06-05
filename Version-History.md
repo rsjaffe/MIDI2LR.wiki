@@ -1,3 +1,9 @@
+## version 1.0.1
+
+* Fixed non-responsive temperature and tint controls for jpg pictures by fixing limits code for uninitialized parameters.
+* Moving to standardized code format for app (using Google code naming conventions).
+* Fixed version display in update notification.
+
 ## version 1.0.0
 
 * Moved away from Juce framework for key handling. All keystroke shortcuts work for Windows. Shortcut keys still not completely working for OS X. It appears that all work except those requiring the Command key. This appears to be a Lightroom bug (works in other OS X programs) so will be working on work-around.
