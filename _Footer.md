@@ -1,1 +1,1 @@
-Contact [rsjaffe](mailto:rsjaffe@gmail.com) if you have any wiki edits or corrections. If you are having problems with the application or have suggestions for improvement, [post a new issue online](https://groups.google.com/forum/#!forum/midi2lr).
+For any wiki edits or corrections, or if you are having problems with the application or have suggestions for improvement, [post a new discussion online in our google groups forum](https://groups.google.com/forum/#!forum/midi2lr).
