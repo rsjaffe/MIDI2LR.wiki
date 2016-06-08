@@ -1,3 +1,5 @@
+*Note*: ※ symbol indicates that the command is undocumented. Use cautiously.
+
 | Keyboard Shortcuts for User |  |
 | ---- | ---- |
 | Key 1 | Key 1. *button* |
