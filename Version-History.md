@@ -1,3 +1,17 @@
+## version 1.1.0
+
+Major changes to code that should result in better stability and more reliable shutdown on both Windows and OS X platforms. No new functionality, but major improvements to code.
+
+* Better handling of simultaneous MIDI messages; better response to multiple controls changed simultaneously.
+* Fixed app leaks and failed destructors during shutdown.
+* Fixed plugin non-responsive during shutdown.
+* Increased multithreading for responsivity and reliability. Increased thread safety checking.
+* Sped up LR-IPC-IN, cleaned up code. Now more responsive to connection issues.
+* Enhanced version display code.
+* Updated Juce framework to 4.2.2.
+
+Still have problem with command key being ignored in OS X in keyboard shortcuts. Debugging assistance welcomed!
+
 ## version 1.0.1
 
 * Fixed non-responsive temperature and tint controls for jpg pictures by fixing limits code for uninitialized parameters.
