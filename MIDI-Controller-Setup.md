@@ -36,11 +36,11 @@ Non-motorized faders cannot be sync'd. They will not respond to changes, such as
 6. That's it :-)
 7. Repeat this with every button, you want to toggle OFF
 
-### Problems with controllers that have "layers"
+# Problems with controllers that have "layers"
 
 Currently, MIDI2LR and controllers with layers can get out of sync with each other. The discussion below shows what happens and why.
 
-#### Problem description
+### Problem description
 
 So I use an x-touch mini. It has a Layer A and Layer B button to so you can have multiple functions for each button and knob. One set on A and another on B. I have all of my exposure, temp, highlights, blacks and what not on layer A, then I have the Tone curve on layer B, along with some luminance, vibrance, and saturation. So I'll adjust the exposure and temp and what not, then switch to layer b to adjust different contrast and color adjustments. When I switch from A to B the knobs become unresponsive until I rescan MIDI or i twist the knob back and forth a ton then it registers.
 
@@ -48,7 +48,7 @@ When I switch from A to B for binding commands MIDI2LR show a different number f
 
 *Thanks for the clear description. Here's what's happening:*
 
-#### How MIDI2LR works with the controller
+### How MIDI2LR works with the controller
 
 MIDI2LR knows of all the knob and button assignments you have, but doesn't know which ones are active in a particular layer.
 
@@ -64,7 +64,7 @@ Also, when you are in layer B, MIDI2LR is sending back information on what has c
 
 Finally, a layer switch could trigger MIDI2LR to do a full update, but I don't know if the x-touch mini could be programmed to send a notification when layers change. If it doesn't send a notification, MIDI2LR has no idea that it needs to do an update.
 
-#### Potential solutions
+### Potential solutions
 
 If the x-touch mini can send a notification when changing layers, this problem can be easily solved, by mapping the notification to a "full update". Does the x-touch mini have this capability?
 
