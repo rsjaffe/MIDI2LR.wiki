@@ -247,7 +247,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Detail | Open Detail Panel in Develop Module. *button* |
 | Enable Detail※ | Enable or disable noise reduction and sharpening. *button* |
-| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. |
+| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixels' contrast by the amount you specify. |
 | Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. |
 | Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. |
 | Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. |
@@ -320,7 +320,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette's surrounding pixels. Higher values increase the softening. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. |
 | Post Crop Vignette Style | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. |
 | Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. |
