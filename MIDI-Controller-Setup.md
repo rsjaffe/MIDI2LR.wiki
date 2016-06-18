@@ -35,3 +35,37 @@ Non-motorized faders cannot be sync'd. They will not respond to changes, such as
 5. Hit the Edit button
 6. That's it :-)
 7. Repeat this with every button, you want to toggle OFF
+
+### Problems with controllers that have "layers"
+
+Currently, MIDI2LR and controllers with layers can get out of sync with each other. The discussion below shows what happens and why.
+
+#### Problem description
+
+So I use an x-touch mini. It has a Layer A and Layer B button to so you can have multiple functions for each button and knob. One set on A and another on B. I have all of my exposure, temp, highlights, blacks and what not on layer A, then I have the Tone curve on layer B, along with some luminance, vibrance, and saturation. So I'll adjust the exposure and temp and what not, then switch to layer b to adjust different contrast and color adjustments. When I switch from A to B the knobs become unresponsive until I rescan MIDI or i twist the knob back and forth a ton then it registers.
+
+When I switch from A to B for binding commands MIDI2LR show a different number for layer A and Layer B for each button and knob. So Knob 1 on Layer A is CC:1 and on Layer B it 's CC:11. So it seems like it recognizes I'm on a different layer but doesn't resync with lightroom on it's own for each layer.
+
+*Thanks for the clear description. Here's what's happening:*
+
+#### How MIDI2LR works with the controller
+
+MIDI2LR knows of all the knob and button assignments you have, but doesn't know which ones are active in a particular layer.
+
+It also assumes that your controller remembers the last setting it was at. For example, if knob for exposure is on layer A, it assumes that the controller will remember knob A's value.
+
+And it assumes that, when it sends an updated value to the MIDI controller, the controller responds appropriately.
+
+#### How this becomes a problem
+
+When you switch layers, the MIDI controller does not remember the values from a prior layer. So, when you switch from A → B → A, the prior settings for the A knobs are lost by the controller. This means that the knob is out of sync with MIDI2LR, and won't work until you turn it past the current photo's settings ("pickup mode")--this is so that you won't have massive unexpected changes caused by the knob being out of sync.
+
+Also, when you are in layer B, MIDI2LR is sending back information on what has changed on layer A, but your controller is ignoring it. MIDI2LR doesn't know that.
+
+Finally, a layer switch could trigger MIDI2LR to do a full update, but I don't know if the x-touch mini could be programmed to send a notification when layers change. If it doesn't send a notification, MIDI2LR has no idea that it needs to do an update.
+
+#### Potential solutions
+
+If the x-touch mini can send a notification when changing layers, this problem can be easily solved, by mapping the notification to a "full update". Does the x-touch mini have this capability?
+
+If not, we'll have to add a "full update" command to MIDI2LR, and you'll have to click the button associated with that command to cause an update.
