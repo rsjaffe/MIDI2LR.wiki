@@ -86,8 +86,10 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* |
 | Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* |
-| Paste Settings | Pastes all develop settings. *button* |
-| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* |
+| Paste Settings | Pastes all develop settings to active photo only. *button* |
+| Paste Settings Include selected photos | Pastes all develop settings to all selected photos. *button* |
+| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog to active photo only. *button* |
+| Paste Selected Settings Include selected photos | Pastes only those settings checked in the **Options—Paste Selections** dialog to all selected photos. *button* |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* |
 | Reset Settings | Reset to defaults. *button* |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* |
@@ -247,7 +249,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Detail | Open Detail Panel in Develop Module. *button* |
 | Enable Detail※ | Enable or disable noise reduction and sharpening. *button* |
-| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixels' contrast by the amount you specify. |
+| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. |
 | Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. |
 | Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. |
 | Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. |
@@ -320,7 +322,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette's surrounding pixels. Higher values increase the softening. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. |
 | Post Crop Vignette Style | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. |
 | Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. |
@@ -380,46 +382,86 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Develop Presets |  |
 | ---- | ---- |
-| Develop Preset 1 |  |
-| Develop Preset 2 |  |
-| Develop Preset 3 |  |
-| Develop Preset 4 |  |
-| Develop Preset 5 |  |
-| Develop Preset 6 |  |
-| Develop Preset 7 |  |
-| Develop Preset 8 |  |
-| Develop Preset 9 |  |
-| Develop Preset 10 |  |
-| Develop Preset 11 |  |
-| Develop Preset 12 |  |
-| Develop Preset 13 |  |
-| Develop Preset 14 |  |
-| Develop Preset 15 |  |
-| Develop Preset 16 |  |
-| Develop Preset 17 |  |
-| Develop Preset 18 |  |
-| Develop Preset 19 |  |
-| Develop Preset 20 |  |
-| Develop Preset 21 |  |
-| Develop Preset 22 |  |
-| Develop Preset 23 |  |
-| Develop Preset 24 |  |
-| Develop Preset 25 |  |
-| Develop Preset 26 |  |
-| Develop Preset 27 |  |
-| Develop Preset 28 |  |
-| Develop Preset 29 |  |
-| Develop Preset 30 |  |
-| Develop Preset 31 |  |
-| Develop Preset 32 |  |
-| Develop Preset 33 |  |
-| Develop Preset 34 |  |
-| Develop Preset 35 |  |
-| Develop Preset 36 |  |
-| Develop Preset 37 |  |
-| Develop Preset 38 |  |
-| Develop Preset 39 |  |
-| Develop Preset 40 |  |
+| Develop Preset 1 | Apply preset 1 to active photo only. |
+| Develop Preset 2 | Apply preset 2 to active photo only. |
+| Develop Preset 3 | Apply preset 3 to active photo only. |
+| Develop Preset 4 | Apply preset 4 to active photo only. |
+| Develop Preset 5 | Apply preset 5 to active photo only. |
+| Develop Preset 6 | Apply preset 6 to active photo only. |
+| Develop Preset 7 | Apply preset 7 to active photo only. |
+| Develop Preset 8 | Apply preset 8 to active photo only. |
+| Develop Preset 9 | Apply preset 9 to active photo only. |
+| Develop Preset 10 | Apply preset 10 to active photo only. |
+| Develop Preset 11 | Apply preset 11 to active photo only. |
+| Develop Preset 12 | Apply preset 12 to active photo only. |
+| Develop Preset 13 | Apply preset 13 to active photo only. |
+| Develop Preset 14 | Apply preset 14 to active photo only. |
+| Develop Preset 15 | Apply preset 15 to active photo only. |
+| Develop Preset 16 | Apply preset 16 to active photo only. |
+| Develop Preset 17 | Apply preset 17 to active photo only. |
+| Develop Preset 18 | Apply preset 18 to active photo only. |
+| Develop Preset 19 | Apply preset 19 to active photo only. |
+| Develop Preset 20 | Apply preset 20 to active photo only. |
+| Develop Preset 21 | Apply preset 21 to active photo only. |
+| Develop Preset 22 | Apply preset 22 to active photo only. |
+| Develop Preset 23 | Apply preset 23 to active photo only. |
+| Develop Preset 24 | Apply preset 24 to active photo only. |
+| Develop Preset 25 | Apply preset 25 to active photo only. |
+| Develop Preset 26 | Apply preset 26 to active photo only. |
+| Develop Preset 27 | Apply preset 27 to active photo only. |
+| Develop Preset 28 | Apply preset 28 to active photo only. |
+| Develop Preset 29 | Apply preset 29 to active photo only. |
+| Develop Preset 30 | Apply preset 30 to active photo only. |
+| Develop Preset 31 | Apply preset 31 to active photo only. |
+| Develop Preset 32 | Apply preset 32 to active photo only. |
+| Develop Preset 33 | Apply preset 33 to active photo only. |
+| Develop Preset 34 | Apply preset 34 to active photo only. |
+| Develop Preset 35 | Apply preset 35 to active photo only. |
+| Develop Preset 36 | Apply preset 36 to active photo only. |
+| Develop Preset 37 | Apply preset 37 to active photo only. |
+| Develop Preset 38 | Apply preset 38 to active photo only. |
+| Develop Preset 39 | Apply preset 39 to active photo only. |
+| Develop Preset 40 | Apply preset 40 to active photo only. |
+| Develop Preset 1 Include selected photos | Apply preset 1 to all selected photos. |
+| Develop Preset 2 Include selected photos | Apply preset 2 to all selected photos. |
+| Develop Preset 3 Include selected photos | Apply preset 3 to all selected photos. |
+| Develop Preset 4 Include selected photos | Apply preset 4 to all selected photos. |
+| Develop Preset 5 Include selected photos | Apply preset 5 to all selected photos. |
+| Develop Preset 6 Include selected photos | Apply preset 6 to all selected photos. |
+| Develop Preset 7 Include selected photos | Apply preset 7 to all selected photos. |
+| Develop Preset 8 Include selected photos | Apply preset 8 to all selected photos. |
+| Develop Preset 9 Include selected photos | Apply preset 9 to all selected photos. |
+| Develop Preset 10 Include selected photos | Apply preset 10 to all selected photos. |
+| Develop Preset 11 Include selected photos | Apply preset 11 to all selected photos. |
+| Develop Preset 12 Include selected photos | Apply preset 12 to all selected photos. |
+| Develop Preset 13 Include selected photos | Apply preset 13 to all selected photos. |
+| Develop Preset 14 Include selected photos | Apply preset 14 to all selected photos. |
+| Develop Preset 15 Include selected photos | Apply preset 15 to all selected photos. |
+| Develop Preset 16 Include selected photos | Apply preset 16 to all selected photos. |
+| Develop Preset 17 Include selected photos | Apply preset 17 to all selected photos. |
+| Develop Preset 18 Include selected photos | Apply preset 18 to all selected photos. |
+| Develop Preset 19 Include selected photos | Apply preset 19 to all selected photos. |
+| Develop Preset 20 Include selected photos | Apply preset 20 to all selected photos. |
+| Develop Preset 21 Include selected photos | Apply preset 21 to all selected photos. |
+| Develop Preset 22 Include selected photos | Apply preset 22 to all selected photos. |
+| Develop Preset 23 Include selected photos | Apply preset 23 to all selected photos. |
+| Develop Preset 24 Include selected photos | Apply preset 24 to all selected photos. |
+| Develop Preset 25 Include selected photos | Apply preset 25 to all selected photos. |
+| Develop Preset 26 Include selected photos | Apply preset 26 to all selected photos. |
+| Develop Preset 27 Include selected photos | Apply preset 27 to all selected photos. |
+| Develop Preset 28 Include selected photos | Apply preset 28 to all selected photos. |
+| Develop Preset 29 Include selected photos | Apply preset 29 to all selected photos. |
+| Develop Preset 30 Include selected photos | Apply preset 30 to all selected photos. |
+| Develop Preset 31 Include selected photos | Apply preset 31 to all selected photos. |
+| Develop Preset 32 Include selected photos | Apply preset 32 to all selected photos. |
+| Develop Preset 33 Include selected photos | Apply preset 33 to all selected photos. |
+| Develop Preset 34 Include selected photos | Apply preset 34 to all selected photos. |
+| Develop Preset 35 Include selected photos | Apply preset 35 to all selected photos. |
+| Develop Preset 36 Include selected photos | Apply preset 36 to all selected photos. |
+| Develop Preset 37 Include selected photos | Apply preset 37 to all selected photos. |
+| Develop Preset 38 Include selected photos | Apply preset 38 to all selected photos. |
+| Develop Preset 39 Include selected photos | Apply preset 39 to all selected photos. |
+| Develop Preset 40 Include selected photos | Apply preset 40 to all selected photos. |
 
 | Local Adjustments |  |
 | ---- | ---- |

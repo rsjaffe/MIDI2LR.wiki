@@ -14,17 +14,39 @@ Currently, the app updates the first MIDI CC assigned to a particular value--if 
 
 # General Setup
 
-NRPN mode is not yet supported; I hope to include that soon. All continuous controls (faders and encoders) need to be set to absolute mode, range 0-127.
-
-All buttons should be *toggle off* and send 127 when pressed and 0 when released.
-
-Never use channels 98 or 99. Those are reserved for NRPN messages and will completely confuse MIDI2LR once we add NRPN capability.
+Never use control numbers 98 or 99. Those are reserved for NRPN messages and will completely confuse MIDI2LR. Don't use control numbers 100 or 101 either. Those are for RPN messages, which aren't used by MIDI2LR but might some day.
 
 Layers: most controllers do not track messages for hidden layers, so when you change layers, expect the controls to be out of sync with the program.
 
 Profiles: MIDI2LR understands the profiles you have assigned in the program. When you change profiles, MIDI2LR will automatically refresh your controller, so that all the controllers are in sync.
 
 Non-motorized faders cannot be sync'd. They will not respond to changes, such as opening up a different picture. That is a limitation of the MIDI controller and there's no fix for that.
+
+All buttons should be *toggle off*.
+
+### When *not* using NRPN
+
+All controller numbers must be in the range 0-127.
+
+All continuous controls (faders and encoders) need to be set to absolute mode, range 0-127.
+
+All buttons should send 127 when pressed and 0 when released.
+
+## When using NRPN
+
+Normal MIDI controls can only send 128 different values, which doesn't allow for fine control of wide-range settings like *Temperature*. Some MIDI controllers can set individual controls to NRPN mode. In NRPN mode, the number of bits per control is doubled, from 7 to 14, so the range increases from 0-127 to 0-32767. The range of control numbers also increases by the same amount.
+
+MIDI2LR will assume that any control numbered 0-127 is using normal MIDI, and any 128-32767 is using NRPN. Set up any controls numbered 0-127 as shown above in the *not* using NRPN section.
+
+NRPN controller numbers must be in the range 128-32767.
+
+All NRPN continuous controls need to be set to absolute 14-bit mode, range 0-32767. **Caution**: in the BCF2000/BCR2000 (and I suspect other controllers), faders in the NRPN mode only send 7-bit resolution data. This is even worse then you might suspect, because they send it without using all four messages needed for a *full* NRPN signal. MIDI2LR isn't clairvoyant, and can't guess that it shouldn't wait for the fourth message, so that if you set a fader to send NRPN, nothing will happen. The lesson here is, check your documentation carefully before setting a fader to NRPN mode, and if you do and the MIDI2LR app ignores the fader, that's a sign that the fader is only sending a partial set of NRPN messages.
+
+NRPN buttons should send 32767 when pressed and 0 when released.
+
+For continuous controls, you'll want to change the control resolution or it will take lots of knob turning to navigate the entire control range. Ideally, the control resolution should vary with the speed at which you turn the knob. For the BCR2000/BCF2000, you can set four resolutions, so that the amount of change will increase as the speed of rotation increases. Thus, when you turn knob quickly, you make large changes in the value, and when you turn the knob slowly, you make small changes.
+
+On the BCR2000/BCF2000, the resolution represents how much the value changes for each 360-degree rotation of the knob. Setting the resolution to 50 500 5000 65535, for example, will cause the value to change by 50 with each slow revolution, 500 with each faster revolution, 5000 by each even faster revolution, and 65535 by each fastest revolution.
 
 ### Behringer BCR-2000 and BCF2000. To set toggle OFF:
 
@@ -58,7 +80,7 @@ And it assumes that, when it sends an updated value to the MIDI controller, the 
 
 #### How this becomes a problem
 
-When you switch layers, the MIDI controller does not remember the values from a prior layer. So, when you switch from A → B → A, the prior settings for the A knobs are lost by the controller. This means that the knob is out of sync with MIDI2LR, and won't work until you turn it past the current photo's settings ("pickup mode")--this is so that you won't have massive unexpected changes caused by the knob being out of sync.
+When you switch layers, the MIDI controller does not remember the values from a prior layer. So, when you switch from A â†’ B â†’ A, the prior settings for the A knobs are lost by the controller. This means that the knob is out of sync with MIDI2LR, and won't work until you turn it past the current photo's settings ("pickup mode")--this is so that you won't have massive unexpected changes caused by the knob being out of sync.
 
 Also, when you are in layer B, MIDI2LR is sending back information on what has changed on layer A, but your controller is ignoring it. MIDI2LR doesn't know that.
 
