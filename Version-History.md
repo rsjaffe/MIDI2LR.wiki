@@ -2,7 +2,7 @@
 
 * NRPN message handling! See [the wiki section on MIDI controller setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#general-setup) for further instructions. This feature is useful *only* for those whose MIDI controllers can be programmed to send NRPN messages. Also, don't try applying this to faders unless you really know what you're doing. In the MIDI2LR.zip distribution, a sample setup for the BCF2000 is given in */Controller_Settings/BCF2000 RSJ NRPN/*.
 * You now can select an action that pastes or applies presets only to the current photo (which previous versions of MIDI2LR did), or pastes or applies to all selected photos. See [the list of MIDI2LR commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) for the new paste/apply commands.
-* Command key now being accepted by LR in OS X shortcuts. Thanks to Christopher Herrmann for his assistance.
+* Command key may now work in OS X shortcuts. Thanks to Christopher Herrmann for his assistance. In OS X, Lightroom has to be the foreground app for send keys to work. We hope to change this in a future release. Please post an issue if you are still having trouble with command-key shortcuts in OS X. This has been a difficult issue to solve.
 
 ## version 1.1.0
 
