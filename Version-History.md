@@ -1,3 +1,10 @@
+## version 1.3.0
+
+* Refresh MIDI controller when it gets out of sync with Lightroom. This is particularly useful for controllers that change layers, as layers often don't update while hidden.
+* Sort commands on application. Sorting is changed by clicking on column heading. Default is by order of command in documentation. Also selectable is by MIDI signal number. After adding or changing commands, re-sort to see in proper order.
+* Sendkeys revision to increase reliability.
+* Internal application improvements. Increased error-checking and speed.
+
 ## version 1.2.0
 
 * NRPN message handling! See [the wiki section on MIDI controller setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#general-setup) for further instructions. This feature is useful *only* for those whose MIDI controllers can be programmed to send NRPN messages. Also, don't try applying this to faders unless you really know what you're doing. In the MIDI2LR.zip distribution, a sample setup for the BCF2000 is given in */Controller_Settings/BCF2000 RSJ NRPN/*.

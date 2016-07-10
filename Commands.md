@@ -287,11 +287,11 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* |
 | Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. |
-| Defringe Purple Hue - Low |  |
-| Defringe Purple Hue - High |  |
+| Defringe Purple Hue - Low | See 'Defringe Purple Amount' description for details. |
+| Defringe Purple Hue - High | See 'Defringe Purple Amount' description for details. |
 | Defringe Green Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. |
-| Defringe Green Hue - Low |  |
-| Defringe Green Hue - High |  |
+| Defringe Green Hue - Low | See 'Defringe Green Amount' description for details. |
+| Defringe Green Hue - High | See 'Defringe Green Amount' description for details. |
 | Reset Defringe Purple Amount | Reset to default. *button* |
 | Reset Defringe Purple Hue - Low | Reset to default. *button* |
 | Reset Defringe Purple Hue - High | Reset to default. *button* |
@@ -382,86 +382,86 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Develop Presets |  |
 | ---- | ---- |
-| Develop Preset 1 | Apply preset 1 to active photo only. |
-| Develop Preset 2 | Apply preset 2 to active photo only. |
-| Develop Preset 3 | Apply preset 3 to active photo only. |
-| Develop Preset 4 | Apply preset 4 to active photo only. |
-| Develop Preset 5 | Apply preset 5 to active photo only. |
-| Develop Preset 6 | Apply preset 6 to active photo only. |
-| Develop Preset 7 | Apply preset 7 to active photo only. |
-| Develop Preset 8 | Apply preset 8 to active photo only. |
-| Develop Preset 9 | Apply preset 9 to active photo only. |
-| Develop Preset 10 | Apply preset 10 to active photo only. |
-| Develop Preset 11 | Apply preset 11 to active photo only. |
-| Develop Preset 12 | Apply preset 12 to active photo only. |
-| Develop Preset 13 | Apply preset 13 to active photo only. |
-| Develop Preset 14 | Apply preset 14 to active photo only. |
-| Develop Preset 15 | Apply preset 15 to active photo only. |
-| Develop Preset 16 | Apply preset 16 to active photo only. |
-| Develop Preset 17 | Apply preset 17 to active photo only. |
-| Develop Preset 18 | Apply preset 18 to active photo only. |
-| Develop Preset 19 | Apply preset 19 to active photo only. |
-| Develop Preset 20 | Apply preset 20 to active photo only. |
-| Develop Preset 21 | Apply preset 21 to active photo only. |
-| Develop Preset 22 | Apply preset 22 to active photo only. |
-| Develop Preset 23 | Apply preset 23 to active photo only. |
-| Develop Preset 24 | Apply preset 24 to active photo only. |
-| Develop Preset 25 | Apply preset 25 to active photo only. |
-| Develop Preset 26 | Apply preset 26 to active photo only. |
-| Develop Preset 27 | Apply preset 27 to active photo only. |
-| Develop Preset 28 | Apply preset 28 to active photo only. |
-| Develop Preset 29 | Apply preset 29 to active photo only. |
-| Develop Preset 30 | Apply preset 30 to active photo only. |
-| Develop Preset 31 | Apply preset 31 to active photo only. |
-| Develop Preset 32 | Apply preset 32 to active photo only. |
-| Develop Preset 33 | Apply preset 33 to active photo only. |
-| Develop Preset 34 | Apply preset 34 to active photo only. |
-| Develop Preset 35 | Apply preset 35 to active photo only. |
-| Develop Preset 36 | Apply preset 36 to active photo only. |
-| Develop Preset 37 | Apply preset 37 to active photo only. |
-| Develop Preset 38 | Apply preset 38 to active photo only. |
-| Develop Preset 39 | Apply preset 39 to active photo only. |
-| Develop Preset 40 | Apply preset 40 to active photo only. |
-| Develop Preset 1 Include selected photos | Apply preset 1 to all selected photos. |
-| Develop Preset 2 Include selected photos | Apply preset 2 to all selected photos. |
-| Develop Preset 3 Include selected photos | Apply preset 3 to all selected photos. |
-| Develop Preset 4 Include selected photos | Apply preset 4 to all selected photos. |
-| Develop Preset 5 Include selected photos | Apply preset 5 to all selected photos. |
-| Develop Preset 6 Include selected photos | Apply preset 6 to all selected photos. |
-| Develop Preset 7 Include selected photos | Apply preset 7 to all selected photos. |
-| Develop Preset 8 Include selected photos | Apply preset 8 to all selected photos. |
-| Develop Preset 9 Include selected photos | Apply preset 9 to all selected photos. |
-| Develop Preset 10 Include selected photos | Apply preset 10 to all selected photos. |
-| Develop Preset 11 Include selected photos | Apply preset 11 to all selected photos. |
-| Develop Preset 12 Include selected photos | Apply preset 12 to all selected photos. |
-| Develop Preset 13 Include selected photos | Apply preset 13 to all selected photos. |
-| Develop Preset 14 Include selected photos | Apply preset 14 to all selected photos. |
-| Develop Preset 15 Include selected photos | Apply preset 15 to all selected photos. |
-| Develop Preset 16 Include selected photos | Apply preset 16 to all selected photos. |
-| Develop Preset 17 Include selected photos | Apply preset 17 to all selected photos. |
-| Develop Preset 18 Include selected photos | Apply preset 18 to all selected photos. |
-| Develop Preset 19 Include selected photos | Apply preset 19 to all selected photos. |
-| Develop Preset 20 Include selected photos | Apply preset 20 to all selected photos. |
-| Develop Preset 21 Include selected photos | Apply preset 21 to all selected photos. |
-| Develop Preset 22 Include selected photos | Apply preset 22 to all selected photos. |
-| Develop Preset 23 Include selected photos | Apply preset 23 to all selected photos. |
-| Develop Preset 24 Include selected photos | Apply preset 24 to all selected photos. |
-| Develop Preset 25 Include selected photos | Apply preset 25 to all selected photos. |
-| Develop Preset 26 Include selected photos | Apply preset 26 to all selected photos. |
-| Develop Preset 27 Include selected photos | Apply preset 27 to all selected photos. |
-| Develop Preset 28 Include selected photos | Apply preset 28 to all selected photos. |
-| Develop Preset 29 Include selected photos | Apply preset 29 to all selected photos. |
-| Develop Preset 30 Include selected photos | Apply preset 30 to all selected photos. |
-| Develop Preset 31 Include selected photos | Apply preset 31 to all selected photos. |
-| Develop Preset 32 Include selected photos | Apply preset 32 to all selected photos. |
-| Develop Preset 33 Include selected photos | Apply preset 33 to all selected photos. |
-| Develop Preset 34 Include selected photos | Apply preset 34 to all selected photos. |
-| Develop Preset 35 Include selected photos | Apply preset 35 to all selected photos. |
-| Develop Preset 36 Include selected photos | Apply preset 36 to all selected photos. |
-| Develop Preset 37 Include selected photos | Apply preset 37 to all selected photos. |
-| Develop Preset 38 Include selected photos | Apply preset 38 to all selected photos. |
-| Develop Preset 39 Include selected photos | Apply preset 39 to all selected photos. |
-| Develop Preset 40 Include selected photos | Apply preset 40 to all selected photos. |
+| Develop Preset 1 | Apply preset 1 to active photo only. *button* |
+| Develop Preset 2 | Apply preset 2 to active photo only. *button* |
+| Develop Preset 3 | Apply preset 3 to active photo only. *button* |
+| Develop Preset 4 | Apply preset 4 to active photo only. *button* |
+| Develop Preset 5 | Apply preset 5 to active photo only. *button* |
+| Develop Preset 6 | Apply preset 6 to active photo only. *button* |
+| Develop Preset 7 | Apply preset 7 to active photo only. *button* |
+| Develop Preset 8 | Apply preset 8 to active photo only. *button* |
+| Develop Preset 9 | Apply preset 9 to active photo only. *button* |
+| Develop Preset 10 | Apply preset 10 to active photo only. *button* |
+| Develop Preset 11 | Apply preset 11 to active photo only. *button* |
+| Develop Preset 12 | Apply preset 12 to active photo only. *button* |
+| Develop Preset 13 | Apply preset 13 to active photo only. *button* |
+| Develop Preset 14 | Apply preset 14 to active photo only. *button* |
+| Develop Preset 15 | Apply preset 15 to active photo only. *button* |
+| Develop Preset 16 | Apply preset 16 to active photo only. *button* |
+| Develop Preset 17 | Apply preset 17 to active photo only. *button* |
+| Develop Preset 18 | Apply preset 18 to active photo only. *button* |
+| Develop Preset 19 | Apply preset 19 to active photo only. *button* |
+| Develop Preset 20 | Apply preset 20 to active photo only. *button* |
+| Develop Preset 21 | Apply preset 21 to active photo only. *button* |
+| Develop Preset 22 | Apply preset 22 to active photo only. *button* |
+| Develop Preset 23 | Apply preset 23 to active photo only. *button* |
+| Develop Preset 24 | Apply preset 24 to active photo only. *button* |
+| Develop Preset 25 | Apply preset 25 to active photo only. *button* |
+| Develop Preset 26 | Apply preset 26 to active photo only. *button* |
+| Develop Preset 27 | Apply preset 27 to active photo only. *button* |
+| Develop Preset 28 | Apply preset 28 to active photo only. *button* |
+| Develop Preset 29 | Apply preset 29 to active photo only. *button* |
+| Develop Preset 30 | Apply preset 30 to active photo only. *button* |
+| Develop Preset 31 | Apply preset 31 to active photo only. *button* |
+| Develop Preset 32 | Apply preset 32 to active photo only. *button* |
+| Develop Preset 33 | Apply preset 33 to active photo only. *button* |
+| Develop Preset 34 | Apply preset 34 to active photo only. *button* |
+| Develop Preset 35 | Apply preset 35 to active photo only. *button* |
+| Develop Preset 36 | Apply preset 36 to active photo only. *button* |
+| Develop Preset 37 | Apply preset 37 to active photo only. *button* |
+| Develop Preset 38 | Apply preset 38 to active photo only. *button* |
+| Develop Preset 39 | Apply preset 39 to active photo only. *button* |
+| Develop Preset 40 | Apply preset 40 to active photo only. *button* |
+| Develop Preset 1 Include selected photos | Apply preset 1 to all selected photos. *button* |
+| Develop Preset 2 Include selected photos | Apply preset 2 to all selected photos. *button* |
+| Develop Preset 3 Include selected photos | Apply preset 3 to all selected photos. *button* |
+| Develop Preset 4 Include selected photos | Apply preset 4 to all selected photos. *button* |
+| Develop Preset 5 Include selected photos | Apply preset 5 to all selected photos. *button* |
+| Develop Preset 6 Include selected photos | Apply preset 6 to all selected photos. *button* |
+| Develop Preset 7 Include selected photos | Apply preset 7 to all selected photos. *button* |
+| Develop Preset 8 Include selected photos | Apply preset 8 to all selected photos. *button* |
+| Develop Preset 9 Include selected photos | Apply preset 9 to all selected photos. *button* |
+| Develop Preset 10 Include selected photos | Apply preset 10 to all selected photos. *button* |
+| Develop Preset 11 Include selected photos | Apply preset 11 to all selected photos. *button* |
+| Develop Preset 12 Include selected photos | Apply preset 12 to all selected photos. *button* |
+| Develop Preset 13 Include selected photos | Apply preset 13 to all selected photos. *button* |
+| Develop Preset 14 Include selected photos | Apply preset 14 to all selected photos. *button* |
+| Develop Preset 15 Include selected photos | Apply preset 15 to all selected photos. *button* |
+| Develop Preset 16 Include selected photos | Apply preset 16 to all selected photos. *button* |
+| Develop Preset 17 Include selected photos | Apply preset 17 to all selected photos. *button* |
+| Develop Preset 18 Include selected photos | Apply preset 18 to all selected photos. *button* |
+| Develop Preset 19 Include selected photos | Apply preset 19 to all selected photos. *button* |
+| Develop Preset 20 Include selected photos | Apply preset 20 to all selected photos. *button* |
+| Develop Preset 21 Include selected photos | Apply preset 21 to all selected photos. *button* |
+| Develop Preset 22 Include selected photos | Apply preset 22 to all selected photos. *button* |
+| Develop Preset 23 Include selected photos | Apply preset 23 to all selected photos. *button* |
+| Develop Preset 24 Include selected photos | Apply preset 24 to all selected photos. *button* |
+| Develop Preset 25 Include selected photos | Apply preset 25 to all selected photos. *button* |
+| Develop Preset 26 Include selected photos | Apply preset 26 to all selected photos. *button* |
+| Develop Preset 27 Include selected photos | Apply preset 27 to all selected photos. *button* |
+| Develop Preset 28 Include selected photos | Apply preset 28 to all selected photos. *button* |
+| Develop Preset 29 Include selected photos | Apply preset 29 to all selected photos. *button* |
+| Develop Preset 30 Include selected photos | Apply preset 30 to all selected photos. *button* |
+| Develop Preset 31 Include selected photos | Apply preset 31 to all selected photos. *button* |
+| Develop Preset 32 Include selected photos | Apply preset 32 to all selected photos. *button* |
+| Develop Preset 33 Include selected photos | Apply preset 33 to all selected photos. *button* |
+| Develop Preset 34 Include selected photos | Apply preset 34 to all selected photos. *button* |
+| Develop Preset 35 Include selected photos | Apply preset 35 to all selected photos. *button* |
+| Develop Preset 36 Include selected photos | Apply preset 36 to all selected photos. *button* |
+| Develop Preset 37 Include selected photos | Apply preset 37 to all selected photos. *button* |
+| Develop Preset 38 Include selected photos | Apply preset 38 to all selected photos. *button* |
+| Develop Preset 39 Include selected photos | Apply preset 39 to all selected photos. *button* |
+| Develop Preset 40 Include selected photos | Apply preset 40 to all selected photos. *button* |
 
 | Local Adjustments |  |
 | ---- | ---- |
@@ -547,13 +547,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Profiles |  |
 | ---- | ---- |
-| Profile: 1 |  |
-| Profile: 2 |  |
-| Profile: 3 |  |
-| Profile: 4 |  |
-| Profile: 5 |  |
-| Profile: 6 |  |
-| Profile: 7 |  |
-| Profile: 8 |  |
-| Profile: 9 |  |
-| Profile: 10 |  |
+| Profile: 1 | Change to MIDI mapping profile 1. *button* |
+| Profile: 2 | Change to MIDI mapping profile 2. *button* |
+| Profile: 3 | Change to MIDI mapping profile 3. *button* |
+| Profile: 4 | Change to MIDI mapping profile 4. *button* |
+| Profile: 5 | Change to MIDI mapping profile 5. *button* |
+| Profile: 6 | Change to MIDI mapping profile 6. *button* |
+| Profile: 7 | Change to MIDI mapping profile 7. *button* |
+| Profile: 8 | Change to MIDI mapping profile 8. *button* |
+| Profile: 9 | Change to MIDI mapping profile 9. *button* |
+| Profile: 10 | Change to MIDI mapping profile 10. *button* |
+| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* |
