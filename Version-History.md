@@ -4,6 +4,7 @@
 * Sort commands on application. Sorting is changed by clicking on column heading. Default is by order of command in documentation. Also selectable is by MIDI signal number. After adding or changing commands, re-sort to see in proper order.
 * Sendkeys revision to increase reliability.
 * Internal application improvements. Increased error-checking and speed.
+* Update Juce framework to 4.2.3.
 
 ## version 1.2.0
 
