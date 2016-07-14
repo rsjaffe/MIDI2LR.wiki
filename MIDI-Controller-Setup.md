@@ -36,15 +36,15 @@ All buttons should send 127 when pressed and 0 when released.
 
 ## When using NRPN
 
-Normal MIDI controls can only send 128 different values, which doesn't allow for fine control of wide-range settings like *Temperature*. Some MIDI controllers can set individual controls to NRPN mode. In NRPN mode, the number of bits per control is doubled, from 7 to 14, so the range increases from 0-127 to 0-32767. The range of control numbers also increases by the same amount.
+Normal MIDI controls can only send 128 different values, which doesn't allow for fine control of wide-range settings like *Temperature*. Some MIDI controllers can set individual controls to NRPN mode. In NRPN mode, the number of bits per control is doubled, from 7 to 14, so the range increases from 0-127 to 0-16383. The range of control numbers also increases by the same amount.
 
-MIDI2LR will assume that any control numbered 0-127 is using normal MIDI, and any 128-32767 is using NRPN. Set up any controls numbered 0-127 as shown above in the *not* using NRPN section.
+MIDI2LR will assume that any control numbered 0-127 is using normal MIDI, and any 128-16383 is using NRPN. Set up any controls numbered 0-127 as shown above in the *not* using NRPN section.
 
-NRPN controller numbers must be in the range 128-32767.
+NRPN controller numbers must be in the range 128-16383.
 
-All NRPN continuous controls need to be set to absolute 14-bit mode, range 0-32767. **Caution**: in the BCF2000/BCR2000 (and I suspect other controllers), faders in the NRPN mode only send 7-bit resolution data. This is even worse then you might suspect, because they send it without using all four messages needed for a *full* NRPN signal. MIDI2LR isn't clairvoyant, and can't guess that it shouldn't wait for the fourth message, so that if you set a fader to send NRPN, nothing will happen. The lesson here is, check your documentation carefully before setting a fader to NRPN mode, and if you do and the MIDI2LR app ignores the fader, that's a sign that the fader is only sending a partial set of NRPN messages.
+All NRPN continuous controls need to be set to absolute 14-bit mode, range 0-16383. **Caution**: in the BCF2000/BCR2000 (and I suspect other controllers), faders in the NRPN mode only send 7-bit resolution data. This is even worse then you might suspect, because they send it without using all four messages needed for a *full* NRPN signal. MIDI2LR isn't clairvoyant, and can't guess that it shouldn't wait for the fourth message, so that if you set a fader to send NRPN, nothing will happen. The lesson here is, check your documentation carefully before setting a fader to NRPN mode, and if you do and the MIDI2LR app ignores the fader, that's a sign that the fader is only sending a partial set of NRPN messages.
 
-NRPN buttons should send 32767 when pressed and 0 when released.
+NRPN buttons should send 16383 when pressed and 0 when released.
 
 For continuous controls, you'll want to change the control resolution or it will take lots of knob turning to navigate the entire control range. Ideally, the control resolution should vary with the speed at which you turn the knob. For the BCR2000/BCF2000, you can set four resolutions, so that the amount of change will increase as the speed of rotation increases. Thus, when you turn knob quickly, you make large changes in the value, and when you turn the knob slowly, you make small changes.
 
