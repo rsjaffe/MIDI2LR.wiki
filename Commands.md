@@ -304,6 +304,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. |
 | Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. |
 | Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. |
+| Perspective X※ | Moves the center of the image laterally. |
+| Perspective Y※ | Moves the center of the image vertically. |
 | Vignette Amount※ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. |
 | Vignette Midpoint※ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. |
 | Reset Lens Manual Distortion Amount | Reset to default. *button* |
@@ -312,6 +314,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Perspective Rotate | Reset to default. *button* |
 | Reset Perspective Scale | Reset to default. *button* |
 | Reset Perspective Aspect | Reset to default. *button* |
+| Reset Perspective X※ | Reset to default. *button* |
+| Reset Perspective Y※ | Reset to default. *button* |
 | Reset Vignette Amount※ | Reset to default. *button* |
 | Reset Vignette Midpoint※ | Reset to default. *button* |
 

@@ -85,6 +85,8 @@ Following is a list of all commands that can be added to the Limits dialog follo
 | PerspectiveRotate | Perspective Rotate |
 | PerspectiveScale | Perspective Scale |
 | PerspectiveAspect | Perspective Aspect |
+| PerspectiveX  | Perspective X |
+| PerspectiveY  | Perspective Y |
 | VignetteAmount | Vignette Amount |
 | VignetteMidpoint | Vignette Midpoint |
 | Dehaze | Dehaze Amount |
