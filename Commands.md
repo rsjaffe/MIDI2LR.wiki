@@ -86,10 +86,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* |
 | Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* |
-| Paste Settings | Pastes all develop settings to active photo only. *button* |
-| Paste Settings Include selected photos | Pastes all develop settings to all selected photos. *button* |
-| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog to active photo only. *button* |
-| Paste Selected Settings Include selected photos | Pastes only those settings checked in the **Options—Paste Selections** dialog to all selected photos. *button* |
+| Paste Settings | Pastes all develop settings. *button* |
+| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* |
 | Reset Settings | Reset to defaults. *button* |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* |
@@ -426,46 +424,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Develop Preset 38 | Apply preset 38 to active photo only. *button* |
 | Develop Preset 39 | Apply preset 39 to active photo only. *button* |
 | Develop Preset 40 | Apply preset 40 to active photo only. *button* |
-| Develop Preset 1 Include selected photos | Apply preset 1 to all selected photos. *button* |
-| Develop Preset 2 Include selected photos | Apply preset 2 to all selected photos. *button* |
-| Develop Preset 3 Include selected photos | Apply preset 3 to all selected photos. *button* |
-| Develop Preset 4 Include selected photos | Apply preset 4 to all selected photos. *button* |
-| Develop Preset 5 Include selected photos | Apply preset 5 to all selected photos. *button* |
-| Develop Preset 6 Include selected photos | Apply preset 6 to all selected photos. *button* |
-| Develop Preset 7 Include selected photos | Apply preset 7 to all selected photos. *button* |
-| Develop Preset 8 Include selected photos | Apply preset 8 to all selected photos. *button* |
-| Develop Preset 9 Include selected photos | Apply preset 9 to all selected photos. *button* |
-| Develop Preset 10 Include selected photos | Apply preset 10 to all selected photos. *button* |
-| Develop Preset 11 Include selected photos | Apply preset 11 to all selected photos. *button* |
-| Develop Preset 12 Include selected photos | Apply preset 12 to all selected photos. *button* |
-| Develop Preset 13 Include selected photos | Apply preset 13 to all selected photos. *button* |
-| Develop Preset 14 Include selected photos | Apply preset 14 to all selected photos. *button* |
-| Develop Preset 15 Include selected photos | Apply preset 15 to all selected photos. *button* |
-| Develop Preset 16 Include selected photos | Apply preset 16 to all selected photos. *button* |
-| Develop Preset 17 Include selected photos | Apply preset 17 to all selected photos. *button* |
-| Develop Preset 18 Include selected photos | Apply preset 18 to all selected photos. *button* |
-| Develop Preset 19 Include selected photos | Apply preset 19 to all selected photos. *button* |
-| Develop Preset 20 Include selected photos | Apply preset 20 to all selected photos. *button* |
-| Develop Preset 21 Include selected photos | Apply preset 21 to all selected photos. *button* |
-| Develop Preset 22 Include selected photos | Apply preset 22 to all selected photos. *button* |
-| Develop Preset 23 Include selected photos | Apply preset 23 to all selected photos. *button* |
-| Develop Preset 24 Include selected photos | Apply preset 24 to all selected photos. *button* |
-| Develop Preset 25 Include selected photos | Apply preset 25 to all selected photos. *button* |
-| Develop Preset 26 Include selected photos | Apply preset 26 to all selected photos. *button* |
-| Develop Preset 27 Include selected photos | Apply preset 27 to all selected photos. *button* |
-| Develop Preset 28 Include selected photos | Apply preset 28 to all selected photos. *button* |
-| Develop Preset 29 Include selected photos | Apply preset 29 to all selected photos. *button* |
-| Develop Preset 30 Include selected photos | Apply preset 30 to all selected photos. *button* |
-| Develop Preset 31 Include selected photos | Apply preset 31 to all selected photos. *button* |
-| Develop Preset 32 Include selected photos | Apply preset 32 to all selected photos. *button* |
-| Develop Preset 33 Include selected photos | Apply preset 33 to all selected photos. *button* |
-| Develop Preset 34 Include selected photos | Apply preset 34 to all selected photos. *button* |
-| Develop Preset 35 Include selected photos | Apply preset 35 to all selected photos. *button* |
-| Develop Preset 36 Include selected photos | Apply preset 36 to all selected photos. *button* |
-| Develop Preset 37 Include selected photos | Apply preset 37 to all selected photos. *button* |
-| Develop Preset 38 Include selected photos | Apply preset 38 to all selected photos. *button* |
-| Develop Preset 39 Include selected photos | Apply preset 39 to all selected photos. *button* |
-| Develop Preset 40 Include selected photos | Apply preset 40 to all selected photos. *button* |
 
 | Local Adjustments |  |
 | ---- | ---- |
