@@ -12,13 +12,11 @@ MIDI2LR application receives CC messages from the control surface, and converts 
 
 When Lightroom signals MIDI2LR plugin that a develop value has changed, MIDI2LR plugin checks *all* develop values to see if they've changed, then sends the changed values to the MIDI2LR app. The app then checks to see if the user has registered a MIDI CC for that particular develop value (e.g., *exposure*). If so, the app converts the value to a MIDI CC change message, using the channel that was assigned by the user. If you have a controller that is set up to receive a particular develop parameter on a different channel than it sends it, your control surface won't track LR changes.
 
-Currently, the app updates the first MIDI CC assigned to a particular value--if you've assigned two controllers to the same adjustment (e.g., *exposure*), your controller won't track LR changes reliably. Do not use two channels for the same adjustment. Since the buttons are not updated, assigning two buttons to the same command is fine.
-
 # General Setup
 
 Never use controller numbers 98 or 99. Those are reserved for NRPN messages and will completely confuse MIDI2LR. Don't use controller numbers 100 or 101 either. Those are for RPN messages, which aren't used by MIDI2LR but might some day.
 
-Layers: most control surfaces do not track messages for hidden layers, so when you change layers, expect the controls to be out of sync with the program.
+Layers: most control surfaces do not track messages for hidden layers, so when you change layers, expect the controls to be out of sync with the program. MIDI2LR now will attempt to refresh the control surface if it finds the controls to be out of sync. There is also a *Manual Update* command that can be assigned to a button that will refresh the control surface when pressed.
 
 Profiles: MIDI2LR understands the profiles you have assigned in the program. When you change profiles, MIDI2LR will automatically refresh your control surface, so that all the controllers are in sync.
 
