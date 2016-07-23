@@ -1,3 +1,13 @@
+## version 1.4.0
+
+* Allow multiple controls to be assigned to same parameter.
+* Change OSX shutdown to a forced shutdown.
+* Fix copy/paste and apply preset problems that were introduced in a prior release. For now, copy/paste and apply preset only apply to the current photo, not to all selected photos.
+* Added perspective x and perspective y from Transforms panel, and resets for perspective x and perspective y.
+* Internal improvements and simplification of OSX keystroke code to allow more debugging.
+
+Note to OSX users: It appears that command-key shortcuts are still not working properly. I need volunteers to test out the code to debug it. Volunteers will need to install XCode, and do some minor coding, with my guidance. Without volunteers, I will be unable to fix the problem, as I do not have LR for OSX or a MIDI controller attached to my Mac.
+
 ## version 1.3.0
 
 * Refresh MIDI controller when it gets out of sync with Lightroom. This is particularly useful for controllers that change layers, as layers often don't update while hidden.
