@@ -1,3 +1,7 @@
+## version 1.4.1
+
+Bugfix only: TouchOSC for iPads sets up devices in an odd manner. This fixes the "invalid device" issue that ensues.
+
 ## version 1.4.0
 
 * Allow multiple controls to be assigned to same parameter.
