@@ -1,3 +1,26 @@
+## version 1.5.0
+
+This release is currently in beta testing. Please try it out and report any bugs in the google group: https://groups.google.com/forum/#!forum/midi2lr
+
+Changes in this release:
+
+* New menu items:
+  * Transform -> Upright Guided
+  * Post Crop Vignetting Styles
+  * Point curve types
+  * Auto tone
+  * Show/Enable Transform Panel
+* Transform panel items now separated from lens correction items (Adobe made these separate panels in recent release)
+* Now can use following keys to navigate list of assigned commands in application: Del, CursorUp, CursorDown, PageUp, PageDown
+* Support added for pitch bend controllers
+* Update Juce to 4.3.0
+
+Bug Fixes
+
+* Detect and ignore bad XML configuration files (app was aborting on bad files)
+* Stop creating ghost collections
+* Extensive debugging with static code analyzer (PVS Studio)
+
 ## version 1.4.1
 
 Bugfix only: TouchOSC for iPads sets up devices in an odd manner. This fixes the "invalid device" issue that ensues.
