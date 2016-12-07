@@ -21,6 +21,16 @@ Bug Fixes
 * Extensive debugging with static code analyzer (PVS Studio)
 * Stop crashing when an invalid device is attached (this happens with TouchOSC Bridge, which strangely makes the input and output for the emulated MIDI controller two separate devices, which means that the "input" device has an invalid output channel, and the "output" device has an invalid input channel)
 
+Checksums for Version 1.5.0.2 Windows executable:
+* CRC32: 431A168F
+* MD5: 60DAD70A4CFE38C8074916AABD2FEECB
+* SHA-1: C1D2D3A5E2862DD65643820DF573D67472E57B4B
+
+Version 1.5.0.2 OSX/Mac OS executable:
+* CRC32: 74BF2638
+* MD5: 8F01510AA9164BB90445750E86A46C61
+* SHA-1: 1381830A8873B794D00C5C920AF9C286D6C008A1
+
 
 ## version 1.4.1
 
