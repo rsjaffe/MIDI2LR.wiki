@@ -4,7 +4,7 @@ The MIDI2LR application uses profiles to map MIDI commands to LR commands. At th
 
 MIDI2OR allows you to switch profiles, which is very useful, as Lightroom has many more commands and sliders that does any MIDI controller. So if you want to use your sliders for the color mixer panel, you can have a profile for the color mixer panel that assigns sliders to those controls, but another default profile that you use for general develop corrections.
 
-Each person will have their own preferred sets of controls, but as you develop your "favorite profiles", please consider sharing them with us (posting on the [Issues Page](https://github.com/rsjaffe/MIDI2LR/issues) so we can all benefit.
+Each person will have their own preferred sets of controls, but as you develop your "favorite profiles", please consider sharing them with us (posting on the [MIDI2LR discussion group](https://groups.google.com/forum/#!forum/midi2lr) so we can all benefit.
 
 Profile switching is triggered by one of three different types of events:
 
