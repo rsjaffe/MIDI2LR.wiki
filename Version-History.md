@@ -6,7 +6,7 @@ Beta testing currently.
 * Added ability to use keypad keys when sending key commands to Lightroom. Note: we need Mac testers who use a non-English keyboard layout to confirm that the correct keys are being sent.
 * Menu item to close application server added
 * Improved translations for plugin
-* Simplifyied feedback for profile changes
+* Simplified feedback for profile changes
 * Using translated text for displaying parameter changes
 * Added toggle lens profile corrections, remove chromatic aberrations, constrain crop.
 * Fixed the transformPanel profile save bug
