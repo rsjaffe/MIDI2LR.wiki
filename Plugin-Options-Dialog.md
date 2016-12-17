@@ -99,19 +99,32 @@ Be aware that the program also detects the shift keys used to put the character 
 
 Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows (don't enter the text in parentheses; it just indicates what the resulting key is named in OS X):
 
-| Version 1.0.0.0 | Version 1.0.0.1 and later |
-| ---------- | ---------------- |
- cursor down | backspace (OS X delete)
- cursor left | cursor down
- cursor right | cursor left
- cursor up | cursor right
- delete | cursor up
- end | delete (OS X delete right)
- escape | end
- home | escape
- page down | home
- page up | page down
- return | page up
- tab | return
- | space
- | tab
+`backspace (OSX delete)`
+`cursor down`
+`cursor left`
+`cursor right`
+`cursor up`
+`delete (OSX delete right)`
+`end`
+`escape`
+`home`
+`numpad 0`
+`numpad 1`
+`numpad 2`
+`numpad 3`
+`numpad 4`
+`numpad 5`
+`numpad 6`
+`numpad 7`
+`numpad 8`
+`numpad 9`
+`numpad add`
+`numpad decimal`
+`numpad divide`
+`numpad multiply`
+`numpad subtract`
+`page down`
+`page up`
+`return`
+`space`
+`tab`
