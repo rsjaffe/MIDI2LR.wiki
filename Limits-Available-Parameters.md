@@ -90,8 +90,8 @@ Following is a list of all commands that can be added to the Limits dialog follo
 | PerspectiveRotate | Perspective Rotate |
 | PerspectiveScale | Perspective Scale |
 | PerspectiveAspect | Perspective Aspect |
-| PerspectiveX  | Perspective X |
-| PerspectiveY  | Perspective Y |
+| PerspectiveX | Perspective X |
+| PerspectiveY | Perspective Y |
 | Dehaze | Dehaze Amount |
 | PostCropVignetteAmount | Post Crop Vignette Amount |
 | PostCropVignetteMidpoint | Post Crop Vignette Midpoint |

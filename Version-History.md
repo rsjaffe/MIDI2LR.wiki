@@ -1,3 +1,27 @@
+## version 1.6.0
+Beta testing currently.
+
+* Save and load plugin settings to a text file. Useful for copying setup over to another computer. Note that Develop Presets may not be correct when the settings are used on another computer, as Lightroom assigns a GUID to each preset, and the GUIDs might differ for the same preset on different computers.
+* Changed shutdown code to improve reliability. Note: we need Mac testers to see whether this fixes the problems with the app hanging or leaking memory.
+* Added ability to use keypad keys when sending key commands to Lightroom. Note: we need Mac testers who use a non-English keyboard layout to confirm that the correct keys are being sent.
+* Menu item to close application server added
+* Improved translations for plugin
+* Simplifyied feedback for profile changes
+* Using translated text for displaying parameter changes
+* Added toggle lens profile corrections, remove chromatic aberrations, constrain crop.
+* Fixed the transformPanel profile save bug
+* fixed post crop vignetting styles
+
+Checksums for Version 1.6.0.0 Windows executable:
+* CRC32: C81D219A
+* MD5: 42F6403CAB92877C4723824188A6FE56
+* SHA-1: B7458F7D35055775DE6392BDB1F39CF51663C6F2
+
+Version 1.6.0.0 OSX/Mac OS executable:
+* CRC32: 06BC83DF
+* MD5: C36264A0060206ECA10880560733A5FC
+* SHA-1: 73F5951CD0AACF90BA5BFFB3823561FC4E75666E
+
 ## version 1.5.0
 
 * User-contributed setting examples markedly expanded. See the *Controller_Settings* directory in the zip file for more information.

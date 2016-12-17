@@ -280,9 +280,12 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* |
 | Enable Lens Corrections※ | Enable or disable all lens corrections. *button* |
+| Toggle Profile Corrections※ | Enable or disable lens profile correction. *button* |
+| Remove Chromatic Aberration※ | Toggle Remove Chromatic Aberration. *button* |
 | Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. |
 | Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. |
 | Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. |
+| Constrain to Warp※ | Enable or disable Constrain Crop. *button* |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* |
 | Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* |
@@ -340,7 +343,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. |
 | Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. |
-| Post Crop Vignette Style | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. |
+| Post Crop Vignette Style※ | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. |
 | Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* |
 | Color Priority※ | Post Crop Vignette Style: Color Priority. *button* |
 | Paint Overlay※ | Post Crop Vignette Style: Paint Overlay. *button* |
