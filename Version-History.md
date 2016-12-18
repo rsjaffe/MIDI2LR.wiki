@@ -12,7 +12,7 @@ Beta testing currently.
 * Fixed the transformPanel profile save bug
 * fixed post crop vignetting styles
 
-Note for Mac users: we are still unable to send keyboard shortcuts that include a *command* key press and the application does not shut down cleanly if not closed before Lightroom is closed. The best approach is to use the new "Close Server" option available under Lightroom's **File -> Plugin Extras** menu prior to closing Lightroom. We are looking for Mac folks who can do some debugging of the application. Please [open an issue on GitHub](https://github.com/rsjaffe/MIDI2LR/issues/new) if you are willing and able to help. Thanks.
+Note for Mac users: we are still unable to send keyboard shortcuts that include a *command* key press and the application does not shut down cleanly if not closed before Lightroom is closed. The best approach is to use the new "Close Server" option available under Lightroom's **File → Plugin Extras** menu prior to closing Lightroom. We are looking for Mac folks who can do some debugging of the application. Please [open an issue on GitHub](https://github.com/rsjaffe/MIDI2LR/issues/new) if you are willing and able to help. Thanks.
 
 Checksums for Version 1.6.0.0 Windows executable:
 * CRC32: C81D219A
