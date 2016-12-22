@@ -1,6 +1,6 @@
-## version 1.6.0
+## version 1.6.1
 Beta testing currently.
-
+* Now can program MIDI buttons to change Library filters.
 * Save and load plugin settings to a text file. Useful for copying setup over to another computer. Note that Develop Presets may not be correct when the settings are used on another computer, as Lightroom assigns a GUID to each preset, and the GUIDs might differ for the same preset on different computers.
 * Changed shutdown code to improve reliability. Note: we need Mac testers to see whether this fixes the problems with the app hanging or leaking memory.
 * Added ability to use keypad keys when sending key commands to Lightroom. Note: we need Mac testers who use a non-English keyboard layout to confirm that the correct keys are being sent.
@@ -8,21 +8,24 @@ Beta testing currently.
 * Improved translations for plugin
 * Simplified feedback for profile changes
 * Using translated text for displaying parameter changes
+* Translations now should cover all plugin menu items.
 * Added toggle lens profile corrections, remove chromatic aberrations, constrain crop.
 * Fixed the transformPanel profile save bug
 * fixed post crop vignetting styles
 
 Note for Mac users: we are still unable to send keyboard shortcuts that include a *command* key press and the application does not shut down cleanly if not closed before Lightroom is closed. The best approach is to use the new "Close Server" option available under Lightroom's **File → Plugin Extras** menu prior to closing Lightroom. We are looking for Mac folks who can do some debugging of the application. Please [open an issue on GitHub](https://github.com/rsjaffe/MIDI2LR/issues/new) if you are willing and able to help. Thanks.
 
-Checksums for Version 1.6.0.0 Windows executable:
-* CRC32: C81D219A
-* MD5: 42F6403CAB92877C4723824188A6FE56
-* SHA-1: B7458F7D35055775DE6392BDB1F39CF51663C6F2
+Checksums for Version 1.6.1.0 Windows executable:
+CRC32: 75D41084
+MD5: D9B3B4CA45B81D340ED98BFD6EDC480A
+SHA-1: 78FDFF4FEF23AD8F6684AF7A81DDEF8A02F309E3
 
-Version 1.6.0.0 OSX/Mac OS executable:
-* CRC32: 06BC83DF
-* MD5: C36264A0060206ECA10880560733A5FC
-* SHA-1: 73F5951CD0AACF90BA5BFFB3823561FC4E75666E
+
+Version 1.6.1.0 OSX/Mac OS executable:
+CRC32: 65E3BD84
+MD5: 6A751B322E9622704B96E5EF75A435E2
+SHA-1: 8601C1CF220C6FF8D55B92A5D1D2A4F5059CA768
+
 
 ## version 1.5.0
 
