@@ -1,5 +1,5 @@
 ## version 1.6.1
-Beta testing currently.
+
 * Now can program MIDI buttons to change Library filters.
 * Save and load plugin settings to a text file. Useful for copying setup over to another computer. Note that Develop Presets may not be correct when the settings are used on another computer, as Lightroom assigns a GUID to each preset, and the GUIDs might differ for the same preset on different computers.
 * Changed shutdown code to improve reliability. Note: we need Mac testers to see whether this fixes the problems with the app hanging or leaking memory.
