@@ -49,6 +49,19 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Key 39 | Key 39. *button* |
 | Key 40 | Key 40. *button* |
 
+| Library filter |  |
+| ---- | ---- |
+| Library filter 1 | Library filter 1. *button* |
+| Library filter 2 | Library filter 2. *button* |
+| Library filter 3 | Library filter 3. *button* |
+| Library filter 4 | Library filter 4. *button* |
+| Library filter 5 | Library filter 5. *button* |
+| Library filter 6 | Library filter 6. *button* |
+| Library filter 7 | Library filter 7. *button* |
+| Library filter 8 | Library filter 8. *button* |
+| Library filter 9 | Library filter 9. *button* |
+| Library filter 10 | Library filter 10. *button* |
+
 | General |  |
 | ---- | ---- |
 | Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* |
