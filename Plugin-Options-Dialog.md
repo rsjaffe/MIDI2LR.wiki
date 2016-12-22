@@ -35,7 +35,7 @@ Selecting the *Notify when profile changes* checkbox will cause Lightroom to sho
 
 ## Library filter
 
-The **Library filter** tab allows you to assign predefined library filters for the MIDI2LR app. These are assigned just like profiles are, but only are triggered when you press a MIDI button mapped to that filter number. So, if your first filter is **hide rejected**, then a button assigned to *Filter 1* will change the library filter to **hide rejected**.
+The **Library filter** tab allows you to assign predefined library filters for the MIDI2LR app. These are assigned just like presets are, and are triggered when you press a MIDI button mapped to that filter number. So, if your first filter is **hide rejected**, then a button assigned to *Filter 1* will change the library filter to **hide rejected**.
 
 
 ## Other settings
