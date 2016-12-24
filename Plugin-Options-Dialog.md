@@ -1,4 +1,4 @@
-The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR Set options**. There are four main tabs: **Presets**, **Paste Selections**, **Profiles** and **Other settings**. Changes made in this dialog will be discarded if you press the **cancel** button.
+The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR Set options**. There are four main tabs: [**Presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#presets), [**Paste Selections**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#paste-selections), [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles) and [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings). Changes made in this dialog will be discarded if you press the **cancel** button.
 
 ## Presets
 
@@ -87,13 +87,21 @@ For example, if you wanted to add *Vibrance* limits, the lines in Limits.lua aft
 local DisplayOrder           = {'Temperature','Tint','Exposure','Vibrance'}
 ```
 
-### Show Status and Activity
+### Show status and activity
 
 If you enable the **Show Status and Activity** checkbox, each time you adjust a slider or knob, the name of the control and the current value will be temporarily displayed on the Lightroom Screen in a small overlay of the picture. If the control is being ignored because Pickup Mode is enabled and the control is too far from the current setting, the current setting will also be displayed, to the right of the control value. This makes it easier to see which direction the control has to be moved to enable pickup.
 
+### Reveal adjusted controls
+
+Adobe, when adding the **Transform** panel, made a mistake. If *Reveal adjusted controls* is checked, When adjusting **Transform** controls, the **Lens Corrections** panel will open instead. Formerly, MIDI2LR always was set to reveal adjusted controls, but with this bug, LR's behavior can be annoying. One solution is to uncheck **Reveal adjusted controls** and check **Show status and activity**. This way, a translucent bezel will appear briefly over the photo and will help you track your adjustments.
+
+### Exit: Stop server
+
+If unchecked, exiting Lightroom will not close the MIDI2LR app. Some users have a workflow in which it is quicker to leave the app open. **Mac users should leave this checked**, as the app may 'hang' otherwise.
+
 ### Tracking Delay
 
-This controls how long LR waits before committing changes you have made with MIDI2LR controls. The shorter the delay, the more history entries there will be, which may be a good thing or a bad thing. I recommend leaving it at the default setting unless you have particular issues with how history is being recorded. One reason to shorten it is if you are having trouble editing photos that are synced to Lightroom Mobile. Lightroom will "snap back" to the basic develop settings if you make a basic change and another change before the tracking delay expires. Separating the two actions in the history by having a shorter delay fixes that weird issue.
+This controls how long LR waits before committing changes you have made with MIDI2LR controls. The shorter the delay, the more history entries there will be, which may be a good thing or a bad thing. I recommend leaving it at the default setting unless you have particular issues with how history is being recorded. One reason to shorten it is if you are having trouble editing photos that are synced to Lightroom Mobile. Lightroom will "snap back" to the basic develop settings if you make a basic change and another change before the tracking delay expires. Separating the two actions in the history by having a shorter delay fixes that weird issue. The **Default settings** button will reset the tracking delay to the program's default.
 
 ### Keyboard Shortcuts
 
