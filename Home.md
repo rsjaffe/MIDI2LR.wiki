@@ -29,6 +29,7 @@ The rest of this wiki has details about the various software features.
 5. Start Lightroom
 
 # FAQ/Known Issues
+1. **App can't connect to Lightroom**. Before trying to debug this, check your Lightroom version. MIDI2LR only runs on Lightroom 6/CC or later.
 1. **CPU utilization goes to 100% when exiting Lightroom** in OS X. This is a persistent bug in the MIDI2LR application that I haven't been able to fix yet. Closing MIDI2LR app prior to closing Lightroom will avoid this. Debugging assistance welcome, as I don't have an OS X version of Lightroom to test this on.
 1. **Lens Corrections panel opens up instead of Transform panel when adjusting controls**. This is a Lightroom 2015.6 bug. We're going to try to wait for Adobe to fix this rather than disabling the reveal panel function in MIDI2LR. 
 1. **Horizontal perspective control switched with vertical for portrait photos.** This appears to be a Lightroom bug. See [issue #107 for details](https://github.com/rsjaffe/MIDI2LR/issues/107).
