@@ -1,7 +1,5 @@
 ## version 1.7.0
 
-Currently in beta, for testing.
-
 * Can now clear filter and preset selections, by clicking on the selection.
 * Simplify parameter change bezel message.
 * Show bezel (if enabled) on resets as well as parameter changes.
@@ -43,7 +41,7 @@ SHA-1: 8601C1CF220C6FF8D55B92A5D1D2A4F5059CA768
 
 * User-contributed setting examples markedly expanded. See the *Controller_Settings* directory in the zip file for more information.
 * New menu items:
-  * Transform -> Upright Guided
+  * Transform → Upright Guided
   * Post Crop Vignetting Styles
   * Point curve types
   * Auto tone
@@ -241,7 +239,7 @@ Also in this release,
 ![Settings Dialog](http://rsjaffe.github.io/MIDI2LR/images/SettingsDialog.png)
 
 ## Version 0.6.0
-* Added Options dialog in Lightroom (File -> Plugin Extras -> MIDI2LR Set Options
+* Added Options dialog in Lightroom (File → Plugin Extras → MIDI2LR Set Options
 * Added paste presets
 * Added user-modifiable ranges for Temperature and Tint adjustments (accessed from [Set Options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Set-options-dialog))
 
