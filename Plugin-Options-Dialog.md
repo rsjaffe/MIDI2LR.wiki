@@ -10,6 +10,10 @@ It has to be set up in two steps, as the app doesn't know what presets you have.
 
 MIDI2LR saves a pointer to the Lightroom preset, not the settings inside the preset. If later you edit a preset, MIDI2LR will use the newest definition. Also, if later you delete a preset, MIDI2LR will not be able to use it any more.
 
+### Clearing presets
+
+Clicking on a *Selected presets* box will clear that preset.
+
 ## Paste selections
 
 ![Paste Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogPaste.png)
@@ -35,18 +39,26 @@ Selecting the *Notify when profile changes* checkbox will cause Lightroom to sho
 
 ## Library filter
 
+![Paste Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogFilter.png)
+
 The **Library filter** tab allows you to assign predefined library filters for the MIDI2LR app. These are assigned just like presets are, and are triggered when you press a MIDI button mapped to that filter number. So, if your first filter is **hide rejected**, then a button assigned to *Filter 1* will change the library filter to **hide rejected**.
+
+### Clearing filters
+
+Just like with presets, clicking on a *Selected filter* box will clear that filter.
 
 
 ## Other settings
 
 ![Other Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogOther.png)
 
-The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), control for tracking delay, and shortcut key assignments. Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
+The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), [reveal adjusted controls](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#reveal-adjusted-controls) checkbox, [stop server on exit](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#exit-stop-server) checkbox, [tracking delay](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay) control, and [shortcut key assignments](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts). 
 
 ### Limits
 
-Limits allows you to reduce the total range a control can be moved to allow for finer adjustments. For example, most people would not use the broad Temperature range (all the way to 50000 for digital negatives and HDR images), so restricting it is worthwhile. Moving the sliders will change the minimum and maximum limits for each parameter. Fine changes can be made with the left and right arrow keys, coarser changes by holding the shift key down while using the arrow keys. If you accidentally make the minimum greater than the maximum, the program will simply swap the two when you save it. *Reset to defaults* sets the limits to the program defaults.
+Limits allows you to reduce the total range a control can be moved to allow for finer adjustments. For example, most people would not use the broad Temperature range (all the way to 50000 for digital negatives and HDR images), so restricting it is worthwhile. Control limits are complex, in part because different types of images have different parameter ranges, so we cannot set universal limits for all pictures. Rather we set specific limits for parameters based on the current control range.
+
+Moving the sliders will change the minimum and maximum limits for each parameter. Fine changes can be made with the left and right arrow keys, coarser changes by holding the shift key down while using the arrow keys. If you accidentally make the minimum greater than the maximum, the program will simply swap the two when you save it. *Reset to defaults* sets the limits to the program defaults.
 
 Note that the range for a given parameter varies according to what type of image you are working with, such as jpg, DNG, or HDR. Because range does vary, the limits dialog will sense the ranges applicable to the currently-selected photo and display that for adjustment. If no photo is selected or you are not in the Develop module, the limits options will be hidden, since the program will be unable to identify the appropriate range.
 
