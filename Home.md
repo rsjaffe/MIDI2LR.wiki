@@ -29,9 +29,9 @@ The rest of this wiki has details about the various software features.
 5. Start Lightroom
 
 # FAQ/Known Issues
-1. **App can't connect to Lightroom**. Before trying to debug this, check your Lightroom version. MIDI2LR only runs on Lightroom 6/CC or later.
+1. **App can't connect to Lightroom**. Before trying to debug this, check your Lightroom version. MIDI2LR only runs on Lightroom 6/CC or later. Then, check your firewall. MIDI2LR uses ports 58763 and 58764 on localhost (127.0.0.1) to communicate between the application and the plugin.
 1. **CPU utilization goes to 100% when exiting Lightroom** in OS X. This is a persistent bug in the MIDI2LR application that I haven't been able to fix yet. Closing MIDI2LR app prior to closing Lightroom will avoid this. Debugging assistance welcome, as I don't have an OS X version of Lightroom to test this on.
-1. **Lens Corrections panel opens up instead of Transform panel when adjusting controls**. This is a Lightroom 2015.6 bug. We're going to try to wait for Adobe to fix this rather than disabling the reveal panel function in MIDI2LR. 
+1. **Lens Corrections panel opens up instead of Transform panel when adjusting controls**. This is a Lightroom 2015.6 bug. Until Adobe fixes this, you can [disable revealing adjusted panels](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#reveal-adjusted-controls) if you wish.
 1. **Horizontal perspective control switched with vertical for portrait photos.** This appears to be a Lightroom bug. See [issue #107 for details](https://github.com/rsjaffe/MIDI2LR/issues/107).
 1. **Motorized faders stop working** after upgrading MIDI2LR. Closing the MIDI2LR app then restarting Lightroom should fix this. This is a Lightroom issue.
 2. **Motorized faders move slightly when new picture selected**. This appears to be due to rounding error in current version. Planning to change handling of MIDI:Lightroom parameter conversion to address this.
@@ -47,5 +47,5 @@ The rest of this wiki has details about the various software features.
 1. **Lightroom returns to basic adjustments when making other develop adjustments.** This happens when you are editing a photo that is synced to Lightroom Mobile and you make the other adjustments before the tracking delay has expired. [Tracking delay is adjustable in the Options Dialog under *Other*](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay). In other situations, the only way to stop this is to turn off GPU acceleration in Lightroom. This is a Lightroom bug.
 1. **Lightroom opens Lens Corrections when making Transform Adjustments.** This is a Lightroom bug. It appears they forgot to reassign the controls to the correct bezel in the API. To work around this, open up the app options dialog, go to *Other*, check *Show status and activity* and uncheck *Reveal adjusted controls*. This way, Lightroom won't open up a panel when you adjust a control, but it will show the adjusted values on-screen in a translucent bezel.
 1. **Controls not working for JPG pictures.** To fix this, open up a JPG picture in the Lightroom develop module. Go to plugin options, Limits. Then press *OK* on the dialog box. You should only have to do this once to fix for all photos. This is a MIDI2LR bug to be fixed in version 1.0.1.0.
-1. **Application does not connect to Lightroom**. Check your firewall. MIDI2LR uses ports 58763 and 58764 on localhost (127.0.0.1) to communicate between the application and the plugin.
+
 1. **The basic adjustments panel doesn't open when making contrast changes**. This is a Lightroom bug and has been reported to Adobe.
