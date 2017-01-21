@@ -1,3 +1,15 @@
+## version 1.7.0
+
+Currently in beta, for testing.
+
+* Can now clear filter and preset selections, by clicking on the selection.
+* Simplify parameter change bezel message.
+* Show bezel (if enabled) on resets as well as parameter changes.
+* Improved limits display formatting, and fixed bug where, when running LR in a non-English language, the numbers would disappear.
+* Added *show reference view* horizontal and vertical. Lightroom CC will not support it until its next release after January 2017.
+* Fixed many translation issues. Now have database for translations. See https://github.com/rsjaffe/MIDI2LRdb for translations database.
+* Added NRPN setup for BCR2000 in Controller_Settings directory.
+
 ## version 1.6.1
 
 * Now can program MIDI buttons to change Library filters.

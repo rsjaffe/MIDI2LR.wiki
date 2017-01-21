@@ -115,6 +115,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Primary Display Before/After Left/Right | *button* |
 | Primary Display Before/After Top/Bottom | *button* |
 | Primary Display Before | *button* |
+| Show Reference View Horizontal | Will not be supported until the next release of Lightroom CC after January 2017 *button* |
+| Show Reference View Vertical | Will not be supported until the next release of Lightroom CC after January 2017 *button* |
 | Primary Display Loupe | *button* |
 
 | Basic Tone |  |
