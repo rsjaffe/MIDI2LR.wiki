@@ -1,10 +1,10 @@
 ## version 2.0.0
 
-Note this is still in test. Instructions for the new MIDI controller support will be in the wiki upon full release. For now, see https://groups.google.com/forum/#!topic/midi2lr/-ZaWlQp_AbE for instructions. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+Note this is still in test. Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
 
-Information on controllers will be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
+Information on controllers is be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
 
-From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for pitch wheels and knobs.
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for pitch wheels and knobs.
 
 * Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
 * Updated JUCE application framework to 4.3.1
