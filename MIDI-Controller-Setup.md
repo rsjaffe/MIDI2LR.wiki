@@ -10,13 +10,13 @@ A list of known compatible/incompatible control surfaces is at https://goo.gl/Ev
 
 # How MIDI2LR Works with control surfaces
 
-MIDI2LR has two components: the Lightroom plugin, and the application. You see the application launched each time you start Lightroom. The plugin runs as part of LR, and is hidden, though you see parts of it when you open the Options menu. The plugin can work directly with Lightroom but can't communicate with a MIDI control surface. The app can work with a MIDI control surface but can't control Lightroom. When the app shows that it is connected to Lightroom, that means the app and the plugin have found each other, and communication is successful.
+MIDI2LR has two components: the Lightroom plugin, and the application. You see the application launched each time you start Lightroom. The plugin runs as part of LR, and is hidden, though you see parts of it when you open the Options menu. The plugin can work directly with Lightroom but can't communicate with a MIDI control surface. The application can work with a MIDI control surface but can't control Lightroom. When the application shows that it is connected to Lightroom, that means the application and the plugin have found each other, and communication is successful.
 
-Due to the way computers work, the app cannot easily detect when the MIDI control surface is disconnected. That is why there's a *Rescan MIDI Devices* button. The app automatically scans for a control surface when it starts up, so normally you won't have to scan. But if you change control surfaces, or turn it off and on, you may have to rescan. If the app is ignoring the control surface, it's time to rescan.
+Due to the way computers work, the application cannot easily detect when the MIDI control surface is disconnected. That is why there's a *Rescan MIDI Devices* button. The application automatically scans for a control surface when it starts up, so normally you won't have to scan. But if you change control surfaces, or turn it off and on, you may have to rescan. If the application is ignoring the control surface, it's time to rescan.
 
 The MIDI2LR application receives control change (CC), pitch wheel, or note messages from the control surface, and converts that to your selected action. The action and controller value (if the controller if a fader or encoder) is sent to the plugin, which then takes action based on the selected action and the value.
 
-When Lightroom signals MIDI2LR plugin that a develop value has changed, MIDI2LR plugin checks *all* develop values to see if they've changed, then sends the changed values to the MIDI2LR app. The app then checks to see if the user has registered a MIDI CC for that particular develop value (e.g., *exposure*). If so, the app converts the value to a MIDI CC change message, using the channel that was assigned by the user. If you have a controller that is set up to receive a particular develop parameter on a different channel than it sends it, your control surface won't track LR changes.
+When Lightroom signals MIDI2LR plugin that a develop value has changed, MIDI2LR plugin checks *all* develop values to see if they've changed, then sends the changed values to the MIDI2LR app. The application then checks to see if the user has registered a MIDI CC for that particular develop value (e.g., *exposure*). If so, the application converts the value to a MIDI CC change message, using the channel that was assigned by the user. If you have a controller that is set up to receive a particular develop parameter on a different channel than it sends it, your control surface won't track LR changes.
 
 # General Setup
 
@@ -34,7 +34,7 @@ All buttons should be *toggle off*.
 
 All CC numbers must be in the range 0-127.
 
-All continuous controllers (faders and encoders) need to be set to absolute mode, range 0-127 unless you set up the app otherwise. (See [Controllers that send relative values or have unusual ranges](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges)).
+All continuous controllers (faders and encoders) need to be set to absolute mode, range 0-127 unless you set up the application otherwise. (See [Controllers that send relative values or have unusual ranges](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges)).
 
 All buttons should send 127 when pressed and 0 when released.
 
@@ -46,9 +46,9 @@ MIDI2LR will assume that any CC controller numbered 0-127 is using normal MIDI, 
 
 NRPN CC numbers must be in the range 128-16383.
 
-All NRPN CC controllers need to be set to absolute 14-bit mode, range 0-16383 unless you set up the app otherwise. (See [Controllers that send relative values or have unusual ranges](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges)). 
+All NRPN CC controllers need to be set to absolute 14-bit mode, range 0-16383 unless you set up the application otherwise. (See [Controllers that send relative values or have unusual ranges](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges)). 
 
-**Caution**: in the BCF2000/BCR2000 (and I suspect other control surfaces), faders in the NRPN mode only send 7-bit resolution data. This is even worse then you might suspect, because they send it without using all four messages needed for a *full* NRPN signal. MIDI2LR isn't clairvoyant, and can't guess that it shouldn't wait for the fourth message, so that if you set a fader to send NRPN, nothing will happen. The lesson here is, check your documentation carefully before setting a fader to NRPN mode, and if you do and the MIDI2LR app ignores the fader, that's a sign that the fader is only sending a partial set of NRPN messages.
+**Caution**: in the BCF2000/BCR2000 (and I suspect other control surfaces), faders in the NRPN mode only send 7-bit resolution data. This is even worse then you might suspect, because they send it without using all four messages needed for a *full* NRPN signal. MIDI2LR isn't clairvoyant, and can't guess that it shouldn't wait for the fourth message, so that if you set a fader to send NRPN, nothing will happen. The lesson here is, check your documentation carefully before setting a fader to NRPN mode, and if you do and the MIDI2LR application ignores the fader, that's a sign that the fader is only sending a partial set of NRPN messages.
 
 NRPN buttons should send 16383 when pressed and 0 when released.
 
@@ -70,11 +70,11 @@ On the BCR2000/BCF2000, the resolution represents how much the value changes for
 
 Before version 2.0, MIDI2LR only supported controllers that sent values between 0 and 127 for CC messages (0 and 16383 for NRPN controllers). With version 2.0, the program now supports CC relative value messages, pitchwheels, and controls (either pitchwheel or CC) that have limited ranges.
 
-**Note to Mac users**. The app automatically saves the control configuration when it shuts down normally. Currently, the application does not shut down properly when you close Lightroom so changes wouldn't be saved. Always close the app before closing Lightroom. This saves the changes and avoids memory leaks.
+_**Note to Mac users**. The application automatically saves the control configuration when it shuts down normally. Currently, the application does not shut down properly when you close Lightroom so changes wouldn't be saved. Always close the application before closing Lightroom. This saves the changes and avoids memory leaks._
 
 MIDI2LR assumes that any CC control sends absolute values and is full range and any pitchwheel sends full range, unless you configure the program otherwise. Setting limited ranges for controls is simple: just follow the configuration instructions below, adjusting the **minimum** and **maximum** values appropriately. Before customizing for relative value controls however, read the following so that you understand the type of relative value control you are working with.
 
-There are three types of relative value controls supported, *two's complement*, *sign and magnitude*, and *binary offset*. These differ in how they calculate relative values. Your controller's documentation may identify the type you are dealing with. If not, slowly rotate the control to the right and to the left, watching the values displayed on the app just above the **Clear ALL rows** button. 
+There are three types of relative value controls supported, *two's complement*, *sign and magnitude*, and *binary offset*. These differ in how they calculate relative values. Your controller's documentation may identify the type you are dealing with. If not, slowly rotate the control to the right and to the left, watching the values displayed on the application just above the **Clear ALL rows** button. 
 
 You will see a readout showing the channel, control type, control number and control value. For example, if you see **1: CC87 [1]**, that means channel 1, CC control, control number 87, value 1. *Two's complement* controls send numbers mostly near 1 and 127. *Sign and magnitude* controls send numbers near 1 and 65. *Binary offset* controls send numbers near 63 and 65. Use that to identify the type of control you have, and follow the configuration instructions below.
 
@@ -82,11 +82,11 @@ If you have NRPN relative value controls, *two's complement* controls send numbe
 
 ### Configuration instructions
 
-To configure the program for any given control, right-click on the LR Command button on the app for that control. This will pop up a dialog. For example, in the illustration below, if you wanted to customize the app for channel 1, CC 87, you'd right-click on the button labeled **Clarity**.
+To configure the program for any given control, right-click on the LR Command button on the application for that control. This will pop up a dialog. For example, in the illustration below, if you wanted to customize the application for channel 1, CC 87, you'd right-click on the button labeled **Clarity**.
 
 ![](http://rsjaffe.github.io/MIDI2LR/images/app.png)
 
-A popup would appear over the app like the one below.
+A popup would appear over the application like the one below.
 
 ![](http://rsjaffe.github.io/MIDI2LR/images/ccdialog.png)
 
