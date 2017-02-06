@@ -1,6 +1,6 @@
 There are two options menus for MIDI2LR. One is for the Lightroom plugin component, which is explained at https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog. The other is for the application, explained on this page. To reach the application settings dialog, click on the **Settings** button, outlined in red in the picture below.
 
-![Application main window](https://cloud.githubusercontent.com/assets/1431301/13164104/9d0d1570-d667-11e5-8c06-9684e1ad4c74.png)
+![Application main window](http://rsjaffe.github.io/MIDI2LR/images/app.png)
 
 That will open the application options dialog. In that dialog there are three items you can customize. Pickup mode, profile folder and auto-hide time. 
 

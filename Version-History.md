@@ -1,3 +1,25 @@
+## version 2.0.0
+
+Note this is still in test. Instructions for the new MIDI controller support will be in the wiki upon full release. For now, see https://groups.google.com/forum/#!topic/midi2lr/-ZaWlQp_AbE for instructions. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+
+Information on controllers will be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
+
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for pitch wheels and knobs.
+
+* Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
+* Updated JUCE application framework to 4.3.1
+* Save and read pitch bend settings in profiles.
+
+File Hashes
+* MIDI2LR.exe
+  * CRC32: 6E1E964C
+  * MD5: 9C747193320132101FDBA1796621D9ED
+  * SHA-1: 5991C3F12B6AEA5CBB3F47ECF276F7A18BE08ED7
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 736B68BF
+  * MD5: 15046A3E8DCC1D335D003EDD76C84BB4
+  * SHA-1: D14D52BE99DA96021E96847AFA74303760A55761
+
 ## version 1.7.0
 
 * Can now clear filter and preset selections, by clicking on the selection.
