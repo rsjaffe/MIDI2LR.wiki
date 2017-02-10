@@ -1,24 +1,25 @@
-## version 2.0.0
+## version 2.0.1
 
-Note this is still in test. Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+Note this is still in test. [Instructions for the new MIDI controller support are in the wiki](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges). People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
 
-Information on controllers is be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
+Information on controllers will be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
 
-From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for pitch wheels and knobs.
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for pitch wheels and knobs.
 
 * Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
 * Updated JUCE application framework to 4.3.1
 * Save and read pitch bend settings in profiles.
+* Revision 1 adds improved file error reporting.
 
 File Hashes
 * MIDI2LR.exe
-  * CRC32: 6E1E964C
-  * MD5: 9C747193320132101FDBA1796621D9ED
-  * SHA-1: 5991C3F12B6AEA5CBB3F47ECF276F7A18BE08ED7
+  * CRC32: 1BB3D55D
+  * MD5: 4A0201ED61002A358F646FAF5C9D3D3C
+  * SHA-1: 190B7B1C7E3D6E66BDA411FCFC2EA7D4167C8C6A
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 736B68BF
-  * MD5: 15046A3E8DCC1D335D003EDD76C84BB4
-  * SHA-1: D14D52BE99DA96021E96847AFA74303760A55761
+  * CRC32: C456AB92
+  * MD5: 600B1CA1581C215205DFA45C1BB07324
+  * SHA-1: 594ABA8BD8DF8333F4281F66D96FB10B89BC4762
 
 ## version 1.7.0
 
