@@ -1,6 +1,8 @@
-## version 2.0.0
+## version 2.0.2
 
-Note this is still in test. Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+Note this is still in test. Mac users may have troubles saving the settings.bin file. If you are having this issue (you will see a dialog box at shutdown stating the problem), please post on the [discussion group](https://groups.google.com/forum/#!forum/midi2lr). Mac users with this problem cannot save settings for the new MIDI controller support, but everything else should work. 
+
+Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
 
 Information on controllers is be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
 
@@ -9,16 +11,17 @@ From this release forward, do not delete all files in MIDI2LR.lrplugin directory
 * Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
 * Updated JUCE application framework to 4.3.1
 * Save and read pitch bend settings in profiles.
+* Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
 
 File Hashes
 * MIDI2LR.exe
-  * CRC32: 6E1E964C
-  * MD5: 9C747193320132101FDBA1796621D9ED
-  * SHA-1: 5991C3F12B6AEA5CBB3F47ECF276F7A18BE08ED7
+  * CRC32: 586DDA72
+  * MD5: 7CFEA2DC0893C137DAFDAD905470878A
+  * SHA-1: F6CAB11D77369C29A217C2783AB03DB8835643EF
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 736B68BF
-  * MD5: 15046A3E8DCC1D335D003EDD76C84BB4
-  * SHA-1: D14D52BE99DA96021E96847AFA74303760A55761
+  * CRC32: A70715E7
+  * MD5: 7DB864F8DFBC75E669E8B71B7B0B6BC7
+  * SHA-1: 254DB107126700447EF3432AEF0E6E87510963E8
 
 ## version 1.7.0
 
