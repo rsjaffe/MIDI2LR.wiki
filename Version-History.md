@@ -4,7 +4,7 @@ Note this is still in test. Mac users may have troubles saving the settings.bin 
 
 Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
 
-Information on controllers is be in https://docs.google.com/spreadsheets/d/1DsxFgYFQyESJwdUAq9Qj405yBbaG0Xd4IGnA23FDxmE/edit#gid=138249044. Feel free to edit this when you have new or changed information about a controller.
+Information on controllers is in https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
 
 From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for pitch wheels and knobs.
 
