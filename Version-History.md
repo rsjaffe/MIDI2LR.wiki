@@ -14,15 +14,15 @@ From this release forward, do not delete all files in MIDI2LR.lrplugin directory
 * Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
 * Revision 1 adds improved file error reporting.
 
-File Hashes
+File Hashes (build 2)
 * MIDI2LR.exe
-  * CRC32: 586DDA72
-  * MD5: 7CFEA2DC0893C137DAFDAD905470878A
-  * SHA-1: F6CAB11D77369C29A217C2783AB03DB8835643EF
+  * CRC32: D23692EE
+  * MD5: BD06FE24AE30F2E9EFEE1BC54618AC16
+  * SHA-1: 7E443CE2956E77798F69EE859B5A41F7EFD0D545
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: A70715E7
-  * MD5: 7DB864F8DFBC75E669E8B71B7B0B6BC7
-  * SHA-1: 254DB107126700447EF3432AEF0E6E87510963E8
+  * CRC32: 0377BEFF
+  * MD5: B84501DEB87CF40FD720710BB2393E76
+  * SHA-1: E7877AB2A069BE0A99692825B9C202CFAAE27935
 
 ## version 1.7.0
 
