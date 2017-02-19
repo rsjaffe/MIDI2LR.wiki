@@ -1,29 +1,24 @@
-## version 2.0.2
+## version 2.0.3
 
-Note this is still in test. This build should fix the problem Mac users were having saving the settings.bin file. If you are having this issue (you will see a dialog box at shutdown stating the problem), please post on the [discussion group](https://groups.google.com/forum/#!forum/midi2lr). Mac users with this problem cannot save settings for the new MIDI controller support, but everything else should work. 
-
-Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
-
-Information on controllers is in https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
-
-From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for pitch wheels and knobs.
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for pitch wheels and knobs.
 
 * Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
+  * Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+  * Information on controllers is at https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
 * Updated JUCE application framework to 4.3.1
 * Save and read pitch bend settings in profiles.
+* Improved error reporting.
 * Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
-* Revision 1 adds improved file error reporting.
 
-File Hashes (build 2)
+File Hashes (2.0.3.0)
 * MIDI2LR.exe
-  * CRC32: D23692EE
-  * MD5: BD06FE24AE30F2E9EFEE1BC54618AC16
-  * SHA-1: 7E443CE2956E77798F69EE859B5A41F7EFD0D545
+  * CRC32: 2EFF2CA8
+  * MD5: 2C407BEDD12A7155E5429877AD73F476
+  * SHA-1: F3EC80383DE89915F2539D37571B3C0150C3A5DE
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 0377BEFF
-  * MD5: B84501DEB87CF40FD720710BB2393E76
-  * SHA-1: E7877AB2A069BE0A99692825B9C202CFAAE27935
-
+  * CRC32: 8E85CE45
+  * MD5: B91D4AA9D443679D6686B93E29E85A4A
+  * SHA-1: 5C8061CE60FD74A1A8327C076B0A1DEDE3D37FDF
 ## version 1.7.0
 
 * Can now clear filter and preset selections, by clicking on the selection.
