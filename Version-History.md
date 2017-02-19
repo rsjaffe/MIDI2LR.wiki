@@ -19,6 +19,7 @@ File Hashes (2.0.3.0)
   * CRC32: 8E85CE45
   * MD5: B91D4AA9D443679D6686B93E29E85A4A
   * SHA-1: 5C8061CE60FD74A1A8327C076B0A1DEDE3D37FDF
+
 ## version 1.7.0
 
 * Can now clear filter and preset selections, by clicking on the selection.
