@@ -1,6 +1,6 @@
 ## version 2.0.2
 
-Note this is still in test. Mac users may have troubles saving the settings.bin file. If you are having this issue (you will see a dialog box at shutdown stating the problem), please post on the [discussion group](https://groups.google.com/forum/#!forum/midi2lr). Mac users with this problem cannot save settings for the new MIDI controller support, but everything else should work. 
+Note this is still in test. This build should fix the problem Mac users were having saving the settings.bin file. If you are having this issue (you will see a dialog box at shutdown stating the problem), please post on the [discussion group](https://groups.google.com/forum/#!forum/midi2lr). Mac users with this problem cannot save settings for the new MIDI controller support, but everything else should work. 
 
 Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
 
