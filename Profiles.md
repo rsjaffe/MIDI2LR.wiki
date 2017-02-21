@@ -1,6 +1,6 @@
 The MIDI2LR application uses profiles to map MIDI commands to LR commands. At the top of the application, the two buttons labeled *Load* and *Save* are how you manually load and save these mapping profiles. Near the bottom of the application, just above the *Remove selected row* button, is the name of the currently-loaded profile. Once you have a control mapping you like, save it to a profile file so that you can use it the next time you run MIDI2LR. Each different profile file can represent a different profile you would load for a specific purpose.
 
-<img src="http://rsjaffe.github.io/MIDI2LR/images/appv082.png" /> 
+<img src="http://rsjaffe.github.io/MIDI2LR/images/app.png" /> 
 
 MIDI2OR allows you to switch profiles, which is very useful, as Lightroom has many more commands and sliders that does any MIDI controller. So if you want to use your sliders for the color mixer panel, you can have a profile for the color mixer panel that assigns sliders to those controls, but another default profile that you use for general develop corrections.
 
