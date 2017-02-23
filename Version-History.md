@@ -1,3 +1,21 @@
+## version 2.0.3.1
+
+*Differences from 2.0.3.0*
+* Bug fix: Stopped double presses with NOTE messages.
+* Bug fix: Fixed saving resolution parameters.
+
+See version 2.0.3.0 below for more information on the release.
+
+File Hashes (2.0.3.1)
+* MIDI2LR.exe
+  * CRC32: 5DFAFD1A
+  * MD5: 6E5D5168A98864D28DC349FD747B12EA
+  * SHA-1: A771D95DFE40FA03F8BE98C54C2228DAC7CE4F28
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 907C9739
+  * MD5: 1AA6AF5DF7B8CBC31457D165C5DDECF8
+  * SHA-1: 34FD3835601CE33C263016E23A77494C902C95A8
+
 ## version 2.0.3
 
 From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for pitch wheels and knobs. For convenience, use the new installer, which will take care of this for you (available with the newest release).
