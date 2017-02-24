@@ -1,28 +1,42 @@
-## version 2.0.2
+## version 2.0.3.1
 
-Note this is still in test. This build should fix the problem Mac users were having saving the settings.bin file. If you are having this issue (you will see a dialog box at shutdown stating the problem), please post on the [discussion group](https://groups.google.com/forum/#!forum/midi2lr). Mac users with this problem cannot save settings for the new MIDI controller support, but everything else should work. 
+*Differences from 2.0.3.0*
+* Bug fix: Stopped double presses with NOTE messages.
+* Bug fix: Fixed saving resolution parameters.
 
-Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+See version 2.0.3.0 below for more information on the release.
 
-Information on controllers is in https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
-
-From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for PITCH BEND controls and CC controls.
-
-* Major new feature: supports many more MIDI controllers than before. Now, controllers with PITCH BEND controls, CC knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
-* Updated JUCE application framework to 4.3.1
-* Save and read PITCH BEND settings in profiles.
-* Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
-* Revision 1 adds improved file error reporting.
-
-File Hashes (build 2)
+File Hashes (2.0.3.1)
 * MIDI2LR.exe
-  * CRC32: D23692EE
-  * MD5: BD06FE24AE30F2E9EFEE1BC54618AC16
-  * SHA-1: 7E443CE2956E77798F69EE859B5A41F7EFD0D545
+  * CRC32: 5DFAFD1A
+  * MD5: 6E5D5168A98864D28DC349FD747B12EA
+  * SHA-1: A771D95DFE40FA03F8BE98C54C2228DAC7CE4F28
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 0377BEFF
-  * MD5: B84501DEB87CF40FD720710BB2393E76
-  * SHA-1: E7877AB2A069BE0A99692825B9C202CFAAE27935
+  * CRC32: 907C9739
+  * MD5: 1AA6AF5DF7B8CBC31457D165C5DDECF8
+  * SHA-1: 34FD3835601CE33C263016E23A77494C902C95A8
+
+## version 2.0.3
+
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for pitch wheels and knobs. For convenience, use the new installer, which will take care of this for you (available with the newest release).
+
+* Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
+  * Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
+  * Information on controllers is at https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
+* Updated JUCE application framework to 4.3.1
+* Save and read pitch bend settings in profiles.
+* Improved error reporting.
+* Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
+
+File Hashes (2.0.3.0)
+* MIDI2LR.exe
+  * CRC32: 2EFF2CA8
+  * MD5: 2C407BEDD12A7155E5429877AD73F476
+  * SHA-1: F3EC80383DE89915F2539D37571B3C0150C3A5DE
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 8E85CE45
+  * MD5: B91D4AA9D443679D6686B93E29E85A4A
+  * SHA-1: 5C8061CE60FD74A1A8327C076B0A1DEDE3D37FDF
 
 ## version 1.7.0
 
