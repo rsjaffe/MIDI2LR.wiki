@@ -18,13 +18,13 @@ File Hashes (2.0.3.1)
 
 ## version 2.0.3
 
-From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for pitch wheels and knobs. For convenience, use the new installer, which will take care of this for you (available with the newest release).
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for PITCH BEND controls and CC knobs. For convenience, use the new installer, which will take care of this for you (available with the newest release).
 
-* Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
+* Major new feature: supports many more MIDI controllers than before. Now, controllers with PITCH BEND controls, CC knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
   * Instructions for the new MIDI controller support are in the [MIDI Controller Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) page of the wiki. People with MIDI controllers supported by earlier versions don't have to do anything special to work with this new version.
   * Information on controllers is at https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
 * Updated JUCE application framework to 4.3.1
-* Save and read pitch bend settings in profiles.
+* Save and read PITCH BEND settings in profiles.
 * Improved error reporting.
 * Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
 
