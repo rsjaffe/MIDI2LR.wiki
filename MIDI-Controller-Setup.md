@@ -14,13 +14,13 @@ MIDI2LR has two components: the Lightroom plugin, and the application. You see t
 
 Due to the way computers work, the application cannot easily detect when the MIDI control surface is disconnected. That is why there's a *Rescan MIDI Devices* button. The application automatically scans for a control surface when it starts up, so normally you won't have to scan. But if you change control surfaces, or turn it off and on, you may have to rescan. If the application is ignoring the control surface, it's time to rescan.
 
-The MIDI2LR application receives control change (CC), pitch wheel, or note messages from the control surface, and converts that to your selected action. The action and controller value (if the controller if a fader or encoder) is sent to the plugin, which then takes action based on the selected action and the value.
+The MIDI2LR application receives control change (CC), PITCH BEND, or NOTE messages from the control surface, and converts that to your selected action. The action and controller value (if the controller if a fader or encoder) is sent to the plugin, which then takes action based on the selected action and the value.
 
 When Lightroom signals MIDI2LR plugin that a develop value has changed, MIDI2LR plugin checks *all* develop values to see if they've changed, then sends the changed values to the MIDI2LR app. The application then checks to see if the user has registered a MIDI CC for that particular develop value (e.g., *exposure*). If so, the application converts the value to a MIDI CC change message, using the channel that was assigned by the user. If you have a controller that is set up to receive a particular develop parameter on a different channel than it sends it, your control surface won't track LR changes.
 
 # General Setup
 
-Never use CC numbers 98 or 99. Those are reserved for NRPN messages and will completely confuse MIDI2LR. Don't use CC numbers 100 or 101 either. Those are for RPN messages, which aren't used by MIDI2LR but might some day.
+Never use CC numbers 98 or 99. Those are reserved for NRPN messages and will completely confuse MIDI2LR. Don't use CC numbers 100 or 101 either. Those are for RPN messages, which aren't used by MIDI2LR but might some day. Also, you may want to stay away from CC 120-127, as some MIDI control surfaces use those numbers for mode messages, which could interfere with your use.
 
 Layers: most control surfaces do not track messages for hidden layers, so when you change layers, expect the controls to be out of sync with the program. MIDI2LR now will attempt to refresh the control surface if it finds the controls to be out of sync. There is also a *Manual Update* command that can be assigned to a button that will refresh the control surface when pressed.
 
@@ -68,11 +68,11 @@ On the BCR2000/BCF2000, the resolution represents how much the value changes for
 
 # Controllers that send relative values or have unusual ranges
 
-Before version 2.0, MIDI2LR only supported controllers that sent values between 0 and 127 for CC messages (0 and 16383 for NRPN controllers). With version 2.0, the program now supports CC relative value messages, pitchwheels, and controls (either pitchwheel or CC) that have limited ranges.
+Before version 2.0, MIDI2LR only supported controllers that sent values between 0 and 127 for CC messages (0 and 16383 for NRPN controllers). With version 2.0, the program now supports CC relative value messages, PITCH BEND messages, and controls (either PITCH BEND or CC) that have limited ranges.
 
 _**Note to Mac users**. The application automatically saves the control configuration when it shuts down normally. Currently, the application does not shut down properly when you close Lightroom so changes wouldn't be saved. Always close the application before closing Lightroom. This saves the changes and avoids memory leaks._
 
-MIDI2LR assumes that any CC control sends absolute values and is full range and any pitchwheel sends full range, unless you configure the program otherwise. Setting limited ranges for controls is simple: just follow the configuration instructions below, adjusting the **minimum** and **maximum** values appropriately. Before customizing for relative value controls however, read the following so that you understand the type of relative value control you are working with.
+MIDI2LR assumes that any CC control sends absolute values and is full range and any PITCH BEND control sends full range, unless you configure the program otherwise. Setting limited ranges for controls is simple: just follow the configuration instructions below, adjusting the **minimum** and **maximum** values appropriately. Before customizing for relative value controls however, read the following so that you understand the type of relative value control you are working with.
 
 There are three types of relative value controls supported, *two's complement*, *sign and magnitude*, and *binary offset*. These differ in how they calculate relative values. Your controller's documentation may identify the type you are dealing with. If not, slowly rotate the control to the right and to the left, watching the values displayed on the application just above the **Clear ALL rows** button. 
 

@@ -6,11 +6,11 @@ Instructions for the new MIDI controller support are in the [MIDI Controller Set
 
 Information on controllers is in https://goo.gl/Ev6S8R. Feel free to edit this when you have new or changed information about a controller.
 
-From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for pitch wheels and knobs.
+From this release forward, do not delete all files in MIDI2LR.lrplugin directory, as the settings.bin file will save your MIDI controller customizations for PITCH BEND controls and CC controls.
 
-* Major new feature: supports many more MIDI controllers than before. Now, controllers with pitch wheels, knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
+* Major new feature: supports many more MIDI controllers than before. Now, controllers with PITCH BEND controls, CC knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
 * Updated JUCE application framework to 4.3.1
-* Save and read pitch bend settings in profiles.
+* Save and read PITCH BEND settings in profiles.
 * Bug fix: now able to paste only temperature and tint with selective paste (LR was ignoring it unless white balance was changed to *custom*).
 * Revision 1 adds improved file error reporting.
 
@@ -75,7 +75,7 @@ SHA-1: 8601C1CF220C6FF8D55B92A5D1D2A4F5059CA768
 * Transform panel items now separated from lens correction items (Adobe made these separate panels in recent release)
   * Note: Adobe has a bug that reveals the Lens Corrections panel when making Transform adjustments. If this annoys you, there is a new option in the app Options dialog (under Other...) that stops automatically revealing adjusted controls. In that case, you may want to enable *show status and activity* to watch your changes on the screen rather than in the panel.
 * Now can use following keys to navigate list of assigned commands in application: Del, CursorUp, CursorDown, PageUp, PageDown
-* Support added for pitch bend controllers
+* Support added for PITCH BEND controllers
 * Update Juce to 4.3.0
 * App option to stop revealing adjusted panel. Lightroom currently has a bug for many of the Transform adjustments, where it shows the Lens Corrections panel instead.
 
