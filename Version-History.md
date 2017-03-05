@@ -1,3 +1,27 @@
+## version 2.0.4.0
+
+Maintenance release. No need to update unless one of the following issues affects you:
+* Updated TouchOSC documentation.
+* Addressed profile change resulting in lost limits when moving to-from Library from Develop module (subject to testing to confirm).
+* Now labels Notes and Pitchbend messages appropriately on app.
+* Now responds to Notes without requiring very hard keyboard press.
+* C++ coding updated in app to improve compilation speed and maintainability. Markedly reduced compilation dependencies.
+
+Improvements
+* Show bezel when preset applied.
+* Show bezel when library filter applied.
+* Improved installer experience. Now uses default directories appropriate for Mac and Windows Lightroom installations, remembers last install location (windows only), installs link to documentation and uninstaller.
+
+File Hashes (2.0.4.0)
+- MIDI2LR.exe
+  * CRC32: 649CFE4C
+  * MD5: B8BBA14684501CBE2123776679521162
+  * SHA-1: 39EE76E1FDD9B511D85E8CFDEC63D0E2544B3BD5
+- MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: EDA8860B
+  * MD5: CB643FC7334426606BFADA97A7510145
+  * SHA-1: 379C6AA8F1CF035DF11EE0DE28705A3DC00727F8
+
 ## version 2.0.3.1
 
 *Differences from 2.0.3.0*
