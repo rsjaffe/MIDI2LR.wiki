@@ -5,12 +5,13 @@ Maintenance release. No need to update unless one of the following issues affect
 * Addressed profile change resulting in lost limits when moving to-from Library from Develop module (subject to testing to confirm).
 * Now labels Notes and Pitchbend messages appropriately on app.
 * Now responds to Notes without requiring very hard keyboard press.
-* C++ coding updated in app to improve compilation speed and maintainability. Markedly reduced compilation dependencies.
+
 
 Improvements
 * Show bezel when preset applied.
 * Show bezel when library filter applied.
 * Improved installer experience. Now uses default directories appropriate for Mac and Windows Lightroom installations, remembers last install location (windows only), installs link to documentation and uninstaller.
+* C++ coding updated in app to improve compilation speed and maintainability. Markedly reduced compilation dependencies.
 
 File Hashes (2.0.4.0)
 - MIDI2LR.exe
