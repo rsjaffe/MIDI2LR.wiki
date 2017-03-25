@@ -52,7 +52,7 @@ Just like with presets, clicking on a *Selected filter* box will clear that filt
 
 ![Other Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogOther.png)
 
-The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), [reveal adjusted controls](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#reveal-adjusted-controls) checkbox, [stop server on exit](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#exit-stop-server) checkbox, [tracking delay](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay) control, and [shortcut key assignments](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts). 
+The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), [reveal adjusted controls](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#reveal-adjusted-controls) checkbox, [tracking delay](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay) control, and [shortcut key assignments](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts). Note that the *Stop Server* option in the screenshot has been removed in version 2.1.0.0.
 
 ### Limits
 
@@ -106,10 +106,6 @@ If you enable the **Show Status and Activity** checkbox, each time you adjust a 
 ### Reveal adjusted controls
 
 Adobe made a mistake when adding the **Transform** panel. If *Reveal adjusted controls* is checked, when adjusting **Transform** controls, the **Lens Corrections** panel will open instead. Formerly, MIDI2LR always was set to reveal adjusted controls, but with this bug, LR's behavior can be annoying. One solution is to uncheck **Reveal adjusted controls** and check **Show status and activity**. This way, a translucent bezel will appear briefly over the photo after each develop value change and will help you track your adjustments.
-
-### Exit: Stop server
-
-If unchecked, exiting Lightroom will not close the MIDI2LR app. Some users have a workflow in which it is quicker to leave the app open. **Mac users should leave this checked**, as the app may 'hang' otherwise.
 
 ### Tracking Delay
 
