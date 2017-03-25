@@ -1,3 +1,20 @@
+## version 2.1.0.0
+
+* Improved application shutdown. Should now shut down immediately and properly on Lightroom exit on both Windows and MacOS machines. Plugin shutdown routine no longer needed, so removed option to keep application running on shutdown.
+* Improved MacOS send keys. Looking for feedback as to whether command key shortcuts now work.
+* Internal app improvements, including improved multithreading safeguards.
+
+File Hashes (2.1.0.0)
+
+* MIDI2LR.exe
+  * CRC32: 260744DD
+  * MD5: D2214607581E77EF2E351890594DF0CC
+  * SHA-1: 615F5D33BA84DCCFF81B5614BCA38486CE5107C8
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 2BC1485A
+  * MD5: C46E726BD3CED500E9611A016AA4DE6A
+  * SHA-1: DA906675764ADFEAB3ABC831C15E121B04236484
+
 ## version 2.0.4.0
 
 Maintenance release. No need to update unless one of the following issues affects you:
