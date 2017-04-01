@@ -115,8 +115,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Primary Display Before/After Left/Right | *button* |
 | Primary Display Before/After Top/Bottom | *button* |
 | Primary Display Before | *button* |
-| Show Reference View Horizontal | Will not be supported until the next release after January 2017 *button* |
-| Show Reference View Vertical | Will not be supported until the next release after January 2017 *button* |
+| Primary Display Reference View — Left/Right | *button* |
+| Primary Display Reference View — Top/Bottom | *button* |
 | Primary Display Loupe | *button* |
 
 | Basic Tone |  |
@@ -189,6 +189,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Saturation Adjustment Blue | Changes the color vividness or purity of the color. |
 | Saturation Adjustment Purple | Changes the color vividness or purity of the color. |
 | Saturation Adjustment Magenta | Changes the color vividness or purity of the color. |
+| All Saturation Adjustment | Changes all color vividness or purity of all colors. |
 | Hue Adjustment Red | Changes the color. |
 | Hue Adjustment Orange | Changes the color. |
 | Hue Adjustment Yellow | Changes the color. |
@@ -226,6 +227,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Saturation Adjustment Blue | Reset to default. *button* |
 | Reset Saturation Adjustment Purple | Reset to default. *button* |
 | Reset Saturation Adjustment Magenta | Reset to default. *button* |
+| Reset All Saturation Adjustment | Reset to default. *button* |
 | Reset Hue Adjustment Red | Reset to default. *button* |
 | Reset Hue Adjustment Orange | Reset to default. *button* |
 | Reset Hue Adjustment Yellow | Reset to default. *button* |
