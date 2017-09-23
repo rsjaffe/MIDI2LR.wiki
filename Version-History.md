@@ -10,7 +10,7 @@ MacOS users definitely should update, as MacOS will soon not support 32-bit appl
 * Improved translations over all, and improved custom messages for sv, zn_cn, and zn_tw languages.
 * Tab labels in plugin options dialog have been shortened, so Mac users will be able to access more of the presets. Still trying to get the last few tabs to show up, but that will wait until a later release.
 
-File Hashes (2.2.0.0)
+File Hashes (2.3.0.0)
 
 * MIDI2LR.exe
   * CRC32: B1C6CB10
