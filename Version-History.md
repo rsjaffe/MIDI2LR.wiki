@@ -1,3 +1,26 @@
+## version 2.3.0.0
+
+MacOS users definitely should update, as MacOS will soon not support 32-bit applications. MIDI2LR has been restructured as a 64-bit application for both MacOS and Windows.
+
+* New commands Lightroom Copy/Paste, which use the Lightroom dialogs. No need to program keyboard shortcuts. Commands are *Lightroom Copy Settings* and *Lightroom Paste Settings* under the *Develop* section when assigning actions in the app.
+* New commands *Show Mask Overlay* and *Cycle Mask Overlay Color*, found in the *Local Adjustments* section.
+* Update Juce framework to 5.1.1. Update serpent lua serializer to 2.88.
+* Various code reliability improvements. Using the C++ Guildelines Support Library and lots of static analysis to catch subtle bugs. Concurrent locks are now faster.
+* New utility: *midiprobe* (MacOS) and *midiprobe.exe* (Windows). This is located in the plugin directory. It is a terminal/command line utility that lists available MIDI devices, and is useful if the MIDI2LR app isn't seeing your contoller.
+* Improved translations over all, and improved custom messages for sv, zn_cn, and zn_tw languages.
+* Tab labels in plugin options dialog have been shortened, so Mac users will be able to access more of the presets. Still trying to get the last few tabs to show up, but that will wait until a later release.
+
+File Hashes (2.2.0.0)
+
+* MIDI2LR.exe
+  * CRC32: B1C6CB10
+  * MD5: 4F301AE323F0A775636CCCA5CFD9C85B
+  * SHA-1: C2A70FAC369C7B72EB79004AD56F3D5AC7D168E5
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 74B7738B
+  * MD5: ADE20A25F472F93E034AE0C6640C9877
+  * SHA-1: 8A48160784235D664319FB8700C2E6966FF4A9EA
+
 ## version 2.2.0.0
 
 All users should update to this version.

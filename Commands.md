@@ -102,6 +102,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Develop |  |
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* |
+| Lightroom Copy Settings | Lightroom Copy (open the selection box). *button* |
+| Lightroom Paste Settings | Lightroom Paste. *button* |
 | Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* |
 | Paste Settings | Pastes all develop settings. *button* |
 | Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* |
@@ -511,6 +513,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Brush Corrections | Delete brush adjustments. *button* |
 | Reset Red-Eye | Delete red eye correction. *button* |
 | Reset Spot Removal | Delete spot removal. *button* |
+| Show Mask Overlay | Show or hide the mask overlay. *button* |
+| Overlay Color | Change Mask Overlay Color. *button* |
 
 | Crop |  |
 | ---- | ---- |
