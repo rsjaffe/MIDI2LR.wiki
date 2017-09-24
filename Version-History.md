@@ -1,6 +1,6 @@
 ## version 2.3.0.0
 
-MacOS users definitely should update, as MacOS will soon not support 32-bit applications. MIDI2LR has been restructured as a 64-bit application for both MacOS and Windows.
+MacOS users definitely should update, as macOS will stop supporting 32-bit applications 2018. MIDI2LR has been restructured as a 64-bit application for both MacOS and Windows.
 
 * New commands Lightroom Copy/Paste, which use the Lightroom dialogs. No need to program keyboard shortcuts. Commands are *Lightroom Copy Settings* and *Lightroom Paste Settings* under the *Develop* section when assigning actions in the app.
 * New commands *Show Mask Overlay* and *Cycle Mask Overlay Color*, found in the *Local Adjustments* section.
