@@ -1,4 +1,4 @@
-## version 2.3.0.0
+## version 2.3.0.1
 
 MacOS users definitely should update, as macOS will stop supporting 32-bit applications 2018. MIDI2LR has been restructured as a 64-bit application for both MacOS and Windows.
 
@@ -9,17 +9,19 @@ MacOS users definitely should update, as macOS will stop supporting 32-bit appli
 * New utility: *midiprobe* (MacOS) and *midiprobe.exe* (Windows). This is located in the plugin directory. It is a terminal/command line utility that lists available MIDI devices, and is useful if the MIDI2LR app isn't seeing your contoller.
 * Improved translations over all, and improved custom messages for sv, zn_cn, and zn_tw languages.
 * Tab labels in plugin options dialog have been shortened, so Mac users will be able to access more of the presets. Still trying to get the last few tabs to show up, but that will wait until a later release.
+* Added static analyzer for the Lua code
 
-File Hashes (2.3.0.0)
+File Hashes (2.3.0.1)
 
 * MIDI2LR.exe
-  * CRC32: B1C6CB10
-  * MD5: 4F301AE323F0A775636CCCA5CFD9C85B
-  * SHA-1: C2A70FAC369C7B72EB79004AD56F3D5AC7D168E5
+  * CRC32: 057F002B
+  * MD5: 783937F42F5C4A4E5D9857F73E332C32
+  * SHA-1: 0D29304737FD8D2BD50CEB0E15D890ECB0CD35CB
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 74B7738B
-  * MD5: ADE20A25F472F93E034AE0C6640C9877
-  * SHA-1: 8A48160784235D664319FB8700C2E6966FF4A9EA
+  * CRC32: 7545A17F
+  * MD5: 2F48096DCFB533C4A316FD79ACD5D039
+  * SHA-1: 64A9B5FAACE3FD38BFC8C9AA063DA898B845859C
+
 
 ## version 2.2.0.0
 
