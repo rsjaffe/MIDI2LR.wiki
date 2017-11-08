@@ -1,18 +1,6 @@
-The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR Set options**. There are five main tabs: [**Presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#presets), [**Paste Selections**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#paste-selections), [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles), [**Library filter**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) and [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings). Changes made in this dialog will be discarded if you press the **cancel** button.
+The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ Set options**. There are five main tabs: [**Paste Selections**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#paste-selections), [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles), [**Library filter**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter), [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings), and [**Series of commands**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Changes made in this dialog will be discarded if you press the **cancel** button.
 
-## Presets
-
-![Preset Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogPreset.png)
-
-The *Presets* tab allows you to assign up to 40 predefined develop presets to actions in MIDI2LR. Each list represents one preset. As you select a preset in the scrolling list, the *Selected presets* box to the right will update its list of actions assignments. After you set up presets in this dialog box, go to the app and assign the preset numbers to buttons.
-
-It has to be set up in two steps, as the app doesn't know what presets you have. When you press a button assigned to Preset 1, all the app does is send the code Preset1 to the plugin. The plugin then looks up which preset you've assigned to slot 1, and applies that.
-
-MIDI2LR saves a pointer to the Lightroom preset, not the settings inside the preset. If later you edit a preset, MIDI2LR will use the newest definition. Also, if later you delete a preset, MIDI2LR will not be able to use it any more.
-
-### Clearing presets
-
-Clicking on a *Selected presets* box will clear that preset.
+Note that [**Presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Presets-Dialog) have been moved to their own, separate, dialog. This saves time opening dialogs and reduces overall dialog box size, which was an issue with small screens.
 
 ## Paste selections
 
@@ -148,3 +136,13 @@ Function keys are entered in the box as **f** plus the number of the function, s
 `return`
 `space`
 `tab`
+
+## Series of commands
+
+![Series of commands dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogActions.png)
+
+In this dialog, you can set up a series of commands to execute with one button press. There are nine command sets you can program. In the app, these are located under the General tab of the command assignment dialog, as *Series of Commands* 1 through 9.
+
+To set this up, first identify the command abbreviations you want to use. These are documented in the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page. Then, in the dialog, in the slot number you want to use for this set, type in the list of commands, each separated by a space or comma. Extra spaces are ignored, so format this as you wish. Then, in the app, assign the same number to a button. For example, if you use slot 1 in the dialog, assign *Series of commands 1* to a button.
+
+Note that only commands that are for buttons are supported. Look for *button* on the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page.

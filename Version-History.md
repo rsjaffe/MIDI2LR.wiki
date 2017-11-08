@@ -1,3 +1,26 @@
+## version 2.4.0.0
+
+* Bug Fix: Some users were seeing their limits reset to default. This bug should be squashed now.
+* Expanded Capability: Library filters increased from 10 to 12.
+* Expanded Capability: Presets moved to separate *Develop Preset* dialog. You now can have 80 presets. No, I don't know why you'd want 80 presets, but some users do.
+* Improvement: Korean translation improved.
+* Improvement: Some reliability improvements. A nasty buffer overrun bug squashed.
+* Improvement: Translations now primarily rely on Lightroom, making the plugin smaller.
+* New Capability: A series of actions can now be assigned to a MIDI button. See the *Series of commands* tab on the *Options* dialog. Documentation is on the wiki at https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog.
+* Tool Update: serpent updated to 0.30.
+* User Interface: Options dialog smaller, should be easier to use on low-resolution screens.
+
+File Hashes (2.4.0.0)
+
+* MIDI2LR.exe
+  * CRC32: E573DEC7
+  * MD5: 52DAA8D8C3E4D5D1DC741F568B54DB87
+  * SHA-1: E691E26F44C486404396D96DDABF6CBED4197B6A
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 3790EE49
+  * MD5: 0466A762FE3B98FC4F763E14965EFC06
+  * SHA-1: 96543A4179AEE1784DD79CBABE168865E045B80C
+
 ## version 2.3.0.1
 
 MacOS users definitely should update, as macOS will stop supporting 32-bit applications 2018. MIDI2LR has been restructured as a 64-bit application for both MacOS and Windows.
