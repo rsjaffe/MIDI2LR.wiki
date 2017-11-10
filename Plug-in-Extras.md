@@ -1,5 +1,6 @@
 Under Lightroom's **File → Plug-in Extras** dialog, MIDI2LR has several options:
 * **Options**: opens the MIDI2LR [plugin options dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog).
+* **Develop Preset**: opens the MIDI2LR [develop presets dialog](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Presets-Dialog).
 * **About**: shows a brief introductory message.
 * **Start Server**: starts the MIDI2LR app, if it is not already running.
 * **Stop Server**: stops the MIDI2LR app. Mac users should stop the server before exiting Lightroom, as there is a bug preventing the app from quitting once Lightroom shuts down.
