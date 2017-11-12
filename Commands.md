@@ -62,7 +62,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Library filter 9 | Library filter 9. *button* Abbreviated by program as Filter_9. |
 | Library filter 10 | Library filter 10. *button* Abbreviated by program as Filter_10. |
 | Library filter 11 | Library filter 11. *button* Abbreviated by program as Filter_11. |
-| Library filter 11 | Library filter 12. *button* Abbreviated by program as Filter_12. |
+| Library filter 12 | Library filter 12. *button* Abbreviated by program as Filter_12. |
 
 | General |  |
 | ---- | ---- |
