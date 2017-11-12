@@ -1,4 +1,6 @@
-## version 2.4.0.0
+## version 2.4.0.2
+
+**Note:** If you installed 2.4.0.0 you should replace it with this version. 2.4.0.0 had serious installer issues.
 
 * Bug Fix: Some users were seeing their limits reset to default. This bug should be squashed now.
 * Expanded Capability: Library filters increased from 10 to 12.
@@ -10,16 +12,17 @@
 * Tool Update: serpent updated to 0.30.
 * User Interface: Options dialog smaller, should be easier to use on low-resolution screens.
 
-File Hashes (2.4.0.0)
+File Hashes
 
 * MIDI2LR.exe
-  * CRC32: E573DEC7
-  * MD5: 52DAA8D8C3E4D5D1DC741F568B54DB87
-  * SHA-1: E691E26F44C486404396D96DDABF6CBED4197B6A
+  * CRC32: F2242188
+  * MD5: D80EB23244357FE033FC6B55D2533AEA
+  * SHA-1: 2EC45BBE10C42492C1A323A9699A7A3D912A73CB
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 3790EE49
-  * MD5: 0466A762FE3B98FC4F763E14965EFC06
-  * SHA-1: 96543A4179AEE1784DD79CBABE168865E045B80C
+  * CRC32: 8B457784
+  * MD5: D0513A96CFFAF2E19C694F07D814FEAA
+  * SHA-1: F68DD3F1DD310DA436D6CD9A1D5BD9D84F3CFF77
+
 
 ## version 2.3.0.1
 
