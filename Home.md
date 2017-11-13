@@ -18,7 +18,7 @@
 If you need more details, <a href="http://regex.info/blog/lightroom-goodies/plugin-installation" target="_blank">Jeffrey Friedl has extensive generic plugin installation instructions</a>.
 
 # Instructions
-The rest of this wiki has details about the various software features.
+The rest of this wiki has details about the various software features. [There are many instructional Youtube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). [And the MIDI2LR group is a great place for support](https://groups.google.com/forum/#!forum/midi2lr).
 
 # Updating From a Previous Version
 1. Close the MIDI2LR application if running
