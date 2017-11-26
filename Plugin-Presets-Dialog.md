@@ -1,4 +1,4 @@
-The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ Develop Presets**. Changes made in this dialog will be discarded if you press the **cancel** button.
+The **Plugin presets** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ Develop Presets**. Changes made in this dialog will be discarded if you press the **cancel** button.
 
 ![Preset Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogPreset.png)
 
