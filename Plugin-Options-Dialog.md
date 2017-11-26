@@ -146,3 +146,13 @@ In this dialog, you can set up a series of commands to execute with one button p
 To set this up, first identify the command abbreviations you want to use. These are documented in the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page. Then, in the dialog, in the slot number you want to use for this set, type in the list of commands, each separated by a space or comma. Extra spaces are ignored, so format this as you wish. Then, in the app, assign the same number to a button. For example, if you use slot 1 in the dialog, assign *Series of commands 1* to a button.
 
 Note that only commands that are for buttons are supported. Look for *button* on the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page.
+
+## Local adjustment presets
+
+![Local adjustment presets dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogLocalPreset.png)
+
+In this dialog you can assign local adjustment presets to be applied with one button press. in the app, these are localted under the Local Adjustments tab of the command assignment dialog, as *Local Adjustments Preset* 1 through 8.
+
+To set this up, first identify the file name of the local adjustment preset you want to use. Then, in the dialog, in the slot number you want to use for this preset, type in the filename. You can leave off the *.lrtemplate* extension if you wish. The name typed in the box must be an exact match to the file's name.
+
+After saving those assignments, go to the app and assign the corresponding *Local Adjustments Preset* to a button.

@@ -8,607 +8,615 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Keyboard Shortcuts for User |  |
 | ---- | ---- |
-| Key 1 | Key 1. *button* Abbreviated by program as Key1. |
-| Key 2 | Key 2. *button* Abbreviated by program as Key2. |
-| Key 3 | Key 3. *button* Abbreviated by program as Key3. |
-| Key 4 | Key 4. *button* Abbreviated by program as Key4. |
-| Key 5 | Key 5. *button* Abbreviated by program as Key5. |
-| Key 6 | Key 6. *button* Abbreviated by program as Key6. |
-| Key 7 | Key 7. *button* Abbreviated by program as Key7. |
-| Key 8 | Key 8. *button* Abbreviated by program as Key8. |
-| Key 9 | Key 9. *button* Abbreviated by program as Key9. |
-| Key 10 | Key 10. *button* Abbreviated by program as Key10. |
-| Key 11 | Key 11. *button* Abbreviated by program as Key11. |
-| Key 12 | Key 12. *button* Abbreviated by program as Key12. |
-| Key 13 | Key 13. *button* Abbreviated by program as Key13. |
-| Key 14 | Key 14. *button* Abbreviated by program as Key14. |
-| Key 15 | Key 15. *button* Abbreviated by program as Key15. |
-| Key 16 | Key 16. *button* Abbreviated by program as Key16. |
-| Key 17 | Key 17. *button* Abbreviated by program as Key17. |
-| Key 18 | Key 18. *button* Abbreviated by program as Key18. |
-| Key 19 | Key 19. *button* Abbreviated by program as Key19. |
-| Key 20 | Key 20. *button* Abbreviated by program as Key20. |
-| Key 21 | Key 21. *button* Abbreviated by program as Key21. |
-| Key 22 | Key 22. *button* Abbreviated by program as Key22. |
-| Key 23 | Key 23. *button* Abbreviated by program as Key23. |
-| Key 24 | Key 24. *button* Abbreviated by program as Key24. |
-| Key 25 | Key 25. *button* Abbreviated by program as Key25. |
-| Key 26 | Key 26. *button* Abbreviated by program as Key26. |
-| Key 27 | Key 27. *button* Abbreviated by program as Key27. |
-| Key 28 | Key 28. *button* Abbreviated by program as Key28. |
-| Key 29 | Key 29. *button* Abbreviated by program as Key29. |
-| Key 30 | Key 30. *button* Abbreviated by program as Key30. |
-| Key 31 | Key 31. *button* Abbreviated by program as Key31. |
-| Key 32 | Key 32. *button* Abbreviated by program as Key32. |
-| Key 33 | Key 33. *button* Abbreviated by program as Key33. |
-| Key 34 | Key 34. *button* Abbreviated by program as Key34. |
-| Key 35 | Key 35. *button* Abbreviated by program as Key35. |
-| Key 36 | Key 36. *button* Abbreviated by program as Key36. |
-| Key 37 | Key 37. *button* Abbreviated by program as Key37. |
-| Key 38 | Key 38. *button* Abbreviated by program as Key38. |
-| Key 39 | Key 39. *button* Abbreviated by program as Key39. |
-| Key 40 | Key 40. *button* Abbreviated by program as Key40. |
+| Key 1 | Key 1. *button* Abbreviation: Key1. |
+| Key 2 | Key 2. *button* Abbreviation: Key2. |
+| Key 3 | Key 3. *button* Abbreviation: Key3. |
+| Key 4 | Key 4. *button* Abbreviation: Key4. |
+| Key 5 | Key 5. *button* Abbreviation: Key5. |
+| Key 6 | Key 6. *button* Abbreviation: Key6. |
+| Key 7 | Key 7. *button* Abbreviation: Key7. |
+| Key 8 | Key 8. *button* Abbreviation: Key8. |
+| Key 9 | Key 9. *button* Abbreviation: Key9. |
+| Key 10 | Key 10. *button* Abbreviation: Key10. |
+| Key 11 | Key 11. *button* Abbreviation: Key11. |
+| Key 12 | Key 12. *button* Abbreviation: Key12. |
+| Key 13 | Key 13. *button* Abbreviation: Key13. |
+| Key 14 | Key 14. *button* Abbreviation: Key14. |
+| Key 15 | Key 15. *button* Abbreviation: Key15. |
+| Key 16 | Key 16. *button* Abbreviation: Key16. |
+| Key 17 | Key 17. *button* Abbreviation: Key17. |
+| Key 18 | Key 18. *button* Abbreviation: Key18. |
+| Key 19 | Key 19. *button* Abbreviation: Key19. |
+| Key 20 | Key 20. *button* Abbreviation: Key20. |
+| Key 21 | Key 21. *button* Abbreviation: Key21. |
+| Key 22 | Key 22. *button* Abbreviation: Key22. |
+| Key 23 | Key 23. *button* Abbreviation: Key23. |
+| Key 24 | Key 24. *button* Abbreviation: Key24. |
+| Key 25 | Key 25. *button* Abbreviation: Key25. |
+| Key 26 | Key 26. *button* Abbreviation: Key26. |
+| Key 27 | Key 27. *button* Abbreviation: Key27. |
+| Key 28 | Key 28. *button* Abbreviation: Key28. |
+| Key 29 | Key 29. *button* Abbreviation: Key29. |
+| Key 30 | Key 30. *button* Abbreviation: Key30. |
+| Key 31 | Key 31. *button* Abbreviation: Key31. |
+| Key 32 | Key 32. *button* Abbreviation: Key32. |
+| Key 33 | Key 33. *button* Abbreviation: Key33. |
+| Key 34 | Key 34. *button* Abbreviation: Key34. |
+| Key 35 | Key 35. *button* Abbreviation: Key35. |
+| Key 36 | Key 36. *button* Abbreviation: Key36. |
+| Key 37 | Key 37. *button* Abbreviation: Key37. |
+| Key 38 | Key 38. *button* Abbreviation: Key38. |
+| Key 39 | Key 39. *button* Abbreviation: Key39. |
+| Key 40 | Key 40. *button* Abbreviation: Key40. |
 
 | Library filter |  |
 | ---- | ---- |
-| Library filter 1 | Library filter 1. *button* Abbreviated by program as Filter_1. |
-| Library filter 2 | Library filter 2. *button* Abbreviated by program as Filter_2. |
-| Library filter 3 | Library filter 3. *button* Abbreviated by program as Filter_3. |
-| Library filter 4 | Library filter 4. *button* Abbreviated by program as Filter_4. |
-| Library filter 5 | Library filter 5. *button* Abbreviated by program as Filter_5. |
-| Library filter 6 | Library filter 6. *button* Abbreviated by program as Filter_6. |
-| Library filter 7 | Library filter 7. *button* Abbreviated by program as Filter_7. |
-| Library filter 8 | Library filter 8. *button* Abbreviated by program as Filter_8. |
-| Library filter 9 | Library filter 9. *button* Abbreviated by program as Filter_9. |
-| Library filter 10 | Library filter 10. *button* Abbreviated by program as Filter_10. |
-| Library filter 11 | Library filter 11. *button* Abbreviated by program as Filter_11. |
-| Library filter 12 | Library filter 12. *button* Abbreviated by program as Filter_12. |
+| Library filter 1 | Library filter 1. *button* Abbreviation: Filter_1. |
+| Library filter 2 | Library filter 2. *button* Abbreviation: Filter_2. |
+| Library filter 3 | Library filter 3. *button* Abbreviation: Filter_3. |
+| Library filter 4 | Library filter 4. *button* Abbreviation: Filter_4. |
+| Library filter 5 | Library filter 5. *button* Abbreviation: Filter_5. |
+| Library filter 6 | Library filter 6. *button* Abbreviation: Filter_6. |
+| Library filter 7 | Library filter 7. *button* Abbreviation: Filter_7. |
+| Library filter 8 | Library filter 8. *button* Abbreviation: Filter_8. |
+| Library filter 9 | Library filter 9. *button* Abbreviation: Filter_9. |
+| Library filter 10 | Library filter 10. *button* Abbreviation: Filter_10. |
+| Library filter 11 | Library filter 11. *button* Abbreviation: Filter_11. |
+| Library filter 12 | Library filter 12. *button* Abbreviation: Filter_12. |
 
 | General |  |
 | ---- | ---- |
-| Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* Abbreviated by program as ShoVwgrid. |
-| Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* Abbreviated by program as ShoVwloupe. |
-| Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviated by program as ShoVwcompare. |
-| Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviated by program as ShoVwsurvey. |
-| Enable/Disable Zoom | *button* Abbreviated by program as ToggleZoomOffOn. |
-| Zoom In | *button* Abbreviated by program as ZoomInLargeStep. |
-| Zoom In Some | *button* Abbreviated by program as ZoomInSmallStep. |
-| Zoom Out Some | *button* Abbreviated by program as ZoomOutSmallStep. |
-| Zoom Out | *button* Abbreviated by program as ZoomOutLargeStep. |
-| Add to Selection Left | Extend selection one picture to the left. *button* Abbreviated by program as Select1Left. |
-| Add to Selection Right | Extend selection one picture to the right. *button* Abbreviated by program as Select1Right. |
-| Next Photo | *button* Abbreviated by program as Next. |
-| Previous Photo | *button* Abbreviated by program as Prev. |
-| Series of commands 1 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries1. |
-| Series of commands 2 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries2. |
-| Series of commands 3 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries3. |
-| Series of commands 4 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries4. |
-| Series of commands 5 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries5. |
-| Series of commands 6 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries6. |
-| Series of commands 7 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries7. |
-| Series of commands 8 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries8. |
-| Series of commands 9 | Sends a series of button commands. *button* Abbreviated by program as ActionSeries9. |
+| Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* Abbreviation: ShoVwgrid. |
+| Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* Abbreviation: ShoVwloupe. |
+| Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviation: ShoVwcompare. |
+| Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviation: ShoVwsurvey. |
+| Enable/Disable Zoom | *button* Abbreviation: ToggleZoomOffOn. |
+| Zoom In | *button* Abbreviation: ZoomInLargeStep. |
+| Zoom In Some | *button* Abbreviation: ZoomInSmallStep. |
+| Zoom Out Some | *button* Abbreviation: ZoomOutSmallStep. |
+| Zoom Out | *button* Abbreviation: ZoomOutLargeStep. |
+| Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: Select1Left. |
+| Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: Select1Right. |
+| Next Photo | *button* Abbreviation: Next. |
+| Previous Photo | *button* Abbreviation: Prev. |
+| Series of commands 1 | Sends a series of button commands. *button* Abbreviation: ActionSeries1. |
+| Series of commands 2 | Sends a series of button commands. *button* Abbreviation: ActionSeries2. |
+| Series of commands 3 | Sends a series of button commands. *button* Abbreviation: ActionSeries3. |
+| Series of commands 4 | Sends a series of button commands. *button* Abbreviation: ActionSeries4. |
+| Series of commands 5 | Sends a series of button commands. *button* Abbreviation: ActionSeries5. |
+| Series of commands 6 | Sends a series of button commands. *button* Abbreviation: ActionSeries6. |
+| Series of commands 7 | Sends a series of button commands. *button* Abbreviation: ActionSeries7. |
+| Series of commands 8 | Sends a series of button commands. *button* Abbreviation: ActionSeries8. |
+| Series of commands 9 | Sends a series of button commands. *button* Abbreviation: ActionSeries9. |
 
 | Library |  |
 | ---- | ---- |
-| Show Library | Switch to Library module. *button* Abbreviated by program as SwToMlibrary. |
-| Set Pick Flag | *button* Abbreviated by program as Pick. |
-| Set Rejected Flag | *button* Abbreviated by program as Reject. |
-| Unflagged | *button* Abbreviated by program as RemoveFlag. |
-| 0 Stars | *button* Abbreviated by program as SetRating0. |
-| 1 Star | *button* Abbreviated by program as SetRating1. |
-| 2 Stars | *button* Abbreviated by program as SetRating2. |
-| 3 Stars | *button* Abbreviated by program as SetRating3. |
-| 4 Stars | *button* Abbreviated by program as SetRating4. |
-| 5 Stars | *button* Abbreviated by program as SetRating5. |
-| Increase Rating | *button* Abbreviated by program as IncreaseRating. |
-| Decrease Rating | *button* Abbreviated by program as DecreaseRating. |
-| Label Blue Enable/Disable | *button* Abbreviated by program as ToggleBlue. |
-| Label Green Enable/Disable | *button* Abbreviated by program as ToggleGreen. |
-| Label Red Enable/Disable | *button* Abbreviated by program as ToggleRed. |
-| Label Purple Enable/Disable | *button* Abbreviated by program as TogglePurple. |
-| Label Yellow Enable/Disable | *button* Abbreviated by program as ToggleYellow. |
-| Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviated by program as ShoVwpeople. |
+| Show Library | Switch to Library module. *button* Abbreviation: SwToMlibrary. |
+| Set Pick Flag | *button* Abbreviation: Pick. |
+| Set Rejected Flag | *button* Abbreviation: Reject. |
+| Unflagged | *button* Abbreviation: RemoveFlag. |
+| 0 Stars | *button* Abbreviation: SetRating0. |
+| 1 Star | *button* Abbreviation: SetRating1. |
+| 2 Stars | *button* Abbreviation: SetRating2. |
+| 3 Stars | *button* Abbreviation: SetRating3. |
+| 4 Stars | *button* Abbreviation: SetRating4. |
+| 5 Stars | *button* Abbreviation: SetRating5. |
+| Increase Rating | *button* Abbreviation: IncreaseRating. |
+| Decrease Rating | *button* Abbreviation: DecreaseRating. |
+| Label Blue Enable/Disable | *button* Abbreviation: ToggleBlue. |
+| Label Green Enable/Disable | *button* Abbreviation: ToggleGreen. |
+| Label Red Enable/Disable | *button* Abbreviation: ToggleRed. |
+| Label Purple Enable/Disable | *button* Abbreviation: TogglePurple. |
+| Label Yellow Enable/Disable | *button* Abbreviation: ToggleYellow. |
+| Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviation: ShoVwpeople. |
 
 | Develop |  |
 | ---- | ---- |
-| Show Develop | Switch to Develop module. *button* Abbreviated by program as SwToMdevelop. |
-| Lightroom Copy Settings | Lightroom Copy (open the selection box). *button* Abbreviated by program as LRCopy. |
-| Lightroom Paste Settings | Lightroom Paste. *button* Abbreviated by program as LRPaste. |
-| Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* Abbreviated by program as CopySettings. |
-| Paste Settings | Pastes all develop settings. *button* Abbreviated by program as PasteSettings. |
-| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* Abbreviated by program as PasteSelectedSettings. |
-| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviated by program as VirtualCopy. |
-| Reset Settings | Reset to defaults. *button* Abbreviated by program as ResetAll. |
-| Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviated by program as ResetLast. |
-| Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviated by program as IncrementLastDevelopParameter. |
-| Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviated by program as DecrementLastDevelopParameter. |
-| Undo | *button* Abbreviated by program as Undo. |
-| Redo | *button* Abbreviated by program as Redo. |
-| Primary Display Before/After Left/Right | *button* Abbreviated by program as ShoVwdevelop_before_after_horiz. |
-| Primary Display Before/After Top/Bottom | *button* Abbreviated by program as ShoVwdevelop_before_after_vert. |
-| Primary Display Before | *button* Abbreviated by program as ShoVwdevelop_before. |
-| Primary Display Reference View — Left/Right | *button* Abbreviated by program as ShoVwRefHoriz. |
-| Primary Display Reference View — Top/Bottom | *button* Abbreviated by program as ShoVwRefVert. |
-| Primary Display Loupe | *button* Abbreviated by program as ShoVwdevelop_loupe. |
+| Show Develop | Switch to Develop module. *button* Abbreviation: SwToMdevelop. |
+| Lightroom Copy Settings | Lightroom Copy (open the selection box). *button* Abbreviation: LRCopy. |
+| Lightroom Paste Settings | Lightroom Paste. *button* Abbreviation: LRPaste. |
+| Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* Abbreviation: CopySettings. |
+| Paste Settings | Pastes all develop settings. *button* Abbreviation: PasteSettings. |
+| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* Abbreviation: PasteSelectedSettings. |
+| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: VirtualCopy. |
+| Reset Settings | Reset to defaults. *button* Abbreviation: ResetAll. |
+| Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: ResetLast. |
+| Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: IncrementLastDevelopParameter. |
+| Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: DecrementLastDevelopParameter. |
+| Undo | *button* Abbreviation: Undo. |
+| Redo | *button* Abbreviation: Redo. |
+| Primary Display Before/After Left/Right | *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
+| Primary Display Before/After Top/Bottom | *button* Abbreviation: ShoVwdevelop_before_after_vert. |
+| Primary Display Before | *button* Abbreviation: ShoVwdevelop_before. |
+| Primary Display Reference View — Left/Right | *button* Abbreviation: ShoVwRefHoriz. |
+| Primary Display Reference View — Top/Bottom | *button* Abbreviation: ShoVwRefVert. |
+| Primary Display Loupe | *button* Abbreviation: ShoVwdevelop_loupe. |
 
 | Basic Tone |  |
 | ---- | ---- |
-| Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviated by program as RevealPanelAdjust. |
-| White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* Abbreviated by program as WhiteBalanceAs_Shot. |
-| White Balance Auto※ | Have Lightroom determine Temperature and Tint. *button* Abbreviated by program as WhiteBalanceAuto. |
-| White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviated by program as WhiteBalanceCloudy. |
-| White Balance Daylight※ | Use daylight white balance. *button* Abbreviated by program as WhiteBalanceDaylight. |
-| White Balance Flash※ | Use flash white balance. *button* Abbreviated by program as WhiteBalanceFlash. |
-| White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviated by program as WhiteBalanceFluorescent. |
-| White Balance Shade※ | Use shade white balance. *button* Abbreviated by program as WhiteBalanceShade. |
-| White Balance Tungsten※ | Use tungsten white balance. *button* Abbreviated by program as WhiteBalanceTungsten. |
-| Basic Tone Auto Tone※ | Auto Tone. *button* Abbreviated by program as AutoTone. |
-| Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. Abbreviated by program as Temperature. |
-| Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviated by program as Tint. |
-| Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. Abbreviated by program as Exposure. |
-| Contrast | Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast. Abbreviated by program as Contrast. |
-| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. Abbreviated by program as Highlights. |
-| Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV2003 or PV2010) Abbreviated by program as Brightness. |
-| Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviated by program as Shadows. |
-| Whites (no effect in PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviated by program as Whites. |
-| Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviated by program as Blacks. |
-| Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviated by program as Clarity. |
-| Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviated by program as Vibrance. |
-| Saturation | Adjusts the saturation of all image colors equally from -100 (monochrome) to +100 (double the saturation). Abbreviated by program as Saturation. |
-| Reset Temperature | Reset to default. *button* Abbreviated by program as ResetTemperature. |
-| Reset Tint | Reset to default. *button* Abbreviated by program as ResetTint. |
-| Reset Exposure | Reset to default. *button* Abbreviated by program as ResetExposure. |
-| Reset Contrast | Reset to default. *button* Abbreviated by program as ResetContrast. |
-| Reset Highlights | Reset to default. *button* Abbreviated by program as ResetHighlights. |
-| Reset Shadows | Reset to default. *button* Abbreviated by program as ResetShadows. |
-| Reset Whites | Reset to default. *button* Abbreviated by program as ResetWhites. |
-| Reset Blacks | Reset to default. *button* Abbreviated by program as ResetBlacks. |
-| Reset Clarity | Reset to default. *button* Abbreviated by program as ResetClarity. |
-| Reset Vibrance | Reset to default. *button* Abbreviated by program as ResetVibrance. |
-| Reset Saturation | Reset to default. *button* Abbreviated by program as ResetSaturation. |
+| Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviation: RevealPanelAdjust. |
+| White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* Abbreviation: WhiteBalanceAs_Shot. |
+| White Balance Auto※ | Have Lightroom determine Temperature and Tint. *button* Abbreviation: WhiteBalanceAuto. |
+| White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviation: WhiteBalanceCloudy. |
+| White Balance Daylight※ | Use daylight white balance. *button* Abbreviation: WhiteBalanceDaylight. |
+| White Balance Flash※ | Use flash white balance. *button* Abbreviation: WhiteBalanceFlash. |
+| White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviation: WhiteBalanceFluorescent. |
+| White Balance Shade※ | Use shade white balance. *button* Abbreviation: WhiteBalanceShade. |
+| White Balance Tungsten※ | Use tungsten white balance. *button* Abbreviation: WhiteBalanceTungsten. |
+| Basic Tone Auto Tone※ | Auto Tone. *button* Abbreviation: AutoTone. |
+| Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. Abbreviation: Temperature. |
+| Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviation: Tint. |
+| Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. Abbreviation: Exposure. |
+| Contrast | Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast. Abbreviation: Contrast. |
+| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. Abbreviation: Highlights. |
+| Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV2003 or PV2010) Abbreviation: Brightness. |
+| Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: Shadows. |
+| Whites (no effect in PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
+| Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: Blacks. |
+| Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: Clarity. |
+| Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: Vibrance. |
+| Saturation | Adjusts the saturation of all image colors equally from -100 (monochrome) to +100 (double the saturation). Abbreviation: Saturation. |
+| Reset Temperature | Reset to default. *button* Abbreviation: ResetTemperature. |
+| Reset Tint | Reset to default. *button* Abbreviation: ResetTint. |
+| Reset Exposure | Reset to default. *button* Abbreviation: ResetExposure. |
+| Reset Contrast | Reset to default. *button* Abbreviation: ResetContrast. |
+| Reset Highlights | Reset to default. *button* Abbreviation: ResetHighlights. |
+| Reset Shadows | Reset to default. *button* Abbreviation: ResetShadows. |
+| Reset Whites | Reset to default. *button* Abbreviation: ResetWhites. |
+| Reset Blacks | Reset to default. *button* Abbreviation: ResetBlacks. |
+| Reset Clarity | Reset to default. *button* Abbreviation: ResetClarity. |
+| Reset Vibrance | Reset to default. *button* Abbreviation: ResetVibrance. |
+| Reset Saturation | Reset to default. *button* Abbreviation: ResetSaturation. |
 
 | Tone Curve |  |
 | ---- | ---- |
-| Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviated by program as RevealPanelTone. |
-| Enable Tone Curve※ | Enable or disable tone curve. *button* Abbreviated by program as EnableToneCurve. |
-| Dark Tones | Adjust darks. Abbreviated by program as ParametricDarks. |
-| Light Tones | Adjust lights. Abbreviated by program as ParametricLights. |
-| Shadow Tones | Adjust shadows. Abbreviated by program as ParametricShadows. |
-| Highlight Tones | Adjust highlights. Abbreviated by program as ParametricHighlights. |
-| Shadow Split | Move division between shadows and darks. Abbreviated by program as ParametricShadowSplit. |
-| Midtone Split | Move division between darks and lights. Abbreviated by program as ParametricMidtoneSplit. |
-| Highlight Split | Move division between lights and highlights. Abbreviated by program as ParametricHighlightSplit. |
-| Reset Dark Tones | Reset to default. *button* Abbreviated by program as ResetParametricDarks. |
-| Reset Light Tones | Reset to default. *button* Abbreviated by program as ResetParametricLights. |
-| Reset Shadow Tones | Reset to default. *button* Abbreviated by program as ResetParametricShadows. |
-| Reset Highlight Tones | Reset to default. *button* Abbreviated by program as ResetParametricHighlights. |
-| Reset Shadow Split | Reset to default. *button* Abbreviated by program as ResetParametricShadowSplit. |
-| Reset Midtone Split | Reset to default. *button* Abbreviated by program as ResetParametricMidtoneSplit. |
-| Reset Highlight Split | Reset to default. *button* Abbreviated by program as ResetParametricHighlightSplit. |
-| Tone Curve Linear | Linear Point Curve. *button* Abbreviated by program as PointCurveLinear. |
-| Tone Curve Medium Contrast | Medium Contrast Point Curve. *button* Abbreviated by program as PointCurveMediumContrast. |
-| Tone Curve Strong Contrast | Strong Contrast Point Curve. *button* Abbreviated by program as PointCurveStrongContrast. |
+| Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: RevealPanelTone. |
+| Enable Tone Curve※ | Enable or disable tone curve. *button* Abbreviation: EnableToneCurve. |
+| Dark Tones | Adjust darks. Abbreviation: ParametricDarks. |
+| Light Tones | Adjust lights. Abbreviation: ParametricLights. |
+| Shadow Tones | Adjust shadows. Abbreviation: ParametricShadows. |
+| Highlight Tones | Adjust highlights. Abbreviation: ParametricHighlights. |
+| Shadow Split | Move division between shadows and darks. Abbreviation: ParametricShadowSplit. |
+| Midtone Split | Move division between darks and lights. Abbreviation: ParametricMidtoneSplit. |
+| Highlight Split | Move division between lights and highlights. Abbreviation: ParametricHighlightSplit. |
+| Reset Dark Tones | Reset to default. *button* Abbreviation: ResetParametricDarks. |
+| Reset Light Tones | Reset to default. *button* Abbreviation: ResetParametricLights. |
+| Reset Shadow Tones | Reset to default. *button* Abbreviation: ResetParametricShadows. |
+| Reset Highlight Tones | Reset to default. *button* Abbreviation: ResetParametricHighlights. |
+| Reset Shadow Split | Reset to default. *button* Abbreviation: ResetParametricShadowSplit. |
+| Reset Midtone Split | Reset to default. *button* Abbreviation: ResetParametricMidtoneSplit. |
+| Reset Highlight Split | Reset to default. *button* Abbreviation: ResetParametricHighlightSplit. |
+| Tone Curve Linear | Linear Point Curve. *button* Abbreviation: PointCurveLinear. |
+| Tone Curve Medium Contrast | Medium Contrast Point Curve. *button* Abbreviation: PointCurveMediumContrast. |
+| Tone Curve Strong Contrast | Strong Contrast Point Curve. *button* Abbreviation: PointCurveStrongContrast. |
 
 | Color Adjustments |  |
 | ---- | ---- |
-| Show Color Adjustments | Open Mixer Panel in Develop Module. *button* Abbreviated by program as RevealPanelMixer. |
-| Enable Color Adjustments※ | Enable or disable color adjustments. *button* Abbreviated by program as EnableColorAdjustments. |
-| Saturation Adjustment Red | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentRed. |
-| Saturation Adjustment Orange | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentOrange. |
-| Saturation Adjustment Yellow | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentYellow. |
-| Saturation Adjustment Green | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentGreen. |
-| Saturation Adjustment Aqua | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentAqua. |
-| Saturation Adjustment Blue | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentBlue. |
-| Saturation Adjustment Purple | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentPurple. |
-| Saturation Adjustment Magenta | Changes the color vividness or purity of the color. Abbreviated by program as SaturationAdjustmentMagenta. |
-| All Saturation Adjustment | Changes all color vividness or purity of all colors. Abbreviated by program as AllSaturationAdjustment. |
-| Hue Adjustment Red | Changes the color. Abbreviated by program as HueAdjustmentRed. |
-| Hue Adjustment Orange | Changes the color. Abbreviated by program as HueAdjustmentOrange. |
-| Hue Adjustment Yellow | Changes the color. Abbreviated by program as HueAdjustmentYellow. |
-| Hue Adjustment Green | Changes the color. Abbreviated by program as HueAdjustmentGreen. |
-| Hue Adjustment Aqua | Changes the color. Abbreviated by program as HueAdjustmentAqua. |
-| Hue Adjustment Blue | Changes the color. Abbreviated by program as HueAdjustmentBlue. |
-| Hue Adjustment Purple | Changes the color. Abbreviated by program as HueAdjustmentPurple. |
-| Hue Adjustment Magenta | Changes the color. Abbreviated by program as HueAdjustmentMagenta. |
-| Luminance Adjustment Red | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentRed. |
-| Luminance Adjustment Orange | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentOrange. |
-| Luminance Adjustment Yellow | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentYellow. |
-| Luminance Adjustment Green | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentGreen. |
-| Luminance Adjustment Aqua | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentAqua. |
-| Luminance Adjustment Blue | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentBlue. |
-| Luminance Adjustment Purple | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentPurple. |
-| Luminance Adjustment Magenta | Changes the brightness of the color range. Abbreviated by program as LuminanceAdjustmentMagenta. |
-| Convert to Grayscale※ | Enable/disable gray scale conversion. *button* Abbreviated by program as ConvertToGrayscale. |
-| Enable Grayscale Mix※ | Enable or disable black and white mix. *button* Abbreviated by program as EnableGrayscaleMix. |
-| Gray Mixer Red | Red contribution to luminance. Abbreviated by program as GrayMixerRed. |
-| Gray Mixer Orange | Orange contribution to luminance. Abbreviated by program as GrayMixerOrange. |
-| Gray Mixer Yellow | Yellow contribution to luminance. Abbreviated by program as GrayMixerYellow. |
-| Gray Mixer Green | Green contribution to luminance. Abbreviated by program as GrayMixerGreen. |
-| Gray Mixer Aqua | Aqua contribution to luminance. Abbreviated by program as GrayMixerAqua. |
-| Gray Mixer Blue | Blue contribution to luminance. Abbreviated by program as GrayMixerBlue. |
-| Gray Mixer Purple | Purple contribution to luminance. Abbreviated by program as GrayMixerPurple. |
-| Gray Mixer Magenta | Magenta contribution to luminance. Abbreviated by program as GrayMixerMagenta. |
+| Show Color Adjustments | Open Mixer Panel in Develop Module. *button* Abbreviation: RevealPanelMixer. |
+| Enable Color Adjustments※ | Enable or disable color adjustments. *button* Abbreviation: EnableColorAdjustments. |
+| Saturation Adjustment Red | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentRed. |
+| Saturation Adjustment Orange | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentOrange. |
+| Saturation Adjustment Yellow | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentYellow. |
+| Saturation Adjustment Green | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentGreen. |
+| Saturation Adjustment Aqua | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentAqua. |
+| Saturation Adjustment Blue | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentBlue. |
+| Saturation Adjustment Purple | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentPurple. |
+| Saturation Adjustment Magenta | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentMagenta. |
+| All Saturation Adjustment | Changes all color vividness or purity of all colors. Abbreviation: AllSaturationAdjustment. |
+| Hue Adjustment Red | Changes the color. Abbreviation: HueAdjustmentRed. |
+| Hue Adjustment Orange | Changes the color. Abbreviation: HueAdjustmentOrange. |
+| Hue Adjustment Yellow | Changes the color. Abbreviation: HueAdjustmentYellow. |
+| Hue Adjustment Green | Changes the color. Abbreviation: HueAdjustmentGreen. |
+| Hue Adjustment Aqua | Changes the color. Abbreviation: HueAdjustmentAqua. |
+| Hue Adjustment Blue | Changes the color. Abbreviation: HueAdjustmentBlue. |
+| Hue Adjustment Purple | Changes the color. Abbreviation: HueAdjustmentPurple. |
+| Hue Adjustment Magenta | Changes the color. Abbreviation: HueAdjustmentMagenta. |
+| Luminance Adjustment Red | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentRed. |
+| Luminance Adjustment Orange | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentOrange. |
+| Luminance Adjustment Yellow | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentYellow. |
+| Luminance Adjustment Green | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentGreen. |
+| Luminance Adjustment Aqua | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentAqua. |
+| Luminance Adjustment Blue | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentBlue. |
+| Luminance Adjustment Purple | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentPurple. |
+| Luminance Adjustment Magenta | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentMagenta. |
+| Convert to Grayscale※ | Enable/disable gray scale conversion. *button* Abbreviation: ConvertToGrayscale. |
+| Enable Grayscale Mix※ | Enable or disable black and white mix. *button* Abbreviation: EnableGrayscaleMix. |
+| Gray Mixer Red | Red contribution to luminance. Abbreviation: GrayMixerRed. |
+| Gray Mixer Orange | Orange contribution to luminance. Abbreviation: GrayMixerOrange. |
+| Gray Mixer Yellow | Yellow contribution to luminance. Abbreviation: GrayMixerYellow. |
+| Gray Mixer Green | Green contribution to luminance. Abbreviation: GrayMixerGreen. |
+| Gray Mixer Aqua | Aqua contribution to luminance. Abbreviation: GrayMixerAqua. |
+| Gray Mixer Blue | Blue contribution to luminance. Abbreviation: GrayMixerBlue. |
+| Gray Mixer Purple | Purple contribution to luminance. Abbreviation: GrayMixerPurple. |
+| Gray Mixer Magenta | Magenta contribution to luminance. Abbreviation: GrayMixerMagenta. |
 
 | Reset Color Adjustments |  |
 | ---- | ---- |
-| Reset Saturation Adjustment Red | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentRed. |
-| Reset Saturation Adjustment Orange | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentOrange. |
-| Reset Saturation Adjustment Yellow | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentYellow. |
-| Reset Saturation Adjustment Green | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentGreen. |
-| Reset Saturation Adjustment Aqua | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentAqua. |
-| Reset Saturation Adjustment Blue | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentBlue. |
-| Reset Saturation Adjustment Purple | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentPurple. |
-| Reset Saturation Adjustment Magenta | Reset to default. *button* Abbreviated by program as ResetSaturationAdjustmentMagenta. |
-| Reset All Saturation Adjustment | Reset to default. *button* Abbreviated by program as ResetAllSaturationAdjustment. |
-| Reset Hue Adjustment Red | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentRed. |
-| Reset Hue Adjustment Orange | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentOrange. |
-| Reset Hue Adjustment Yellow | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentYellow. |
-| Reset Hue Adjustment Green | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentGreen. |
-| Reset Hue Adjustment Aqua | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentAqua. |
-| Reset Hue Adjustment Blue | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentBlue. |
-| Reset Hue Adjustment Purple | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentPurple. |
-| Reset Hue Adjustment Magenta | Reset to default. *button* Abbreviated by program as ResetHueAdjustmentMagenta. |
-| Reset Luminance Adjustment Red | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentRed. |
-| Reset Luminance Adjustment Orange | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentOrange. |
-| Reset Luminance Adjustment Yellow | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentYellow. |
-| Reset Luminance Adjustment Green | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentGreen. |
-| Reset Luminance Adjustment Aqua | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentAqua. |
-| Reset Luminance Adjustment Blue | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentBlue. |
-| Reset Luminance Adjustment Purple | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentPurple. |
-| Reset Luminance Adjustment Magenta | Reset to default. *button* Abbreviated by program as ResetLuminanceAdjustmentMagenta. |
-| Reset Gray Mixer Red | Reset to default. *button* Abbreviated by program as ResetGrayMixerRed. |
-| Reset Gray Mixer Orange | Reset to default. *button* Abbreviated by program as ResetGrayMixerOrange. |
-| Reset Gray Mixer Yellow | Reset to default. *button* Abbreviated by program as ResetGrayMixerYellow. |
-| Reset Gray Mixer Green | Reset to default. *button* Abbreviated by program as ResetGrayMixerGreen. |
-| Reset Gray Mixer Aqua | Reset to default. *button* Abbreviated by program as ResetGrayMixerAqua. |
-| Reset Gray Mixer Blue | Reset to default. *button* Abbreviated by program as ResetGrayMixerBlue. |
-| Reset Gray Mixer Purple | Reset to default. *button* Abbreviated by program as ResetGrayMixerPurple. |
-| Reset Gray Mixer Magenta | Reset to default. *button* Abbreviated by program as ResetGrayMixerMagenta. |
+| Reset Saturation Adjustment Red | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentRed. |
+| Reset Saturation Adjustment Orange | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentOrange. |
+| Reset Saturation Adjustment Yellow | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentYellow. |
+| Reset Saturation Adjustment Green | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentGreen. |
+| Reset Saturation Adjustment Aqua | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentAqua. |
+| Reset Saturation Adjustment Blue | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentBlue. |
+| Reset Saturation Adjustment Purple | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentPurple. |
+| Reset Saturation Adjustment Magenta | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentMagenta. |
+| Reset All Saturation Adjustment | Reset to default. *button* Abbreviation: ResetAllSaturationAdjustment. |
+| Reset Hue Adjustment Red | Reset to default. *button* Abbreviation: ResetHueAdjustmentRed. |
+| Reset Hue Adjustment Orange | Reset to default. *button* Abbreviation: ResetHueAdjustmentOrange. |
+| Reset Hue Adjustment Yellow | Reset to default. *button* Abbreviation: ResetHueAdjustmentYellow. |
+| Reset Hue Adjustment Green | Reset to default. *button* Abbreviation: ResetHueAdjustmentGreen. |
+| Reset Hue Adjustment Aqua | Reset to default. *button* Abbreviation: ResetHueAdjustmentAqua. |
+| Reset Hue Adjustment Blue | Reset to default. *button* Abbreviation: ResetHueAdjustmentBlue. |
+| Reset Hue Adjustment Purple | Reset to default. *button* Abbreviation: ResetHueAdjustmentPurple. |
+| Reset Hue Adjustment Magenta | Reset to default. *button* Abbreviation: ResetHueAdjustmentMagenta. |
+| Reset Luminance Adjustment Red | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentRed. |
+| Reset Luminance Adjustment Orange | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentOrange. |
+| Reset Luminance Adjustment Yellow | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentYellow. |
+| Reset Luminance Adjustment Green | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentGreen. |
+| Reset Luminance Adjustment Aqua | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentAqua. |
+| Reset Luminance Adjustment Blue | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentBlue. |
+| Reset Luminance Adjustment Purple | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentPurple. |
+| Reset Luminance Adjustment Magenta | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentMagenta. |
+| Reset Gray Mixer Red | Reset to default. *button* Abbreviation: ResetGrayMixerRed. |
+| Reset Gray Mixer Orange | Reset to default. *button* Abbreviation: ResetGrayMixerOrange. |
+| Reset Gray Mixer Yellow | Reset to default. *button* Abbreviation: ResetGrayMixerYellow. |
+| Reset Gray Mixer Green | Reset to default. *button* Abbreviation: ResetGrayMixerGreen. |
+| Reset Gray Mixer Aqua | Reset to default. *button* Abbreviation: ResetGrayMixerAqua. |
+| Reset Gray Mixer Blue | Reset to default. *button* Abbreviation: ResetGrayMixerBlue. |
+| Reset Gray Mixer Purple | Reset to default. *button* Abbreviation: ResetGrayMixerPurple. |
+| Reset Gray Mixer Magenta | Reset to default. *button* Abbreviation: ResetGrayMixerMagenta. |
 
 | Split Toning |  |
 | ---- | ---- |
-| Show Split Toning | Open Split Toning Panel in Develop Module. *button* Abbreviated by program as RevealPanelSplit. |
-| Enable Split Toning※ | Enable or disable split toning effects. *button* Abbreviated by program as EnableSplitToning. |
-| Shadow Hue | Color of the tone for shadows. Abbreviated by program as SplitToningShadowHue. |
-| Shadow Saturation | Strength of the effect. Abbreviated by program as SplitToningShadowSaturation. |
-| Highlight Hue | Color of the tone for highlights. Abbreviated by program as SplitToningHighlightHue. |
-| Highlight Saturation | Strength of the effect. Abbreviated by program as SplitToningHighlightSaturation. |
-| Split Toning Balance | Set the Balance slider to balance the effect between the Highlight and Shadow sliders. Positive values increase the effect of the Highlight sliders; negative values increase the effect of the Shadow sliders. Abbreviated by program as SplitToningBalance. |
-| Reset Shadow Hue | Reset to default. *button* Abbreviated by program as ResetSplitToningShadowHue. |
-| Reset Shadow Saturation | Reset to default. *button* Abbreviated by program as ResetSplitToningShadowSaturation. |
-| Reset Highlight Hue | Reset to default. *button* Abbreviated by program as ResetSplitToningHighlightHue. |
-| Reset Highlight Saturation | Reset to default. *button* Abbreviated by program as ResetSplitToningHighlightSaturation. |
-| Reset Split Toning Balance | Reset to default. *button* Abbreviated by program as ResetSplitToningBalance. |
+| Show Split Toning | Open Split Toning Panel in Develop Module. *button* Abbreviation: RevealPanelSplit. |
+| Enable Split Toning※ | Enable or disable split toning effects. *button* Abbreviation: EnableSplitToning. |
+| Shadow Hue | Color of the tone for shadows. Abbreviation: SplitToningShadowHue. |
+| Shadow Saturation | Strength of the effect. Abbreviation: SplitToningShadowSaturation. |
+| Highlight Hue | Color of the tone for highlights. Abbreviation: SplitToningHighlightHue. |
+| Highlight Saturation | Strength of the effect. Abbreviation: SplitToningHighlightSaturation. |
+| Split Toning Balance | Set the Balance slider to balance the effect between the Highlight and Shadow sliders. Positive values increase the effect of the Highlight sliders; negative values increase the effect of the Shadow sliders. Abbreviation: SplitToningBalance. |
+| Reset Shadow Hue | Reset to default. *button* Abbreviation: ResetSplitToningShadowHue. |
+| Reset Shadow Saturation | Reset to default. *button* Abbreviation: ResetSplitToningShadowSaturation. |
+| Reset Highlight Hue | Reset to default. *button* Abbreviation: ResetSplitToningHighlightHue. |
+| Reset Highlight Saturation | Reset to default. *button* Abbreviation: ResetSplitToningHighlightSaturation. |
+| Reset Split Toning Balance | Reset to default. *button* Abbreviation: ResetSplitToningBalance. |
 
 | Detail |  |
 | ---- | ---- |
-| Show Detail | Open Detail Panel in Develop Module. *button* Abbreviated by program as RevealPanelDetail. |
-| Enable Detail※ | Enable or disable noise reduction and sharpening. *button* Abbreviated by program as EnableDetail. |
-| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. Abbreviated by program as Sharpness. |
-| Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. Abbreviated by program as SharpenRadius. |
-| Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. Abbreviated by program as SharpenDetail. |
-| Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. Abbreviated by program as SharpenEdgeMasking. |
-| Luminance Smoothing | Reduces luminance noise. Abbreviated by program as LuminanceSmoothing. |
-| Luminance Detail | Controls the luminance noise threshold. Useful for very noisy photos. Higher values preserve more detail but may produce noisier results. Lower values produce cleaner results but may also remove some detail. Abbreviated by program as LuminanceNoiseReductionDetail. |
-| Luminance Contrast | Controls luminance contrast. Useful for very noisy photos. Higher values preserve contrast but may produce noisy blotches or mottling. Lower values produce smoother results but may also have less contrast. Abbreviated by program as LuminanceNoiseReductionContrast. |
-| Color Noise Reduction | Reduces color noise. Abbreviated by program as ColorNoiseReduction. |
-| Color Noise Reduction Detail | Controls the color noise threshold. Higher values protect thin, detailed color edges but may result in color speckling. Lower values remove color speckles but may result in color bleeding. Abbreviated by program as ColorNoiseReductionDetail. |
-| Color Noise Reduction Smoothness | Increasing this can prevent artifacts especially in the lower frequencies. Abbreviated by program as ColorNoiseReductionSmoothness. |
-| Reset Sharpness | Reset to default. *button* Abbreviated by program as ResetSharpness. |
-| Reset Sharpen Radius | Reset to default. *button* Abbreviated by program as ResetSharpenRadius. |
-| Reset Sharpen Detail | Reset to default. *button* Abbreviated by program as ResetSharpenDetail. |
-| Reset Sharpen Edge Masking | Reset to default. *button* Abbreviated by program as ResetSharpenEdgeMasking. |
-| Reset Luminance Smoothing | Reset to default. *button* Abbreviated by program as ResetLuminanceSmoothing. |
-| Reset Luminance Detail | Reset to default. *button* Abbreviated by program as ResetLuminanceNoiseReductionDetail. |
-| Reset Luminance Contrast | Reset to default. *button* Abbreviated by program as ResetLuminanceNoiseReductionContrast. |
-| Reset Color Noise Reduction | Reset to default. *button* Abbreviated by program as ResetColorNoiseReduction. |
-| Reset Color Noise Reduction Detail | Reset to default. *button* Abbreviated by program as ResetColorNoiseReductionDetail. |
-| Reset Color Noise Reduction Smoothness | Reset to default. *button* Abbreviated by program as ResetColorNoiseReductionSmoothness. |
+| Show Detail | Open Detail Panel in Develop Module. *button* Abbreviation: RevealPanelDetail. |
+| Enable Detail※ | Enable or disable noise reduction and sharpening. *button* Abbreviation: EnableDetail. |
+| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. Abbreviation: Sharpness. |
+| Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. Abbreviation: SharpenRadius. |
+| Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. Abbreviation: SharpenDetail. |
+| Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. Abbreviation: SharpenEdgeMasking. |
+| Luminance Smoothing | Reduces luminance noise. Abbreviation: LuminanceSmoothing. |
+| Luminance Detail | Controls the luminance noise threshold. Useful for very noisy photos. Higher values preserve more detail but may produce noisier results. Lower values produce cleaner results but may also remove some detail. Abbreviation: LuminanceNoiseReductionDetail. |
+| Luminance Contrast | Controls luminance contrast. Useful for very noisy photos. Higher values preserve contrast but may produce noisy blotches or mottling. Lower values produce smoother results but may also have less contrast. Abbreviation: LuminanceNoiseReductionContrast. |
+| Color Noise Reduction | Reduces color noise. Abbreviation: ColorNoiseReduction. |
+| Color Noise Reduction Detail | Controls the color noise threshold. Higher values protect thin, detailed color edges but may result in color speckling. Lower values remove color speckles but may result in color bleeding. Abbreviation: ColorNoiseReductionDetail. |
+| Color Noise Reduction Smoothness | Increasing this can prevent artifacts especially in the lower frequencies. Abbreviation: ColorNoiseReductionSmoothness. |
+| Reset Sharpness | Reset to default. *button* Abbreviation: ResetSharpness. |
+| Reset Sharpen Radius | Reset to default. *button* Abbreviation: ResetSharpenRadius. |
+| Reset Sharpen Detail | Reset to default. *button* Abbreviation: ResetSharpenDetail. |
+| Reset Sharpen Edge Masking | Reset to default. *button* Abbreviation: ResetSharpenEdgeMasking. |
+| Reset Luminance Smoothing | Reset to default. *button* Abbreviation: ResetLuminanceSmoothing. |
+| Reset Luminance Detail | Reset to default. *button* Abbreviation: ResetLuminanceNoiseReductionDetail. |
+| Reset Luminance Contrast | Reset to default. *button* Abbreviation: ResetLuminanceNoiseReductionContrast. |
+| Reset Color Noise Reduction | Reset to default. *button* Abbreviation: ResetColorNoiseReduction. |
+| Reset Color Noise Reduction Detail | Reset to default. *button* Abbreviation: ResetColorNoiseReductionDetail. |
+| Reset Color Noise Reduction Smoothness | Reset to default. *button* Abbreviation: ResetColorNoiseReductionSmoothness. |
 
 | Lens Corrections |  |
 | ---- | ---- |
-| Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* Abbreviated by program as RevealPanelLens. |
-| Enable Lens Corrections※ | Enable or disable all lens corrections. *button* Abbreviated by program as EnableLensCorrections. |
-| Toggle Profile Corrections※ | Enable or disable lens profile correction. *button* Abbreviated by program as LensProfileEnable. |
-| Remove Chromatic Aberration※ | Toggle Remove Chromatic Aberration. *button* Abbreviated by program as AutoLateralCA. |
-| Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviated by program as LensProfileDistortionScale. |
-| Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviated by program as LensProfileChromaticAberrationScale. |
-| Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviated by program as LensProfileVignettingScale. |
-| Constrain to Warp※ | Enable or disable Constrain Crop. *button* Abbreviated by program as CropConstrainToWarp. |
-| Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviated by program as ResetLensProfileDistortionScale. |
-| Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviated by program as ResetLensProfileChromaticAberrationScale. |
-| Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviated by program as ResetLensProfileVignettingScale. |
-| Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. Abbreviated by program as DefringePurpleAmount. |
-| Defringe Purple Hue - Low | See 'Defringe Purple Amount' description for details. Abbreviated by program as DefringePurpleHueLo. |
-| Defringe Purple Hue - High | See 'Defringe Purple Amount' description for details. Abbreviated by program as DefringePurpleHueHi. |
-| Defringe Green Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. Abbreviated by program as DefringeGreenAmount. |
-| Defringe Green Hue - Low | See 'Defringe Green Amount' description for details. Abbreviated by program as DefringeGreenHueLo. |
-| Defringe Green Hue - High | See 'Defringe Green Amount' description for details. Abbreviated by program as DefringeGreenHueHi. |
-| Reset Defringe Purple Amount | Reset to default. *button* Abbreviated by program as ResetDefringePurpleAmount. |
-| Reset Defringe Purple Hue - Low | Reset to default. *button* Abbreviated by program as ResetDefringePurpleHueLo. |
-| Reset Defringe Purple Hue - High | Reset to default. *button* Abbreviated by program as ResetDefringePurpleHueHi. |
-| Reset Defringe Green Amount | Reset to default. *button* Abbreviated by program as ResetDefringeGreenAmount. |
-| Reset Defringe Green Hue - Low | Reset to default. *button* Abbreviated by program as ResetDefringeGreenHueLo. |
-| Reset Defringe Green Hue - High | Reset to default. *button* Abbreviated by program as ResetDefringeGreenHueHi. |
-| Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. Abbreviated by program as LensManualDistortionAmount. |
-| Vignette Amount※ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. Abbreviated by program as VignetteAmount. |
-| Vignette Midpoint※ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. Abbreviated by program as VignetteMidpoint. |
-| Reset Lens Manual Distortion Amount | Reset to default. *button* Abbreviated by program as ResetLensManualDistortionAmount. |
-| Reset Vignette Amount※ | Reset to default. *button* Abbreviated by program as ResetVignetteAmount. |
-| Reset Vignette Midpoint※ | Reset to default. *button* Abbreviated by program as ResetVignetteMidpoint. |
+| Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* Abbreviation: RevealPanelLens. |
+| Enable Lens Corrections※ | Enable or disable all lens corrections. *button* Abbreviation: EnableLensCorrections. |
+| Toggle Profile Corrections※ | Enable or disable lens profile correction. *button* Abbreviation: LensProfileEnable. |
+| Remove Chromatic Aberration※ | Toggle Remove Chromatic Aberration. *button* Abbreviation: AutoLateralCA. |
+| Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviation: LensProfileDistortionScale. |
+| Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: LensProfileChromaticAberrationScale. |
+| Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviation: LensProfileVignettingScale. |
+| Constrain to Warp※ | Enable or disable Constrain Crop. *button* Abbreviation: CropConstrainToWarp. |
+| Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviation: ResetLensProfileDistortionScale. |
+| Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviation: ResetLensProfileChromaticAberrationScale. |
+| Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: ResetLensProfileVignettingScale. |
+| Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. Abbreviation: DefringePurpleAmount. |
+| Defringe Purple Hue - Low | See 'Defringe Purple Amount' description for details. Abbreviation: DefringePurpleHueLo. |
+| Defringe Purple Hue - High | See 'Defringe Purple Amount' description for details. Abbreviation: DefringePurpleHueHi. |
+| Defringe Green Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. Abbreviation: DefringeGreenAmount. |
+| Defringe Green Hue - Low | See 'Defringe Green Amount' description for details. Abbreviation: DefringeGreenHueLo. |
+| Defringe Green Hue - High | See 'Defringe Green Amount' description for details. Abbreviation: DefringeGreenHueHi. |
+| Reset Defringe Purple Amount | Reset to default. *button* Abbreviation: ResetDefringePurpleAmount. |
+| Reset Defringe Purple Hue - Low | Reset to default. *button* Abbreviation: ResetDefringePurpleHueLo. |
+| Reset Defringe Purple Hue - High | Reset to default. *button* Abbreviation: ResetDefringePurpleHueHi. |
+| Reset Defringe Green Amount | Reset to default. *button* Abbreviation: ResetDefringeGreenAmount. |
+| Reset Defringe Green Hue - Low | Reset to default. *button* Abbreviation: ResetDefringeGreenHueLo. |
+| Reset Defringe Green Hue - High | Reset to default. *button* Abbreviation: ResetDefringeGreenHueHi. |
+| Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. Abbreviation: LensManualDistortionAmount. |
+| Vignette Amount※ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. Abbreviation: VignetteAmount. |
+| Vignette Midpoint※ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. Abbreviation: VignetteMidpoint. |
+| Reset Lens Manual Distortion Amount | Reset to default. *button* Abbreviation: ResetLensManualDistortionAmount. |
+| Reset Vignette Amount※ | Reset to default. *button* Abbreviation: ResetVignetteAmount. |
+| Reset Vignette Midpoint※ | Reset to default. *button* Abbreviation: ResetVignetteMidpoint. |
 
 | Transform |  |
 | ---- | ---- |
-| Show Transform | Open Transform Panel in Develop Module. *button* Abbreviated by program as RevealPanelTransform. |
-| Enable Transform※ | Enable or disable all tranforms. *button* Abbreviated by program as EnableTransform. |
-| Perspective Correction Off | Upright mode off. *button* Abbreviated by program as UprightOff. |
-| Perspective Correction Auto | Balanced level, aspect ratio, and perspective corrections. *button* Abbreviated by program as UprightAuto. |
-| Perspective Correction Level | Perspective corrections are weighted toward horizontal details. *button* Abbreviated by program as UprightLevel. |
-| Perspective Correction Vertical | Perspective corrections are weighted toward vertical details. *button* Abbreviated by program as UprightVertical. |
-| Perspective Correction Guided | Perspective corrections guide by drawing lines. *button* Abbreviated by program as UprightGuided. |
-| Perspective Correction Full | Combination of full Level, Vertical, and Auto perspective corrections. *button* Abbreviated by program as UprightFull. |
-| Reset Upright Settings | Reset to default. *button* Abbreviated by program as ResetPerspectiveUpright. |
-| Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. Abbreviated by program as PerspectiveVertical. |
-| Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. Abbreviated by program as PerspectiveHorizontal. |
-| Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. Abbreviated by program as PerspectiveRotate. |
-| Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. Abbreviated by program as PerspectiveScale. |
-| Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. Abbreviated by program as PerspectiveAspect. |
-| Perspective X※ | Moves the center of the image laterally. Abbreviated by program as PerspectiveX. |
-| Perspective Y※ | Moves the center of the image vertically. Abbreviated by program as PerspectiveY. |
-| Reset Perspective Vertical | Reset to default. *button* Abbreviated by program as ResetPerspectiveVertical. |
-| Reset Perspective Horizontal | Reset to default. *button* Abbreviated by program as ResetPerspectiveHorizontal. |
-| Reset Perspective Rotate | Reset to default. *button* Abbreviated by program as ResetPerspectiveRotate. |
-| Reset Perspective Scale | Reset to default. *button* Abbreviated by program as ResetPerspectiveScale. |
-| Reset Perspective Aspect | Reset to default. *button* Abbreviated by program as ResetPerspectiveAspect. |
-| Reset Perspective X※ | Reset to default. *button* Abbreviated by program as ResetPerspectiveX. |
-| Reset Perspective Y※ | Reset to default. *button* Abbreviated by program as ResetPerspectiveY. |
+| Show Transform | Open Transform Panel in Develop Module. *button* Abbreviation: RevealPanelTransform. |
+| Enable Transform※ | Enable or disable all tranforms. *button* Abbreviation: EnableTransform. |
+| Perspective Correction Off | Upright mode off. *button* Abbreviation: UprightOff. |
+| Perspective Correction Auto | Balanced level, aspect ratio, and perspective corrections. *button* Abbreviation: UprightAuto. |
+| Perspective Correction Level | Perspective corrections are weighted toward horizontal details. *button* Abbreviation: UprightLevel. |
+| Perspective Correction Vertical | Perspective corrections are weighted toward vertical details. *button* Abbreviation: UprightVertical. |
+| Perspective Correction Guided | Perspective corrections guide by drawing lines. *button* Abbreviation: UprightGuided. |
+| Perspective Correction Full | Combination of full Level, Vertical, and Auto perspective corrections. *button* Abbreviation: UprightFull. |
+| Reset Upright Settings | Reset to default. *button* Abbreviation: ResetPerspectiveUpright. |
+| Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. Abbreviation: PerspectiveVertical. |
+| Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. Abbreviation: PerspectiveHorizontal. |
+| Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. Abbreviation: PerspectiveRotate. |
+| Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. Abbreviation: PerspectiveScale. |
+| Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. Abbreviation: PerspectiveAspect. |
+| Perspective X※ | Moves the center of the image laterally. Abbreviation: PerspectiveX. |
+| Perspective Y※ | Moves the center of the image vertically. Abbreviation: PerspectiveY. |
+| Reset Perspective Vertical | Reset to default. *button* Abbreviation: ResetPerspectiveVertical. |
+| Reset Perspective Horizontal | Reset to default. *button* Abbreviation: ResetPerspectiveHorizontal. |
+| Reset Perspective Rotate | Reset to default. *button* Abbreviation: ResetPerspectiveRotate. |
+| Reset Perspective Scale | Reset to default. *button* Abbreviation: ResetPerspectiveScale. |
+| Reset Perspective Aspect | Reset to default. *button* Abbreviation: ResetPerspectiveAspect. |
+| Reset Perspective X※ | Reset to default. *button* Abbreviation: ResetPerspectiveX. |
+| Reset Perspective Y※ | Reset to default. *button* Abbreviation: ResetPerspectiveY. |
 
 | Effects |  |
 | ---- | ---- |
-| Show Effects | Open Effects Panel in Develop Module. *button* Abbreviated by program as RevealPanelEffects. |
-| Enable Effects※ | Enable or disable effects. *button* Abbreviated by program as EnableEffects. |
-| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviated by program as Dehaze. |
-| Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. Abbreviated by program as PostCropVignetteAmount. |
-| Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviated by program as PostCropVignetteMidpoint. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. Abbreviated by program as PostCropVignetteFeather. |
-| Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. Abbreviated by program as PostCropVignetteRoundness. |
-| Post Crop Vignette Style※ | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviated by program as PostCropVignetteStyle. |
-| Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* Abbreviated by program as PostCropVignetteStyleHighlightPriority. |
-| Color Priority※ | Post Crop Vignette Style: Color Priority. *button* Abbreviated by program as PostCropVignetteStyleColorPriority. |
-| Paint Overlay※ | Post Crop Vignette Style: Paint Overlay. *button* Abbreviated by program as PostCropVignetteStylePaintOverlay. |
-| Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. Abbreviated by program as PostCropVignetteHighlightContrast. |
-| Grain Amount | Controls the amount of grain applied to the image. Drag to the right to increase the amount. Set to zero to disable grain. Abbreviated by program as GrainAmount. |
-| Grain Size | Controls grain particle size. At sizes of 25 or greater, blue is added to make the effect look better with noise reduction. Abbreviated by program as GrainSize. |
-| Grain Roughness |  Controls the regularity of the grain. Drag to the left to make the grain more uniform; drag to the right to make the grain more uneven. Abbreviated by program as GrainFrequency. |
-| Reset Dehaze Amount | Reset to default. *button* Abbreviated by program as ResetDehaze. |
-| Reset Post Crop Vignette Amount | Reset to default. *button* Abbreviated by program as ResetPostCropVignetteAmount. |
-| Reset Post Crop Vignette Midpoint | Reset to default. *button* Abbreviated by program as ResetPostCropVignetteMidpoint. |
-| Reset Post Crop Vignette Feather | Reset to default. *button* Abbreviated by program as ResetPostCropVignetteFeather. |
-| Reset Post Crop Vignette Roundness | Reset to default. *button* Abbreviated by program as ResetPostCropVignetteRoundness. |
-| Reset Post Crop Vignette Style | Reset to default. *button* Abbreviated by program as ResetPostCropVignetteStyle. |
-| Reset Post Crop Vignette Highlight Contrast | Reset to default. *button* Abbreviated by program as ResetPostCropVignetteHighlightContrast. |
-| Reset Grain Amount | Reset to default. *button* Abbreviated by program as ResetGrainAmount. |
-| Reset Grain Size | Reset to default. *button* Abbreviated by program as ResetGrainSize. |
-| Reset Grain Roughness | Reset to default. *button* Abbreviated by program as ResetGrainFrequency. |
+| Show Effects | Open Effects Panel in Develop Module. *button* Abbreviation: RevealPanelEffects. |
+| Enable Effects※ | Enable or disable effects. *button* Abbreviation: EnableEffects. |
+| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: Dehaze. |
+| Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. Abbreviation: PostCropVignetteAmount. |
+| Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviation: PostCropVignetteMidpoint. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. Abbreviation: PostCropVignetteFeather. |
+| Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. Abbreviation: PostCropVignetteRoundness. |
+| Post Crop Vignette Style※ | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviation: PostCropVignetteStyle. |
+| Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* Abbreviation: PostCropVignetteStyleHighlightPriority. |
+| Color Priority※ | Post Crop Vignette Style: Color Priority. *button* Abbreviation: PostCropVignetteStyleColorPriority. |
+| Paint Overlay※ | Post Crop Vignette Style: Paint Overlay. *button* Abbreviation: PostCropVignetteStylePaintOverlay. |
+| Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. Abbreviation: PostCropVignetteHighlightContrast. |
+| Grain Amount | Controls the amount of grain applied to the image. Drag to the right to increase the amount. Set to zero to disable grain. Abbreviation: GrainAmount. |
+| Grain Size | Controls grain particle size. At sizes of 25 or greater, blue is added to make the effect look better with noise reduction. Abbreviation: GrainSize. |
+| Grain Roughness |  Controls the regularity of the grain. Drag to the left to make the grain more uniform; drag to the right to make the grain more uneven. Abbreviation: GrainFrequency. |
+| Reset Dehaze Amount | Reset to default. *button* Abbreviation: ResetDehaze. |
+| Reset Post Crop Vignette Amount | Reset to default. *button* Abbreviation: ResetPostCropVignetteAmount. |
+| Reset Post Crop Vignette Midpoint | Reset to default. *button* Abbreviation: ResetPostCropVignetteMidpoint. |
+| Reset Post Crop Vignette Feather | Reset to default. *button* Abbreviation: ResetPostCropVignetteFeather. |
+| Reset Post Crop Vignette Roundness | Reset to default. *button* Abbreviation: ResetPostCropVignetteRoundness. |
+| Reset Post Crop Vignette Style | Reset to default. *button* Abbreviation: ResetPostCropVignetteStyle. |
+| Reset Post Crop Vignette Highlight Contrast | Reset to default. *button* Abbreviation: ResetPostCropVignetteHighlightContrast. |
+| Reset Grain Amount | Reset to default. *button* Abbreviation: ResetGrainAmount. |
+| Reset Grain Size | Reset to default. *button* Abbreviation: ResetGrainSize. |
+| Reset Grain Roughness | Reset to default. *button* Abbreviation: ResetGrainFrequency. |
 
 | Calibration |  |
 | ---- | ---- |
-| Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviated by program as RevealPanelCalibrate. |
-| Enable Calibration※ | Enable or disable custom camera calibration. *button* Abbreviated by program as EnableCalibration. |
-| Adobe Standard※ | Applies the Adobe Standard profile. *button* Abbreviated by program as Profile_Adobe_Standard. |
-| Camera Clear※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Clear. |
-| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Darker_Skin_Tone. |
-| Camera Deep※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Deep. |
-| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Faithful. |
-| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Flat. |
-| Camera Landscape※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Landscape. |
-| Camera Light※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Light. |
-| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Lighter_Skin_Tone. |
-| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Monochrome. |
-| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Monotone. |
-| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Muted. |
-| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* Abbreviated by program as Profile_Camera_Natural. |
-| Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Neutral. |
-| Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Portrait. |
-| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Positive_Film. |
-| Camera Standard※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Standard. |
-| Camera Vivid※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviated by program as Profile_Camera_Vivid. |
-| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Vivid_Blue. |
-| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Vivid_Green. |
-| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviated by program as Profile_Camera_Vivid_Red. |
-| Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviated by program as ShadowTint. |
-| Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviated by program as RedHue. |
-| Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviated by program as RedSaturation. |
-| Green Hue Calibration | For the green primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviated by program as GreenHue. |
-| Green Saturation Calibration | For the green primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviated by program as GreenSaturation. |
-| Blue Hue Calibration | For the blue primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviated by program as BlueHue. |
-| Blue Saturation Calibration | For the blue primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviated by program as BlueSaturation. |
-| Reset Shadow Tint Calibration | Reset to default. *button* Abbreviated by program as ResetShadowTint. |
-| Reset Red Hue Calibration | Reset to default. *button* Abbreviated by program as ResetRedHue. |
-| Reset Red Saturation Calibration | Reset to default. *button* Abbreviated by program as ResetRedSaturation. |
-| Reset Green Hue Calibration | Reset to default. *button* Abbreviated by program as ResetGreenHue. |
-| Reset Green Saturation Calibration | Reset to default. *button* Abbreviated by program as ResetGreenSaturation. |
-| Reset Blue Hue Calibration | Reset to default. *button* Abbreviated by program as ResetBlueHue. |
-| Reset Blue Saturation Calibration | Reset to default. *button* Abbreviated by program as ResetBlueSaturation. |
+| Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: RevealPanelCalibrate. |
+| Enable Calibration※ | Enable or disable custom camera calibration. *button* Abbreviation: EnableCalibration. |
+| Adobe Standard※ | Applies the Adobe Standard profile. *button* Abbreviation: Profile_Adobe_Standard. |
+| Camera Clear※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Clear. |
+| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Darker_Skin_Tone. |
+| Camera Deep※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Deep. |
+| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Faithful. |
+| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Flat. |
+| Camera Landscape※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Landscape. |
+| Camera Light※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Light. |
+| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Lighter_Skin_Tone. |
+| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monochrome. |
+| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monotone. |
+| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Muted. |
+| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* Abbreviation: Profile_Camera_Natural. |
+| Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Neutral. |
+| Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Portrait. |
+| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Positive_Film. |
+| Camera Standard※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Standard. |
+| Camera Vivid※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Vivid. |
+| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Blue. |
+| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Green. |
+| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Red. |
+| Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviation: ShadowTint. |
+| Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: RedHue. |
+| Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: RedSaturation. |
+| Green Hue Calibration | For the green primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: GreenHue. |
+| Green Saturation Calibration | For the green primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: GreenSaturation. |
+| Blue Hue Calibration | For the blue primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: BlueHue. |
+| Blue Saturation Calibration | For the blue primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: BlueSaturation. |
+| Reset Shadow Tint Calibration | Reset to default. *button* Abbreviation: ResetShadowTint. |
+| Reset Red Hue Calibration | Reset to default. *button* Abbreviation: ResetRedHue. |
+| Reset Red Saturation Calibration | Reset to default. *button* Abbreviation: ResetRedSaturation. |
+| Reset Green Hue Calibration | Reset to default. *button* Abbreviation: ResetGreenHue. |
+| Reset Green Saturation Calibration | Reset to default. *button* Abbreviation: ResetGreenSaturation. |
+| Reset Blue Hue Calibration | Reset to default. *button* Abbreviation: ResetBlueHue. |
+| Reset Blue Saturation Calibration | Reset to default. *button* Abbreviation: ResetBlueSaturation. |
 
 | Develop Presets |  |
 | ---- | ---- |
-| Develop Preset 1 | Apply preset 1 to active photo only. *button* Abbreviated by program as Preset_1. |
-| Develop Preset 2 | Apply preset 2 to active photo only. *button* Abbreviated by program as Preset_2. |
-| Develop Preset 3 | Apply preset 3 to active photo only. *button* Abbreviated by program as Preset_3. |
-| Develop Preset 4 | Apply preset 4 to active photo only. *button* Abbreviated by program as Preset_4. |
-| Develop Preset 5 | Apply preset 5 to active photo only. *button* Abbreviated by program as Preset_5. |
-| Develop Preset 6 | Apply preset 6 to active photo only. *button* Abbreviated by program as Preset_6. |
-| Develop Preset 7 | Apply preset 7 to active photo only. *button* Abbreviated by program as Preset_7. |
-| Develop Preset 8 | Apply preset 8 to active photo only. *button* Abbreviated by program as Preset_8. |
-| Develop Preset 9 | Apply preset 9 to active photo only. *button* Abbreviated by program as Preset_9. |
-| Develop Preset 10 | Apply preset 10 to active photo only. *button* Abbreviated by program as Preset_10. |
-| Develop Preset 11 | Apply preset 11 to active photo only. *button* Abbreviated by program as Preset_11. |
-| Develop Preset 12 | Apply preset 12 to active photo only. *button* Abbreviated by program as Preset_12. |
-| Develop Preset 13 | Apply preset 13 to active photo only. *button* Abbreviated by program as Preset_13. |
-| Develop Preset 14 | Apply preset 14 to active photo only. *button* Abbreviated by program as Preset_14. |
-| Develop Preset 15 | Apply preset 15 to active photo only. *button* Abbreviated by program as Preset_15. |
-| Develop Preset 16 | Apply preset 16 to active photo only. *button* Abbreviated by program as Preset_16. |
-| Develop Preset 17 | Apply preset 17 to active photo only. *button* Abbreviated by program as Preset_17. |
-| Develop Preset 18 | Apply preset 18 to active photo only. *button* Abbreviated by program as Preset_18. |
-| Develop Preset 19 | Apply preset 19 to active photo only. *button* Abbreviated by program as Preset_19. |
-| Develop Preset 20 | Apply preset 20 to active photo only. *button* Abbreviated by program as Preset_20. |
-| Develop Preset 21 | Apply preset 21 to active photo only. *button* Abbreviated by program as Preset_21. |
-| Develop Preset 22 | Apply preset 22 to active photo only. *button* Abbreviated by program as Preset_22. |
-| Develop Preset 23 | Apply preset 23 to active photo only. *button* Abbreviated by program as Preset_23. |
-| Develop Preset 24 | Apply preset 24 to active photo only. *button* Abbreviated by program as Preset_24. |
-| Develop Preset 25 | Apply preset 25 to active photo only. *button* Abbreviated by program as Preset_25. |
-| Develop Preset 26 | Apply preset 26 to active photo only. *button* Abbreviated by program as Preset_26. |
-| Develop Preset 27 | Apply preset 27 to active photo only. *button* Abbreviated by program as Preset_27. |
-| Develop Preset 28 | Apply preset 28 to active photo only. *button* Abbreviated by program as Preset_28. |
-| Develop Preset 29 | Apply preset 29 to active photo only. *button* Abbreviated by program as Preset_29. |
-| Develop Preset 30 | Apply preset 30 to active photo only. *button* Abbreviated by program as Preset_30. |
-| Develop Preset 31 | Apply preset 31 to active photo only. *button* Abbreviated by program as Preset_31. |
-| Develop Preset 32 | Apply preset 32 to active photo only. *button* Abbreviated by program as Preset_32. |
-| Develop Preset 33 | Apply preset 33 to active photo only. *button* Abbreviated by program as Preset_33. |
-| Develop Preset 34 | Apply preset 34 to active photo only. *button* Abbreviated by program as Preset_34. |
-| Develop Preset 35 | Apply preset 35 to active photo only. *button* Abbreviated by program as Preset_35. |
-| Develop Preset 36 | Apply preset 36 to active photo only. *button* Abbreviated by program as Preset_36. |
-| Develop Preset 37 | Apply preset 37 to active photo only. *button* Abbreviated by program as Preset_37. |
-| Develop Preset 38 | Apply preset 38 to active photo only. *button* Abbreviated by program as Preset_38. |
-| Develop Preset 39 | Apply preset 39 to active photo only. *button* Abbreviated by program as Preset_39. |
-| Develop Preset 40 | Apply preset 40 to active photo only. *button* Abbreviated by program as Preset_40. |
-| Develop Preset 41 | Apply preset 41 to active photo only. *button* Abbreviated by program as Preset_41. |
-| Develop Preset 42 | Apply preset 42 to active photo only. *button* Abbreviated by program as Preset_42. |
-| Develop Preset 43 | Apply preset 43 to active photo only. *button* Abbreviated by program as Preset_43. |
-| Develop Preset 44 | Apply preset 44 to active photo only. *button* Abbreviated by program as Preset_44. |
-| Develop Preset 45 | Apply preset 45 to active photo only. *button* Abbreviated by program as Preset_45. |
-| Develop Preset 46 | Apply preset 46 to active photo only. *button* Abbreviated by program as Preset_46. |
-| Develop Preset 47 | Apply preset 47 to active photo only. *button* Abbreviated by program as Preset_47. |
-| Develop Preset 48 | Apply preset 48 to active photo only. *button* Abbreviated by program as Preset_48. |
-| Develop Preset 49 | Apply preset 49 to active photo only. *button* Abbreviated by program as Preset_49. |
-| Develop Preset 50 | Apply preset 50 to active photo only. *button* Abbreviated by program as Preset_50. |
-| Develop Preset 51 | Apply preset 51 to active photo only. *button* Abbreviated by program as Preset_51. |
-| Develop Preset 52 | Apply preset 52 to active photo only. *button* Abbreviated by program as Preset_52. |
-| Develop Preset 53 | Apply preset 53 to active photo only. *button* Abbreviated by program as Preset_53. |
-| Develop Preset 54 | Apply preset 54 to active photo only. *button* Abbreviated by program as Preset_54. |
-| Develop Preset 55 | Apply preset 55 to active photo only. *button* Abbreviated by program as Preset_55. |
-| Develop Preset 56 | Apply preset 56 to active photo only. *button* Abbreviated by program as Preset_56. |
-| Develop Preset 57 | Apply preset 57 to active photo only. *button* Abbreviated by program as Preset_57. |
-| Develop Preset 58 | Apply preset 58 to active photo only. *button* Abbreviated by program as Preset_58. |
-| Develop Preset 59 | Apply preset 59 to active photo only. *button* Abbreviated by program as Preset_59. |
-| Develop Preset 60 | Apply preset 60 to active photo only. *button* Abbreviated by program as Preset_60. |
-| Develop Preset 61 | Apply preset 61 to active photo only. *button* Abbreviated by program as Preset_61. |
-| Develop Preset 62 | Apply preset 62 to active photo only. *button* Abbreviated by program as Preset_62. |
-| Develop Preset 63 | Apply preset 63 to active photo only. *button* Abbreviated by program as Preset_63. |
-| Develop Preset 64 | Apply preset 64 to active photo only. *button* Abbreviated by program as Preset_64. |
-| Develop Preset 65 | Apply preset 65 to active photo only. *button* Abbreviated by program as Preset_65. |
-| Develop Preset 66 | Apply preset 66 to active photo only. *button* Abbreviated by program as Preset_66. |
-| Develop Preset 67 | Apply preset 67 to active photo only. *button* Abbreviated by program as Preset_67. |
-| Develop Preset 68 | Apply preset 68 to active photo only. *button* Abbreviated by program as Preset_68. |
-| Develop Preset 69 | Apply preset 69 to active photo only. *button* Abbreviated by program as Preset_69. |
-| Develop Preset 70 | Apply preset 70 to active photo only. *button* Abbreviated by program as Preset_70. |
-| Develop Preset 71 | Apply preset 71 to active photo only. *button* Abbreviated by program as Preset_71. |
-| Develop Preset 72 | Apply preset 72 to active photo only. *button* Abbreviated by program as Preset_72. |
-| Develop Preset 73 | Apply preset 73 to active photo only. *button* Abbreviated by program as Preset_73. |
-| Develop Preset 74 | Apply preset 74 to active photo only. *button* Abbreviated by program as Preset_74. |
-| Develop Preset 75 | Apply preset 75 to active photo only. *button* Abbreviated by program as Preset_75. |
-| Develop Preset 76 | Apply preset 76 to active photo only. *button* Abbreviated by program as Preset_76. |
-| Develop Preset 77 | Apply preset 77 to active photo only. *button* Abbreviated by program as Preset_77. |
-| Develop Preset 78 | Apply preset 78 to active photo only. *button* Abbreviated by program as Preset_78. |
-| Develop Preset 79 | Apply preset 79 to active photo only. *button* Abbreviated by program as Preset_79. |
-| Develop Preset 80 | Apply preset 80 to active photo only. *button* Abbreviated by program as Preset_80. |
+| Develop Preset 1 | Apply preset 1 to active photo only. *button* Abbreviation: Preset_1. |
+| Develop Preset 2 | Apply preset 2 to active photo only. *button* Abbreviation: Preset_2. |
+| Develop Preset 3 | Apply preset 3 to active photo only. *button* Abbreviation: Preset_3. |
+| Develop Preset 4 | Apply preset 4 to active photo only. *button* Abbreviation: Preset_4. |
+| Develop Preset 5 | Apply preset 5 to active photo only. *button* Abbreviation: Preset_5. |
+| Develop Preset 6 | Apply preset 6 to active photo only. *button* Abbreviation: Preset_6. |
+| Develop Preset 7 | Apply preset 7 to active photo only. *button* Abbreviation: Preset_7. |
+| Develop Preset 8 | Apply preset 8 to active photo only. *button* Abbreviation: Preset_8. |
+| Develop Preset 9 | Apply preset 9 to active photo only. *button* Abbreviation: Preset_9. |
+| Develop Preset 10 | Apply preset 10 to active photo only. *button* Abbreviation: Preset_10. |
+| Develop Preset 11 | Apply preset 11 to active photo only. *button* Abbreviation: Preset_11. |
+| Develop Preset 12 | Apply preset 12 to active photo only. *button* Abbreviation: Preset_12. |
+| Develop Preset 13 | Apply preset 13 to active photo only. *button* Abbreviation: Preset_13. |
+| Develop Preset 14 | Apply preset 14 to active photo only. *button* Abbreviation: Preset_14. |
+| Develop Preset 15 | Apply preset 15 to active photo only. *button* Abbreviation: Preset_15. |
+| Develop Preset 16 | Apply preset 16 to active photo only. *button* Abbreviation: Preset_16. |
+| Develop Preset 17 | Apply preset 17 to active photo only. *button* Abbreviation: Preset_17. |
+| Develop Preset 18 | Apply preset 18 to active photo only. *button* Abbreviation: Preset_18. |
+| Develop Preset 19 | Apply preset 19 to active photo only. *button* Abbreviation: Preset_19. |
+| Develop Preset 20 | Apply preset 20 to active photo only. *button* Abbreviation: Preset_20. |
+| Develop Preset 21 | Apply preset 21 to active photo only. *button* Abbreviation: Preset_21. |
+| Develop Preset 22 | Apply preset 22 to active photo only. *button* Abbreviation: Preset_22. |
+| Develop Preset 23 | Apply preset 23 to active photo only. *button* Abbreviation: Preset_23. |
+| Develop Preset 24 | Apply preset 24 to active photo only. *button* Abbreviation: Preset_24. |
+| Develop Preset 25 | Apply preset 25 to active photo only. *button* Abbreviation: Preset_25. |
+| Develop Preset 26 | Apply preset 26 to active photo only. *button* Abbreviation: Preset_26. |
+| Develop Preset 27 | Apply preset 27 to active photo only. *button* Abbreviation: Preset_27. |
+| Develop Preset 28 | Apply preset 28 to active photo only. *button* Abbreviation: Preset_28. |
+| Develop Preset 29 | Apply preset 29 to active photo only. *button* Abbreviation: Preset_29. |
+| Develop Preset 30 | Apply preset 30 to active photo only. *button* Abbreviation: Preset_30. |
+| Develop Preset 31 | Apply preset 31 to active photo only. *button* Abbreviation: Preset_31. |
+| Develop Preset 32 | Apply preset 32 to active photo only. *button* Abbreviation: Preset_32. |
+| Develop Preset 33 | Apply preset 33 to active photo only. *button* Abbreviation: Preset_33. |
+| Develop Preset 34 | Apply preset 34 to active photo only. *button* Abbreviation: Preset_34. |
+| Develop Preset 35 | Apply preset 35 to active photo only. *button* Abbreviation: Preset_35. |
+| Develop Preset 36 | Apply preset 36 to active photo only. *button* Abbreviation: Preset_36. |
+| Develop Preset 37 | Apply preset 37 to active photo only. *button* Abbreviation: Preset_37. |
+| Develop Preset 38 | Apply preset 38 to active photo only. *button* Abbreviation: Preset_38. |
+| Develop Preset 39 | Apply preset 39 to active photo only. *button* Abbreviation: Preset_39. |
+| Develop Preset 40 | Apply preset 40 to active photo only. *button* Abbreviation: Preset_40. |
+| Develop Preset 41 | Apply preset 41 to active photo only. *button* Abbreviation: Preset_41. |
+| Develop Preset 42 | Apply preset 42 to active photo only. *button* Abbreviation: Preset_42. |
+| Develop Preset 43 | Apply preset 43 to active photo only. *button* Abbreviation: Preset_43. |
+| Develop Preset 44 | Apply preset 44 to active photo only. *button* Abbreviation: Preset_44. |
+| Develop Preset 45 | Apply preset 45 to active photo only. *button* Abbreviation: Preset_45. |
+| Develop Preset 46 | Apply preset 46 to active photo only. *button* Abbreviation: Preset_46. |
+| Develop Preset 47 | Apply preset 47 to active photo only. *button* Abbreviation: Preset_47. |
+| Develop Preset 48 | Apply preset 48 to active photo only. *button* Abbreviation: Preset_48. |
+| Develop Preset 49 | Apply preset 49 to active photo only. *button* Abbreviation: Preset_49. |
+| Develop Preset 50 | Apply preset 50 to active photo only. *button* Abbreviation: Preset_50. |
+| Develop Preset 51 | Apply preset 51 to active photo only. *button* Abbreviation: Preset_51. |
+| Develop Preset 52 | Apply preset 52 to active photo only. *button* Abbreviation: Preset_52. |
+| Develop Preset 53 | Apply preset 53 to active photo only. *button* Abbreviation: Preset_53. |
+| Develop Preset 54 | Apply preset 54 to active photo only. *button* Abbreviation: Preset_54. |
+| Develop Preset 55 | Apply preset 55 to active photo only. *button* Abbreviation: Preset_55. |
+| Develop Preset 56 | Apply preset 56 to active photo only. *button* Abbreviation: Preset_56. |
+| Develop Preset 57 | Apply preset 57 to active photo only. *button* Abbreviation: Preset_57. |
+| Develop Preset 58 | Apply preset 58 to active photo only. *button* Abbreviation: Preset_58. |
+| Develop Preset 59 | Apply preset 59 to active photo only. *button* Abbreviation: Preset_59. |
+| Develop Preset 60 | Apply preset 60 to active photo only. *button* Abbreviation: Preset_60. |
+| Develop Preset 61 | Apply preset 61 to active photo only. *button* Abbreviation: Preset_61. |
+| Develop Preset 62 | Apply preset 62 to active photo only. *button* Abbreviation: Preset_62. |
+| Develop Preset 63 | Apply preset 63 to active photo only. *button* Abbreviation: Preset_63. |
+| Develop Preset 64 | Apply preset 64 to active photo only. *button* Abbreviation: Preset_64. |
+| Develop Preset 65 | Apply preset 65 to active photo only. *button* Abbreviation: Preset_65. |
+| Develop Preset 66 | Apply preset 66 to active photo only. *button* Abbreviation: Preset_66. |
+| Develop Preset 67 | Apply preset 67 to active photo only. *button* Abbreviation: Preset_67. |
+| Develop Preset 68 | Apply preset 68 to active photo only. *button* Abbreviation: Preset_68. |
+| Develop Preset 69 | Apply preset 69 to active photo only. *button* Abbreviation: Preset_69. |
+| Develop Preset 70 | Apply preset 70 to active photo only. *button* Abbreviation: Preset_70. |
+| Develop Preset 71 | Apply preset 71 to active photo only. *button* Abbreviation: Preset_71. |
+| Develop Preset 72 | Apply preset 72 to active photo only. *button* Abbreviation: Preset_72. |
+| Develop Preset 73 | Apply preset 73 to active photo only. *button* Abbreviation: Preset_73. |
+| Develop Preset 74 | Apply preset 74 to active photo only. *button* Abbreviation: Preset_74. |
+| Develop Preset 75 | Apply preset 75 to active photo only. *button* Abbreviation: Preset_75. |
+| Develop Preset 76 | Apply preset 76 to active photo only. *button* Abbreviation: Preset_76. |
+| Develop Preset 77 | Apply preset 77 to active photo only. *button* Abbreviation: Preset_77. |
+| Develop Preset 78 | Apply preset 78 to active photo only. *button* Abbreviation: Preset_78. |
+| Develop Preset 79 | Apply preset 79 to active photo only. *button* Abbreviation: Preset_79. |
+| Develop Preset 80 | Apply preset 80 to active photo only. *button* Abbreviation: Preset_80. |
 
 | Local Adjustments |  |
 | ---- | ---- |
-| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviated by program as GraduatedFilter. |
-| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviated by program as RadialFilter. |
-| Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviated by program as RedEye. |
-| Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviated by program as SpotRemoval. |
-| Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviated by program as AdjustmentBrush. |
-| Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Temperature. |
-| Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Tint. |
-| Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Exposure. |
-| Local Adjustments Contrast (PV2010 and PV2012) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Contrast. |
-| Local Adjustments Highlights (PV2012) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Highlights. |
-| Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Shadows. |
-| Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Whites2012. |
-| Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Blacks2012. |
-| Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Clarity. |
-| Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Dehaze. |
-| Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Saturation. |
-| Local Adjustments Sharpness (PV2010 and PV2012) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Sharpness. |
-| Local Adjustments Luminence Noise Reduction (PV2012) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_LuminanceNoise. |
-| Local Adjustments Moire (PV2012) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Moire. |
-| Local Adjustments Defringe (PV2012) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_Defringe. |
-| Local Toning Luminance (PV2010) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviated by program as local_ToningLuminance. |
-| Reset Local Adjustments Temp. (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Temperature. |
-| Reset Local Adjustments Tint (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Tint. |
-| Reset Local Adjustments Exposure (PV2010 and PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Exposure. |
-| Reset Local Adjustments Contrast (PV2010 and PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Contrast. |
-| Reset Local Adjustments Highlights (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Highlights. |
-| Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Shadows. |
-| Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* Abbreviated by program as Resetlocal_Whites2012. |
-| Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* Abbreviated by program as Resetlocal_Blacks2012. |
-| Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Clarity. |
-| Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* Abbreviated by program as Resetlocal_Dehaze. |
-| Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Saturation. |
-| Reset Local Adjustments Sharpness (PV2010 and PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Sharpness. |
-| Reset Local Adjustments Luminence Noise Reduction (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_LuminanceNoise. |
-| Reset Local Adjustments Moire (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Moire. |
-| Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* Abbreviated by program as Resetlocal_Defringe. |
-| Reset Local Toning Luminance (PV2010) | Reset to default. *button* Abbreviated by program as Resetlocal_ToningLuminance. |
-| Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviated by program as EnableCircularGradientBasedCorrections. |
-| Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviated by program as EnableGradientBasedCorrections. |
-| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviated by program as EnablePaintBasedCorrections. |
-| Enable Red-Eye※ | Enable or disable red eye correction. *button* Abbreviated by program as EnableRedEye. |
-| Enable Spot Removal※ | Enable or disable spot removal. *button* Abbreviated by program as EnableRetouch. |
-| Reset Radial Filters | Delete radial filter. *button* Abbreviated by program as ResetCircGrad. |
-| Reset Graduated Filters | Delete graduated filter. *button* Abbreviated by program as ResetGradient. |
-| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviated by program as ResetBrushing. |
-| Reset Red-Eye | Delete red eye correction. *button* Abbreviated by program as ResetRedeye. |
-| Reset Spot Removal | Delete spot removal. *button* Abbreviated by program as ResetSpotRem. |
-| Show Mask Overlay | Show or hide the mask overlay. *button* Abbreviated by program as ShowMaskOverlay. |
-| Overlay Color | Change Mask Overlay Color. *button* Abbreviated by program as CycleMaskOverlayColor. |
+| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: GraduatedFilter. |
+| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RadialFilter. |
+| Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
+| Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
+| Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
+| Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
+| Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
+| Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |
+| Local Adjustments Contrast (PV2010 and PV2012) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Contrast. |
+| Local Adjustments Highlights (PV2012) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Highlights. |
+| Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Shadows. |
+| Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Whites2012. |
+| Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Blacks2012. |
+| Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Clarity. |
+| Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Dehaze. |
+| Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Saturation. |
+| Local Adjustments Sharpness (PV2010 and PV2012) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Sharpness. |
+| Local Adjustments Luminence Noise Reduction (PV2012) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_LuminanceNoise. |
+| Local Adjustments Moire (PV2012) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Moire. |
+| Local Adjustments Defringe (PV2012) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Defringe. |
+| Local Toning Luminance (PV2010) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_ToningLuminance. |
+| Reset Local Adjustments Temp. (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Temperature. |
+| Reset Local Adjustments Tint (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Tint. |
+| Reset Local Adjustments Exposure (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Exposure. |
+| Reset Local Adjustments Contrast (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Contrast. |
+| Reset Local Adjustments Highlights (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Highlights. |
+| Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Shadows. |
+| Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Whites2012. |
+| Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Blacks2012. |
+| Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Clarity. |
+| Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Dehaze. |
+| Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Saturation. |
+| Reset Local Adjustments Sharpness (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Sharpness. |
+| Reset Local Adjustments Luminence Noise Reduction (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_LuminanceNoise. |
+| Reset Local Adjustments Moire (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Moire. |
+| Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Defringe. |
+| Reset Local Toning Luminance (PV2010) | Reset to default. *button* Abbreviation: Resetlocal_ToningLuminance. |
+| Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviation: EnableCircularGradientBasedCorrections. |
+| Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviation: EnableGradientBasedCorrections. |
+| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviation: EnablePaintBasedCorrections. |
+| Enable Red-Eye※ | Enable or disable red eye correction. *button* Abbreviation: EnableRedEye. |
+| Enable Spot Removal※ | Enable or disable spot removal. *button* Abbreviation: EnableRetouch. |
+| Reset Radial Filters | Delete radial filter. *button* Abbreviation: ResetCircGrad. |
+| Reset Graduated Filters | Delete graduated filter. *button* Abbreviation: ResetGradient. |
+| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: ResetBrushing. |
+| Reset Red-Eye | Delete red eye correction. *button* Abbreviation: ResetRedeye. |
+| Reset Spot Removal | Delete spot removal. *button* Abbreviation: ResetSpotRem. |
+| Show Mask Overlay | Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
+| Overlay Color | Change Mask Overlay Color. *button* Abbreviation: CycleMaskOverlayColor. |
+| Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: LocalPreset1. |
+| Local adjustments presets 2 | Use preset 2 for localized adjustments. *button* Abbreviation: LocalPreset2. |
+| Local adjustments presets 3 | Use preset 3 for localized adjustments. *button* Abbreviation: LocalPreset3. |
+| Local adjustments presets 4 | Use preset 4 for localized adjustments. *button* Abbreviation: LocalPreset4. |
+| Local adjustments presets 5 | Use preset 5 for localized adjustments. *button* Abbreviation: LocalPreset5. |
+| Local adjustments presets 6 | Use preset 6 for localized adjustments. *button* Abbreviation: LocalPreset6. |
+| Local adjustments presets 7 | Use preset 7 for localized adjustments. *button* Abbreviation: LocalPreset7. |
+| Local adjustments presets 8 | Use preset 8 for localized adjustments. *button* Abbreviation: LocalPreset8. |
 
 | Crop |  |
 | ---- | ---- |
-| Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviated by program as straightenAngle. |
-| Crop Angle※ | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. Abbreviated by program as CropAngle. |
-| Crop - Bottom※ | Adjust bottom of crop rectangle. Abbreviated by program as CropBottom. |
-| Crop - Left※ | Adjust left side of crop rectangle. Abbreviated by program as CropLeft. |
-| Crop - Right※ | Adjust right side of crop rectangle. Abbreviated by program as CropRight. |
-| Crop - Top※ | Adjust top of crop rectangle. Abbreviated by program as CropTop. |
-| Reset Crop | Reset the crop angle and frame for the current photo. *button* Abbreviated by program as ResetCrop. |
-| Reset Straighten Angle | Reset crop angle. *button* Abbreviated by program as ResetstraightenAngle. |
-| Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviated by program as CropOverlay. |
+| Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: straightenAngle. |
+| Crop Angle※ | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. Abbreviation: CropAngle. |
+| Crop - Bottom※ | Adjust bottom of crop rectangle. Abbreviation: CropBottom. |
+| Crop - Left※ | Adjust left side of crop rectangle. Abbreviation: CropLeft. |
+| Crop - Right※ | Adjust right side of crop rectangle. Abbreviation: CropRight. |
+| Crop - Top※ | Adjust top of crop rectangle. Abbreviation: CropTop. |
+| Reset Crop | Reset the crop angle and frame for the current photo. *button* Abbreviation: ResetCrop. |
+| Reset Straighten Angle | Reset crop angle. *button* Abbreviation: ResetstraightenAngle. |
+| Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: CropOverlay. |
 
 | Select Tools, Modules and Panels |  |
 | ---- | ---- |
-| Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviated by program as Loupe. |
-| Show Map | Switch to Map module. *button* Abbreviated by program as SwToMmap. |
-| Show Book | Switch to Book module. *button* Abbreviated by program as SwToMbook. |
-| Show Slideshow | Switch to Slideshow module. *button* Abbreviated by program as SwToMslideshow. |
-| Show Print | Switch to Print module. *button* Abbreviated by program as SwToMprint. |
-| Show Web | Switch to Web module. *button* Abbreviated by program as SwToMweb. |
+| Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviation: Loupe. |
+| Show Map | Switch to Map module. *button* Abbreviation: SwToMmap. |
+| Show Book | Switch to Book module. *button* Abbreviation: SwToMbook. |
+| Show Slideshow | Switch to Slideshow module. *button* Abbreviation: SwToMslideshow. |
+| Show Print | Switch to Print module. *button* Abbreviation: SwToMprint. |
+| Show Web | Switch to Web module. *button* Abbreviation: SwToMweb. |
 
 | Secondary Display |  |
 | ---- | ---- |
-| Secondary Display Loupe | Shows Loupe view on the secondary screen, or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviated by program as ShoScndVwloupe. |
-| Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen, or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviated by program as ShoScndVwlive_loupe. |
-| Secondary Display Locked Loupe | Shows Locked Loupe view on the secondary screen, or hides the secondary screen if Locked Loupe view was previously being shown. *button* Abbreviated by program as ShoScndVwlocked_loupe. |
-| Secondary Display Grid | Shows Grid view on the secondary screen, or hides the secondary screen if Grid view was previously being shown. *button* Abbreviated by program as ShoScndVwgrid. |
-| Secondary Display Compare | Shows Compare view on the secondary screen, or hides the secondary screen if Compare view was previously being shown. *button* Abbreviated by program as ShoScndVwcompare. |
-| Secondary Display Survey | Shows Survey view on the secondary screen, or hides the secondary screen if Survey view was previously being shown. *button* Abbreviated by program as ShoScndVwsurvey. |
-| Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviated by program as ShoScndVwslideshow. |
-| Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviated by program as ToggleScreenTwo. |
+| Secondary Display Loupe | Shows Loupe view on the secondary screen, or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: ShoScndVwloupe. |
+| Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen, or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: ShoScndVwlive_loupe. |
+| Secondary Display Locked Loupe | Shows Locked Loupe view on the secondary screen, or hides the secondary screen if Locked Loupe view was previously being shown. *button* Abbreviation: ShoScndVwlocked_loupe. |
+| Secondary Display Grid | Shows Grid view on the secondary screen, or hides the secondary screen if Grid view was previously being shown. *button* Abbreviation: ShoScndVwgrid. |
+| Secondary Display Compare | Shows Compare view on the secondary screen, or hides the secondary screen if Compare view was previously being shown. *button* Abbreviation: ShoScndVwcompare. |
+| Secondary Display Survey | Shows Survey view on the secondary screen, or hides the secondary screen if Survey view was previously being shown. *button* Abbreviation: ShoScndVwsurvey. |
+| Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: ShoScndVwslideshow. |
+| Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: ToggleScreenTwo. |
 
 | Profiles |  |
 | ---- | ---- |
-| Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviated by program as profile1. |
-| Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviated by program as profile2. |
-| Profile: 3 | Change to MIDI mapping profile 3. *button* Abbreviated by program as profile3. |
-| Profile: 4 | Change to MIDI mapping profile 4. *button* Abbreviated by program as profile4. |
-| Profile: 5 | Change to MIDI mapping profile 5. *button* Abbreviated by program as profile5. |
-| Profile: 6 | Change to MIDI mapping profile 6. *button* Abbreviated by program as profile6. |
-| Profile: 7 | Change to MIDI mapping profile 7. *button* Abbreviated by program as profile7. |
-| Profile: 8 | Change to MIDI mapping profile 8. *button* Abbreviated by program as profile8. |
-| Profile: 9 | Change to MIDI mapping profile 9. *button* Abbreviated by program as profile9. |
-| Profile: 10 | Change to MIDI mapping profile 10. *button* Abbreviated by program as profile10. |
-| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviated by program as FullRefresh. |
+| Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: profile1. |
+| Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: profile2. |
+| Profile: 3 | Change to MIDI mapping profile 3. *button* Abbreviation: profile3. |
+| Profile: 4 | Change to MIDI mapping profile 4. *button* Abbreviation: profile4. |
+| Profile: 5 | Change to MIDI mapping profile 5. *button* Abbreviation: profile5. |
+| Profile: 6 | Change to MIDI mapping profile 6. *button* Abbreviation: profile6. |
+| Profile: 7 | Change to MIDI mapping profile 7. *button* Abbreviation: profile7. |
+| Profile: 8 | Change to MIDI mapping profile 8. *button* Abbreviation: profile8. |
+| Profile: 9 | Change to MIDI mapping profile 9. *button* Abbreviation: profile9. |
+| Profile: 10 | Change to MIDI mapping profile 10. *button* Abbreviation: profile10. |
+| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: FullRefresh. |
