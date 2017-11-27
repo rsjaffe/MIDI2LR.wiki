@@ -153,6 +153,4 @@ Note that only commands that are for buttons are supported. Look for *button* on
 
 In this dialog you can assign local adjustment presets to be applied with one button press. in the app, these are localted under the Local Adjustments tab of the command assignment dialog, as *Local Adjustments Preset* 1 through 8.
 
-To set this up, first identify the file name of the local adjustment preset you want to use. Then, in the dialog, in the slot number you want to use for this preset, type in the filename. You can leave off the *.lrtemplate* extension if you wish. The name typed in the box must be an exact match to the file's name.
-
-After saving those assignments, go to the app and assign the corresponding *Local Adjustments Preset* to a button.
+In the slot number you want to use for this preset, select the preest from the dropdown list. After saving your assignments by pressing *OK* in the options dialog, go to the app and assign the corresponding *Local Adjustments Preset* to a button. For example, if you use slot 1 in the dialog, assign *Local adjustment presets 1* to a button.
