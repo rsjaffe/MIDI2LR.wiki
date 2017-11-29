@@ -1,8 +1,8 @@
-## version 2.5.0.2
+## version 2.5.0.3
 
 **Note:** If you've had Lightroom responsiveness issues when using MIDI2LR you definitely should update MIDI2LR.
 
-* Bug Fix: Series of commands was not accepting reset commands. It now should accept all commands that can be assigned to a button.
+* Bug Fix: Series of commands was not accepting reset commands. It now should accept all commands that can be assigned to a button. Also inserted pause between keystrokes and direct commands to allow synchronization (keystrokes are slower than direct commands).
 * Improvement: Lightroom is now much more responsive when adjusting certain things (e.g., crop boundaries) in Lightroom.
 * Improvement: Multiple internal code improvements. (see github commit log for more information)
 * New Capability: Now can load local adjustment presets files by button pushes.
@@ -11,13 +11,13 @@
 File Hashes
 
 * MIDI2LR.exe
-  * CRC32: 46F30C96
-  * MD5: 853B425C8A0DA30757BF50A13F2E8517
-  * SHA-1: 15B2D318869EA36F145A8D6825A10644142AC6BE
+  * CRC32: 4608C69F
+  * MD5: FFD527633FE46738FDEBC89B381918B3
+  * SHA-1: 9BAFF4D2C0BDFF74F7CA4252845F4B0948B9EE9A
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: F49E4022
-  * MD5: 3AE9A3BA0E8ECC42C34B2766D89A359A
-  * SHA-1: 21317BE85166A26A5B3B3F26829647B2696A2FA3
+  * CRC32: ED9FBF7A
+  * MD5: 119D8AA0BF6BDF66F5A7D9D2F47A32FB
+  * SHA-1: F1CDEB91C8ABF4B266C11DD4AD149D34DAE63B55
 
 ## version 2.4.0.2
 

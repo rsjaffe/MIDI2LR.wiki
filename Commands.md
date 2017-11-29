@@ -574,6 +574,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local adjustments presets 6 | Use preset 6 for localized adjustments. *button* Abbreviation: LocalPreset6. |
 | Local adjustments presets 7 | Use preset 7 for localized adjustments. *button* Abbreviation: LocalPreset7. |
 | Local adjustments presets 8 | Use preset 8 for localized adjustments. *button* Abbreviation: LocalPreset8. |
+| Local adjustments presets 9 | Use preset 9 for localized adjustments. *button* Abbreviation: LocalPreset9. |
+| Local adjustments presets 10 | Use preset 10 for localized adjustments. *button* Abbreviation: LocalPreset10. |
+| Local adjustments presets 11 | Use preset 11 for localized adjustments. *button* Abbreviation: LocalPreset11. |
+| Local adjustments presets 12 | Use preset 12 for localized adjustments. *button* Abbreviation: LocalPreset12. |
+| Local adjustments presets 13 | Use preset 13 for localized adjustments. *button* Abbreviation: LocalPreset13. |
+| Local adjustments presets 14 | Use preset 14 for localized adjustments. *button* Abbreviation: LocalPreset14. |
+| Local adjustments presets 15 | Use preset 15 for localized adjustments. *button* Abbreviation: LocalPreset15. |
+| Local adjustments presets 16 | Use preset 16 for localized adjustments. *button* Abbreviation: LocalPreset16. |
 
 | Crop |  |
 | ---- | ---- |
