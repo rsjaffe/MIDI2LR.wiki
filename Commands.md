@@ -8,61 +8,66 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Keyboard Shortcuts for User |  |
 | ---- | ---- |
-| Key 1 | Key 1. *button* Abbreviation: Key1. |
-| Key 2 | Key 2. *button* Abbreviation: Key2. |
-| Key 3 | Key 3. *button* Abbreviation: Key3. |
-| Key 4 | Key 4. *button* Abbreviation: Key4. |
-| Key 5 | Key 5. *button* Abbreviation: Key5. |
-| Key 6 | Key 6. *button* Abbreviation: Key6. |
-| Key 7 | Key 7. *button* Abbreviation: Key7. |
-| Key 8 | Key 8. *button* Abbreviation: Key8. |
-| Key 9 | Key 9. *button* Abbreviation: Key9. |
-| Key 10 | Key 10. *button* Abbreviation: Key10. |
-| Key 11 | Key 11. *button* Abbreviation: Key11. |
-| Key 12 | Key 12. *button* Abbreviation: Key12. |
-| Key 13 | Key 13. *button* Abbreviation: Key13. |
-| Key 14 | Key 14. *button* Abbreviation: Key14. |
-| Key 15 | Key 15. *button* Abbreviation: Key15. |
-| Key 16 | Key 16. *button* Abbreviation: Key16. |
-| Key 17 | Key 17. *button* Abbreviation: Key17. |
-| Key 18 | Key 18. *button* Abbreviation: Key18. |
-| Key 19 | Key 19. *button* Abbreviation: Key19. |
-| Key 20 | Key 20. *button* Abbreviation: Key20. |
-| Key 21 | Key 21. *button* Abbreviation: Key21. |
-| Key 22 | Key 22. *button* Abbreviation: Key22. |
-| Key 23 | Key 23. *button* Abbreviation: Key23. |
-| Key 24 | Key 24. *button* Abbreviation: Key24. |
-| Key 25 | Key 25. *button* Abbreviation: Key25. |
-| Key 26 | Key 26. *button* Abbreviation: Key26. |
-| Key 27 | Key 27. *button* Abbreviation: Key27. |
-| Key 28 | Key 28. *button* Abbreviation: Key28. |
-| Key 29 | Key 29. *button* Abbreviation: Key29. |
-| Key 30 | Key 30. *button* Abbreviation: Key30. |
-| Key 31 | Key 31. *button* Abbreviation: Key31. |
-| Key 32 | Key 32. *button* Abbreviation: Key32. |
-| Key 33 | Key 33. *button* Abbreviation: Key33. |
-| Key 34 | Key 34. *button* Abbreviation: Key34. |
-| Key 35 | Key 35. *button* Abbreviation: Key35. |
-| Key 36 | Key 36. *button* Abbreviation: Key36. |
-| Key 37 | Key 37. *button* Abbreviation: Key37. |
-| Key 38 | Key 38. *button* Abbreviation: Key38. |
-| Key 39 | Key 39. *button* Abbreviation: Key39. |
-| Key 40 | Key 40. *button* Abbreviation: Key40. |
+| Key 1 | Key 1. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key1. |
+| Key 2 | Key 2. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key2. |
+| Key 3 | Key 3. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key3. |
+| Key 4 | Key 4. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key4. |
+| Key 5 | Key 5. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key5. |
+| Key 6 | Key 6. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key6. |
+| Key 7 | Key 7. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key7. |
+| Key 8 | Key 8. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key8. |
+| Key 9 | Key 9. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key9. |
+| Key 10 | Key 10. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key10. |
+| Key 11 | Key 11. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key11. |
+| Key 12 | Key 12. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key12. |
+| Key 13 | Key 13. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key13. |
+| Key 14 | Key 14. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key14. |
+| Key 15 | Key 15. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key15. |
+| Key 16 | Key 16. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key16. |
+| Key 17 | Key 17. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key17. |
+| Key 18 | Key 18. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key18. |
+| Key 19 | Key 19. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key19. |
+| Key 20 | Key 20. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key20. |
+| Key 21 | Key 21. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key21. |
+| Key 22 | Key 22. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key22. |
+| Key 23 | Key 23. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key23. |
+| Key 24 | Key 24. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key24. |
+| Key 25 | Key 25. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key25. |
+| Key 26 | Key 26. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key26. |
+| Key 27 | Key 27. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key27. |
+| Key 28 | Key 28. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key28. |
+| Key 29 | Key 29. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key29. |
+| Key 30 | Key 30. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key30. |
+| Key 31 | Key 31. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key31. |
+| Key 32 | Key 32. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key32. |
+| Key 33 | Key 33. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key33. |
+| Key 34 | Key 34. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key34. |
+| Key 35 | Key 35. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key35. |
+| Key 36 | Key 36. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key36. |
+| Key 37 | Key 37. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key37. |
+| Key 38 | Key 38. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key38. |
+| Key 39 | Key 39. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key39. |
+| Key 40 | Key 40. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key40. |
+| Key 32 – Key 31 | Turning knob clockwise sends Key32 signals to Lightroom, counterclockwise Key31. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key32Key31. |
+| Key 34 – Key 33 | Turning knob clockwise sends Key34 signals to Lightroom, counterclockwise Key33. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key34Key33. |
+| Key 36 – Key 35 | Turning knob clockwise sends Key36 signals to Lightroom, counterclockwise Key35. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key36Key35. |
+| Key 38 – Key 37 | Turning knob clockwise sends Key38 signals to Lightroom, counterclockwise Key37. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key38Key37. |
+| Key 40 – Key 39 | Turning knob clockwise sends Key40 signals to Lightroom, counterclockwise Key39. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key40Key39. |
 
 | Library filter |  |
 | ---- | ---- |
-| Library filter 1 | Library filter 1. *button* Abbreviation: Filter_1. |
-| Library filter 2 | Library filter 2. *button* Abbreviation: Filter_2. |
-| Library filter 3 | Library filter 3. *button* Abbreviation: Filter_3. |
-| Library filter 4 | Library filter 4. *button* Abbreviation: Filter_4. |
-| Library filter 5 | Library filter 5. *button* Abbreviation: Filter_5. |
-| Library filter 6 | Library filter 6. *button* Abbreviation: Filter_6. |
-| Library filter 7 | Library filter 7. *button* Abbreviation: Filter_7. |
-| Library filter 8 | Library filter 8. *button* Abbreviation: Filter_8. |
-| Library filter 9 | Library filter 9. *button* Abbreviation: Filter_9. |
-| Library filter 10 | Library filter 10. *button* Abbreviation: Filter_10. |
-| Library filter 11 | Library filter 11. *button* Abbreviation: Filter_11. |
-| Library filter 12 | Library filter 12. *button* Abbreviation: Filter_12. |
+| Library filter 1 | Library filter 1. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_1. |
+| Library filter 2 | Library filter 2. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_2. |
+| Library filter 3 | Library filter 3. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_3. |
+| Library filter 4 | Library filter 4. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_4. |
+| Library filter 5 | Library filter 5. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_5. |
+| Library filter 6 | Library filter 6. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_6. |
+| Library filter 7 | Library filter 7. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_7. |
+| Library filter 8 | Library filter 8. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_8. |
+| Library filter 9 | Library filter 9. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_9. |
+| Library filter 10 | Library filter 10. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_10. |
+| Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_11. |
+| Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_12. |
 
 | General |  |
 | ---- | ---- |
@@ -71,23 +76,27 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviation: ShoVwcompare. |
 | Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviation: ShoVwsurvey. |
 | Enable/Disable Zoom | *button* Abbreviation: ToggleZoomOffOn. |
+| Zoom In Some Zoom Out Some | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomInOut. |
+| Zoom Out Some Zoom In Some | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomOutIn. |
 | Zoom In | *button* Abbreviation: ZoomInLargeStep. |
 | Zoom In Some | *button* Abbreviation: ZoomInSmallStep. |
 | Zoom Out Some | *button* Abbreviation: ZoomOutSmallStep. |
 | Zoom Out | *button* Abbreviation: ZoomOutLargeStep. |
+| Add to Selection Left Right | Extend selection to right or left. Turning knob clockwise sends select Right signals to Lightroom, counterclockwise select Left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: SelectRightLeft. |
 | Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: Select1Left. |
 | Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: Select1Right. |
+| Next Photo — Previous Photo | Move to next or previous photo. Turning knob clockwise sends Next signals to Lightroom, counterclockwise Previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: NextPrev. |
 | Next Photo | *button* Abbreviation: Next. |
 | Previous Photo | *button* Abbreviation: Prev. |
-| Series of commands 1 | Sends a series of button commands. *button* Abbreviation: ActionSeries1. |
-| Series of commands 2 | Sends a series of button commands. *button* Abbreviation: ActionSeries2. |
-| Series of commands 3 | Sends a series of button commands. *button* Abbreviation: ActionSeries3. |
-| Series of commands 4 | Sends a series of button commands. *button* Abbreviation: ActionSeries4. |
-| Series of commands 5 | Sends a series of button commands. *button* Abbreviation: ActionSeries5. |
-| Series of commands 6 | Sends a series of button commands. *button* Abbreviation: ActionSeries6. |
-| Series of commands 7 | Sends a series of button commands. *button* Abbreviation: ActionSeries7. |
-| Series of commands 8 | Sends a series of button commands. *button* Abbreviation: ActionSeries8. |
-| Series of commands 9 | Sends a series of button commands. *button* Abbreviation: ActionSeries9. |
+| Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries1. |
+| Series of commands 2 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries2. |
+| Series of commands 3 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries3. |
+| Series of commands 4 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries4. |
+| Series of commands 5 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries5. |
+| Series of commands 6 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries6. |
+| Series of commands 7 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries7. |
+| Series of commands 8 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries8. |
+| Series of commands 9 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries9. |
 
 | Library |  |
 | ---- | ---- |
@@ -121,8 +130,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: VirtualCopy. |
 | Reset Settings | Reset to defaults. *button* Abbreviation: ResetAll. |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: ResetLast. |
+| More – Less Last Modified | Increments or decrements the last parameter that was adjusted by an encoder or fader. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeLastDevelopParameter. |
 | Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: IncrementLastDevelopParameter. |
 | Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: DecrementLastDevelopParameter. |
+| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeCurrentSlider. |
+| More | Increases the selected develop slider. *button* Abbreviation: SliderIncrease. |
+| Less | Decreases the selected develop slider. *button* Abbreviation: SliderDecrease. |
+| Redo – Undo | Turning knob clockwise sends Redo signals to Lightroom, counterclockwise Undo. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
 | Undo | *button* Abbreviation: Undo. |
 | Redo | *button* Abbreviation: Redo. |
 | Primary Display Before/After Left/Right | *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
@@ -522,6 +536,12 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
+| Brush — Size | Change adjustment brush size. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeBrushSize. |
+| Brush — Size — smaller | Reduce adjustment brush size. *button* Abbreviation: BrushSizeSmaller. |
+| Brush — Size — larger | Increase adjustment brush size. *button* Abbreviation: BrushSizeLarger. |
+| Brush — Feather | Change adjustment brush feather size. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeFeatherSize. |
+| Brush — Feather — smaller | Reduce adjustment brush feather. *button* Abbreviation: BrushFeatherSmaller. |
+| Brush — Feather — larger | Increase adjustment brush feather. *button* Abbreviation: BrushFeatherLarger. |
 | Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
 | Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
 | Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |
