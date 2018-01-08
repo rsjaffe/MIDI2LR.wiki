@@ -1,4 +1,4 @@
-**WARNING**: The new Lightroom Classic CC 2018 release has an ugly bug. MIDI2LR won't work properly unless the language for Lightroom is set to English, German, or Swedish. Temporary fix for users of other languages is to set your language to English, German, or Swedish. Adobe has acknowledged the bug and is working on fixing it. Version 7.0.2 should have the fix.
+**WARNING**: The new Lightroom Classic CC 2018 release has an ugly bug. MIDI2LR won't work properly unless the language for Lightroom is set to English, German, or Swedish. Temporary fix for users of other languages is to set your language to English, German, or Swedish. Adobe has acknowledged the bug and is working on fixing it. Version 7.1 should have the fix.
 
 ## On this Page
 [Prerequisites](#prerequisites) | [Version History](#version-history) | [Installation](#installation) | [Instructions](#instructions) | [Updating from a Previous Version](#updating-from-a-previous-version) | [Faq/Known Issues](#faqknown-issues)
