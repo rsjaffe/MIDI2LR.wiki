@@ -29,6 +29,7 @@ The rest of this wiki has details about the various software features. [There ar
 5. Start Lightroom
 
 # FAQ/Known Issues
+1. **Lightroom doesn't read keyboard shortcuts or app crashes when sending shortcut.** When using Lightroom with a keyboard that does not match the Lightroom language setting, some keyboard shortcuts send by MIDI2LR may be ignored by Lightroom. For example the \ (backslash) shortcut for *Before/After* does not function with a German-language keyboard if Lightroom is set to use English. For Lightroom with English setting this can be fixed by creating a *TranslatedStrings_Lr_en_US.txt* resource file to change the keyboard shortcuts. For more information see: https://www.lightroomqueen.com/custom-keyboard-shortcuts/.
 1. **App can't connect to Lightroom**. Before trying to debug this, check your Lightroom version. MIDI2LR only runs on Lightroom 6/CC or later. Then, check your firewall. MIDI2LR uses ports 58763 and 58764 on localhost (127.0.0.1) to communicate between the application and the plugin.
 1. **Motorized faders stop working** after upgrading MIDI2LR. Closing the MIDI2LR app then restarting Lightroom should fix this. This is a Lightroom issue.
 2. **Motorized faders move slightly when new picture selected**. This appears to be due to the effect of rounding off the values, and so far I have been unable to stop that from happening.
