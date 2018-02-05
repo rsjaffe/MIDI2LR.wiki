@@ -118,14 +118,6 @@ And it assumes that, when it sends an updated value to the MIDI control surface,
 
 #### How this becomes a problem
 
-When you switch layers, the MIDI control surface does not remember the values from a prior layer. So, when you switch from A to B then B to A, the prior settings for the A knobs are lost by the control surface. This means that the knob is out of sync with MIDI2LR, and won't work until you turn it past the current photo's settings ("pickup mode")--this is so that you won't have massive unexpected changes caused by the knob being out of sync.
-
-Also, when you are in layer B, MIDI2LR is sending back information on what has changed on layer A, but your control surface is ignoring it. MIDI2LR doesn't know that.
+Some MIDI control surfaces (e.g., X-Touch Mini) ignores updates to hidden controls. So, when you switch from A to B then B to A, the old settings for the A knobs are used, not the most recent values. This means that the knob is out of sync with MIDI2LR, and won't work until you turn it past the current photo's settings ("pickup mode")--this is so that you won't have massive unexpected changes caused by the knob being out of sync.
 
 Finally, a layer switch could trigger MIDI2LR to do a full update, but I don't know if the x-touch mini could be programmed to send a notification when layers change. If it doesn't send a notification, MIDI2LR has no idea that it needs to do an update.
-
-### Potential solutions
-
-If the x-touch mini can send a notification when changing layers, this problem can be easily solved, by mapping the notification to a "full update". Does the x-touch mini have this capability?
-
-If not, we'll have to add a "full update" command to MIDI2LR, and you'll have to click the button associated with that command to cause an update.
