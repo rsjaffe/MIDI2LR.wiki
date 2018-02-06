@@ -1,11 +1,11 @@
-## version 2.7.0.2
+## version 2.7.0.3
 
 Major new feature: keywords. See https://github.com/rsjaffe/MIDI2LR/wiki/Keywords for details.
 
 * Bug fix. MIDI2LR can now be installed in non-ascii file paths.
 * Bug fix. Digits (0-9) can now be used as keyboard shortcuts.
 * Improvement. Labels on Profiles dialog easier to read.
-* Improvement. Brush and feather can be used for dust tool as well as localized adjustments.
+* Improvement. Brush and feather can be used for dust tool, gradient and circular gradient as well as localized adjustments. **Caution**. In gradient and circular gradient, be sure that you have activated the brush in the Lightroom interface before using this MIDI command. MIDI2LR sends keyboard sequences to Lightroom to control the brush, and if the brush hasn't been selected, you'll get unexpected results.
 * Improvement. MIDI2LR app had been discarding (intentionally) commands that came to it too fast to process completely before the next one. Now it uses an asynchronous queue and gets to all the commands it receives.
 * New capability. A button can assign a specific keyword to a photo.
 
@@ -14,13 +14,13 @@ Selective copy and paste is removed from the application menus. Adobe keeps chan
 
 File hashes
 * MIDI2LR.exe
-  * CRC32: 79863826
-  * MD5: E04C89C03E6F176672EF7353B55EA701
-  * SHA-1: ED0856ADEB67BB02F4611896A0A2A0E90E88F3AB
+  * CRC32: BEF1B80E
+  * MD5: 5C11360F349BE142570CBD13852B8BA4
+  * SHA-1: 03C993AC76B11058DEDD1AC1F8125500E4A9DDF8
 * MIDI2LR.app/Contents/MacOS/MIDI2LR
-  * CRC32: 75B5C3A6
-  * MD5: 30E3BCFD50D960D2873BBC143389F72C
-  * SHA-1: D8BA7D8C571DE1D1E4D9B7578F978BA7D7B9F2A7
+  * CRC32: 929B1E1C
+  * MD5: 915A0B2DD19F99A89F3F491B4F73046D
+  * SHA-1: 92558ED3E2BC4492770A660CB92D29732CE9A8C7
 
 ## version 2.6.0.14
 
