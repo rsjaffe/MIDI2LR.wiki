@@ -124,9 +124,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Develop | Switch to Develop module. *button* Abbreviation: SwToMdevelop. |
 | Lightroom Copy Settings | Lightroom Copy (open the selection box). *button* Abbreviation: LRCopy. |
 | Lightroom Paste Settings | Lightroom Paste. *button* Abbreviation: LRPaste. |
-| Copy Settings | Copies all develop settings. Application will remember last copy operation and use that for all paste operations until a new *Copy Settings* is done or the application is restarted. *button* Abbreviation: CopySettings. |
-| Paste Settings | Pastes all develop settings. *button* Abbreviation: PasteSettings. |
-| Paste Selected Settings | Pastes only those settings checked in the **Options—Paste Selections** dialog. *button* Abbreviation: PasteSelectedSettings. |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: VirtualCopy. |
 | Reset Settings | Reset to defaults. *button* Abbreviation: ResetAll. |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: ResetLast. |
@@ -185,7 +182,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Tone Curve |  |
 | ---- | ---- |
 | Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: RevealPanelTone. |
-| Enable Tone Curve※ | Enable or disable tone curve. *button* Abbreviation: EnableToneCurve. |
 | Dark Tones | Adjust darks. Abbreviation: ParametricDarks. |
 | Light Tones | Adjust lights. Abbreviation: ParametricLights. |
 | Shadow Tones | Adjust shadows. Abbreviation: ParametricShadows. |
@@ -529,6 +525,25 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Develop Preset 79 | Apply preset 79 to active photo only. *button* Abbreviation: Preset_79. |
 | Develop Preset 80 | Apply preset 80 to active photo only. *button* Abbreviation: Preset_80. |
 
+| Keywords |  |
+| ---- | ---- |
+| Keyword 1 | Apply keyword 1 to active photo only. *button* Abbreviation: Keyword1. |
+| Keyword 2 | Apply keyword 2 to active photo only. *button* Abbreviation: Keyword2. |
+| Keyword 3 | Apply keyword 3 to active photo only. *button* Abbreviation: Keyword3. |
+| Keyword 4 | Apply keyword 4 to active photo only. *button* Abbreviation: Keyword4. |
+| Keyword 5 | Apply keyword 5 to active photo only. *button* Abbreviation: Keyword5. |
+| Keyword 6 | Apply keyword 6 to active photo only. *button* Abbreviation: Keyword6. |
+| Keyword 7 | Apply keyword 7 to active photo only. *button* Abbreviation: Keyword7. |
+| Keyword 8 | Apply keyword 8 to active photo only. *button* Abbreviation: Keyword8. |
+| Keyword 9 | Apply keyword 9 to active photo only. *button* Abbreviation: Keyword9. |
+| Keyword 10 | Apply keyword 10 to active photo only. *button* Abbreviation: Keyword10. |
+| Keyword 11 | Apply keyword 11 to active photo only. *button* Abbreviation: Keyword11. |
+| Keyword 12 | Apply keyword 12 to active photo only. *button* Abbreviation: Keyword12. |
+| Keyword 13 | Apply keyword 13 to active photo only. *button* Abbreviation: Keyword13. |
+| Keyword 14 | Apply keyword 14 to active photo only. *button* Abbreviation: Keyword14. |
+| Keyword 15 | Apply keyword 15 to active photo only. *button* Abbreviation: Keyword15. |
+| Keyword 16 | Apply keyword 16 to active photo only. *button* Abbreviation: Keyword16. |
+
 | Local Adjustments |  |
 | ---- | ---- |
 | Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: GraduatedFilter. |
@@ -536,12 +551,12 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
-| Brush — Size | Change adjustment brush size. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeBrushSize. |
-| Brush — Size — smaller | Reduce adjustment brush size. *button* Abbreviation: BrushSizeSmaller. |
-| Brush — Size — larger | Increase adjustment brush size. *button* Abbreviation: BrushSizeLarger. |
-| Brush — Feather | Change adjustment brush feather size. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeFeatherSize. |
-| Brush — Feather — smaller | Reduce adjustment brush feather. *button* Abbreviation: BrushFeatherSmaller. |
-| Brush — Feather — larger | Increase adjustment brush feather. *button* Abbreviation: BrushFeatherLarger. |
+| Brush — Size | Change adjustment brush size. This works with spot, gradient, radial filter and localized adjustment tools. Caution, with gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeBrushSize. |
+| Brush — Size — smaller | Reduce adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. Caution, with gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeSmaller. |
+| Brush — Size — larger | Increase adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. Caution, with gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeLarger. |
+| Brush — Feather | Change adjustment brush feather size.  This works with spot, gradient, radial filter and localized adjustment tools. Caution, with gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeFeatherSize. |
+| Brush — Feather — smaller | Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. Caution, with gradient and radial filter, make sure *brush* is selected when using this command.  *button* Abbreviation: BrushFeatherSmaller. |
+| Brush — Feather — larger | Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. Caution, with gradient and radial filter, make sure *brush* is selected when using this command.  *button* Abbreviation: BrushFeatherLarger. |
 | Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
 | Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
 | Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |

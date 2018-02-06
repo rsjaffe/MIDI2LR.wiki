@@ -1,3 +1,27 @@
+## version 2.7.0.2
+
+Major new feature: keywords. See https://github.com/rsjaffe/MIDI2LR/wiki/Keywords for details.
+
+* Bug fix. MIDI2LR can now be installed in non-ascii file paths.
+* Bug fix. Digits (0-9) can now be used as keyboard shortcuts.
+* Improvement. Labels on Profiles dialog easier to read.
+* Improvement. Brush and feather can be used for dust tool as well as localized adjustments.
+* Improvement. MIDI2LR app had been discarding (intentionally) commands that came to it too fast to process completely before the next one. Now it uses an asynchronous queue and gets to all the commands it receives.
+* New capability. A button can assign a specific keyword to a photo.
+
+## Important Note
+Selective copy and paste is removed from the application menus. Adobe keeps changing the parameters involved and does not document them, so it is impossible to keep this working correctly. Also, this feature was initially placed in MIDI2LR before we had the capability to send keystrokes to Lightroom. Now you can use Lightroom copy and paste commands in MIDI2LR to get similar functionality. If you are already using selective copy and paste, it will work in this version, though you won't be able to change the paste selections.
+
+File hashes
+* MIDI2LR.exe
+  * CRC32: 79863826
+  * MD5: E04C89C03E6F176672EF7353B55EA701
+  * SHA-1: ED0856ADEB67BB02F4611896A0A2A0E90E88F3AB
+* MIDI2LR.app/Contents/MacOS/MIDI2LR
+  * CRC32: 75B5C3A6
+  * MD5: 30E3BCFD50D960D2873BBC143389F72C
+  * SHA-1: D8BA7D8C571DE1D1E4D9B7578F978BA7D7B9F2A7
+
 ## version 2.6.0.14
 
 Major new feature. Repeated actions. See description below and documentation in the wiki.
