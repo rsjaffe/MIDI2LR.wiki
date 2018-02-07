@@ -1,4 +1,3 @@
-# Keywords
 Now you can assign a keyword to a button.
 
 ## In Lightroom
