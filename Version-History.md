@@ -1,4 +1,4 @@
-## version 2.8.0.2
+## version 2.8.1.0
 
 **Special note.** Lightroom 7.3 has bugs causing the following problems.
 * Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked. This is a Lightroom bug.
@@ -7,7 +7,7 @@
 Changes in this version
 * New feature. Added button on app to stop sending messages to Lightroom. This makes it easier to reassign buttons. Connection indicator will be yellow when message sending is stopped. When message sending is restarted, MIDI2LR will refresh the controller.
 * New feature. System info option in lightroom plugin menu to make debugging easier.
-* Bug fix. Custom controller settings (e.g., relative controller) now properly saved.
+* Bug fix. Custom controller settings (e.g., relative controller) now properly saved. MacOS users with Unicode in their file paths will still have issues. While this will be fixed in a later version, for now you can use custom controller settings by installing in a path without Unicode in it.
 * Bug fix. Improved concurrency handling so app shouldn't crash any more when confronted with lots of MIDI knob twiddling or Lightroom slider moving.
 * Bug fix. Avoid crash when command not in map. Will now show warning dialog first time unrecognized command found in a profile file.
 * Bug fix. Minor Juce errors fixed (only shows up in debug mode).
@@ -15,14 +15,15 @@ Changes in this version
 * Tool updates. gsl, concurrentqueue.
 
 File hashes for installers.
+File hashes for installers.
 * Windows.
-  * CRC32. F57E961B
-  * MD5. E1215B13B6F2BEB49AAB72F0F2118512
-  * SHA-1. CC1DDDE3205CCB636A2B63E346F3248F9574353C
+  * CRC32: BFDB6DB5
+  * MD5: 90AC0CC8999C2F6498AA8D1F3732CD91
+  * SHA-1: 448B397F3D9010E08FF922BE664F073B2E39D31B
 * MacOS
-  * CRC32. F1DFBA95
-  * MD5. 14F5FCDB668C2CCB992BE239EA645ACD
-  * SHA-1. A7439B2BD5BB8825180D0AD2CFE39CD21ED7BCB4
+  * CRC32: 4B6A8C8F
+  * MD5: B46057FF416884E0AA900581947B53A6
+  * SHA-1: 5E45E47CD9BE30D07D991178E82E86BBE118FF5C
 
 ## version 2.7.0.4
 
