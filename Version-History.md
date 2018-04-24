@@ -1,3 +1,29 @@
+## version 2.8.0.2
+
+**Special note.** Lightroom 7.3 has bugs causing the following problems.
+* Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked. This is a Lightroom bug.
+* Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset. This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
+
+Changes in this version
+* New feature. Added button on app to stop sending messages to Lightroom. This makes it easier to reassign buttons. Connection indicator will be yellow when message sending is stopped. When message sending is restarted, MIDI2LR will refresh the controller.
+* New feature. System info option in lightroom plugin menu to make debugging easier.
+* Bug fix. Custom controller settings (e.g., relative controller) now properly saved.
+* Bug fix. Improved concurrency handling so app shouldn't crash any more when confronted with lots of MIDI knob twiddling or Lightroom slider moving.
+* Bug fix. Avoid crash when command not in map. Will now show warning dialog first time unrecognized command found in a profile file.
+* Bug fix. Minor Juce errors fixed (only shows up in debug mode).
+* Bug fix. Added *settings.bin* to uninstaller so it doesn't get overwritten accidentally when reverting an install.
+* Tool updates. gsl, concurrentqueue.
+
+File hashes for installers.
+* Windows.
+  * CRC32. F57E961B
+  * MD5. E1215B13B6F2BEB49AAB72F0F2118512
+  * SHA-1. CC1DDDE3205CCB636A2B63E346F3248F9574353C
+* MacOS
+  * CRC32. F1DFBA95
+  * MD5. 14F5FCDB668C2CCB992BE239EA645ACD
+  * SHA-1. A7439B2BD5BB8825180D0AD2CFE39CD21ED7BCB4
+
 ## version 2.7.0.4
 
 Major new feature: keywords. See https://github.com/rsjaffe/MIDI2LR/wiki/Keywords for details.
