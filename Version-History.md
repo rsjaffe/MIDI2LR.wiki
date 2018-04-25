@@ -13,6 +13,7 @@ Changes in this version
 * Bug fix. Minor Juce errors fixed (only shows up in debug mode).
 * Bug fix. Added *settings.bin* to uninstaller so it doesn't get overwritten accidentally when reverting an install.
 * Tool updates. gsl, concurrentqueue.
+* Improvement. MacOS installer now 64bit.
 
 File hashes for installers.
 File hashes for installers.
