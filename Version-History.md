@@ -16,7 +16,6 @@ Changes in this version
 * Improvement. MacOS installer now 64bit.
 
 File hashes for installers.
-File hashes for installers.
 * Windows.
   * CRC32: BFDB6DB5
   * MD5: 90AC0CC8999C2F6498AA8D1F3732CD91
