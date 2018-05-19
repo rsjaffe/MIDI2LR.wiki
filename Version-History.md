@@ -21,10 +21,6 @@ File hashes for installers.
 
 ## version 2.8.1.0
 
-**Special note.** Lightroom 7.3 has bugs causing the following problems.
-* Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked. This is a Lightroom bug.
-* Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset. This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
-
 Changes in this version
 * New feature. Added button on app to stop sending messages to Lightroom. This makes it easier to reassign buttons. Connection indicator will be yellow when message sending is stopped. When message sending is restarted, MIDI2LR will refresh the controller.
 * New feature. System info option in lightroom plugin menu to make debugging easier.
