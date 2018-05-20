@@ -1,4 +1,4 @@
-## version 2.9.0.0
+## version 2.9.0.1
 
 **Special note.** Lightroom 7.3 and 7.3.1 has bugs causing the following problems.
 * **Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked.** This is a Lightroom bug.
@@ -7,17 +7,20 @@
 Changes in this version
 * New feature. Added control key to mac keycode choices. Note for Mac users: if you save your settings in this version, command key shortcuts will not work when you first open a *previous* version of MIDI2LR (I had to reassign the command key value to control keys and add a new command key value for saved settings). If you must revert to an earlier version, just edit the key assignments in the plugin to fix.
 * Bug fix. Crash on profile change. Was a concurrency issue with the program's message queue.
+* Bug fix. Build 0 of this version did not handle translation to mac keystokes correctly for certain saved shortcuts.
 * Improvement. Added more camera calibration settings and updated the translation strings. Note: as always, these are undocumented Adobe features and may not work as expected.
+* Improvement. Lua code compiled for faster loading. Can use lua source instead if you want to edit something.
+* Improvement. Installer now can be run in user's language.
 
 File hashes for installers.
 * Windows.
-  * CRC32: EC5DE12B
-  * MD5: 6728C955D25AF8AA22B6AFAFCF7E88E4
-  * SHA-1: DEB32FF0DA9E3C577DDFF13387EF6BFD6974E26E
+  * CRC32: F0CEE3F5
+  * MD5: D06BD75BCDC516128A017E18FA8861F9
+  * SHA-1: 5C83A0B4EB72C2AF5A6B66CA2E77E5C5F158935C
 * MacOS
-  * CRC32: 57046A90
-  * MD5: 7303A0C95A8D16442B61B10B77C7A55A
-  * SHA-1: BD09606742A68825CF9C3A2CB833A595B7E7902A
+  * CRC32: 8A0F9E75
+  * MD5: 943ABB1466F28581567868F15606F28C
+  * SHA-1: D2D61368FE2A024BE7E0F3C6D8F083C7088B4C90
 
 ## version 2.8.1.0
 
