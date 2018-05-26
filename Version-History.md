@@ -1,6 +1,6 @@
 ## version 2.9.0.3
 
-**Special note.** Lightroom 7.3 and 7.3.1 has bugs causing the following problems.
+**Special note.** Lightroom 7.3 and 7.3.1 have bugs causing the following problems.
 * **Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked.** This is a Lightroom bug.
 * **Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset.** This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
 
