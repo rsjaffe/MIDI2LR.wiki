@@ -71,22 +71,6 @@ All files tested will share the same Contrast limit, because MIDI2LR only looks 
 
 Whenever you're in doubt about whether a particular type of image has the appropriate ranges set, just open up the Options dialog and take a look.
 
-#### Customizing the limits dialog
-
-The limits dialog defaults to showing only **Temperature**, **Tint**, **Exposure** and **Straighten Angle**. It is very easy to experiment with other parameter limits as well. First, on the **[Limits: Available Parameters page of the wiki](https://github.com/rsjaffe/MIDI2LR/wiki/Limits-Available-Parameters)**, find the adjustment for which you want to set limits. Copy down the exact spelling and capitalization of the control. Then, using a text editor, open up Limits.lua from the plugin directory. Mac users need to open up the MIDI2LR.lrplugin package to get to the Limits.lua file (right click or control click on MIDI2LR.lrplugin). Near the top of the file you will see the following code:
-```lua
---hidden 
-local DisplayOrder           = {'Temperature','Tint','Exposure','straightenAngle'}
-```
-
-Add an adjustment by placing a comma immediately after 'straightenAngle' then typing the name of the adjustment enclosed in quote marks. You can add as many parameters as you wish. Just remember to have a comma between each item and quote marks around each name. The closing } comes after the last limit. The order of limit controls in the dialog box will be controlled by the order of the words in this list. Save the file, close and restart Lightroom, and your new set of limits should be active. Please contact me if any of these other adjustment limits are particularly useful, as we can include them in subsequent releases.
-
-For example, if you wanted to add *Vibrance* limits, the lines in Limits.lua after editing would be:
-```lua
---hidden 
-local DisplayOrder           = {'Temperature','Tint','Exposure','straightenAngle','Vibrance'}
-```
-
 ### Show status and activity
 
 If you enable the **Show Status and Activity** checkbox, each time you adjust a slider or knob, the name of the control and the current value will be temporarily displayed on the Lightroom Screen in a small overlay of the picture. If the control is being ignored because Pickup Mode is enabled and the control is too far from the current setting, the current setting will also be displayed, to the right of the control value. This makes it easier to see which direction the control has to be moved to enable pickup.
