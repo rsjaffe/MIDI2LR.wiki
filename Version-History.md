@@ -7,7 +7,6 @@
 Changes in this version
 * New feature. Added control key to mac keycode choices. Note for Mac users: if you save your settings in this version, command key shortcuts will not work when you first open a *previous* version of MIDI2LR (I had to reassign the command key value to control keys and add a new command key value for saved settings). If you must revert to an earlier version, just edit the key assignments in the plugin to fix.
 * Bug fix. Crash on profile change. Was a concurrency issue with the program's message queue.
-* Bug fix. Builds 0 and 1 of this version did not handle translation to mac keystokes correctly for certain saved shortcuts. Builds  1 2 had error in keyboard shortcuts lua code that have been fixed.
 * Improvement. Added more camera calibration settings and updated the translation strings. Note: as always, these are undocumented Adobe features and may not work as expected.
 * Improvement. Lua code compiled for faster loading. Can use lua source instead if you want to edit something.
 * Improvement. Installer now can be run in user's language.
