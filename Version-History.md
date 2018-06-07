@@ -1,8 +1,22 @@
-## version 2.9.0.3
+## version 2.9.1.1
 
 **Special note.** Lightroom 7.3 and 7.3.1 have bugs causing the following problems.
 * **Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked.** This is a Lightroom bug.
 * **Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset.** This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
+
+**This version is a bug fix only** for version 2.9.0 and 2.8. Fixes a crash on Windows machines on startup or soon after startup.
+
+File hashes for installers.
+* Windows.
+  * CRC32: EC58D8C4
+  * MD5: 611E40780411DFF6C818FAF0A7E50C1E
+  * SHA-1: 67E6E3B3172ABA0AA401831B2B6C38BA5E632C22
+* MacOS
+  * CRC32: 30B472B4
+  * MD5: 5AF250498B431AE1A27FA9DC1227D259
+  * SHA-1: 44BE0F4CC05369B196DE36B058677D79AF34FB3A
+
+## version 2.9.0.3
 
 Changes in this version
 * New feature. Added control key to mac keycode choices. Note for Mac users: if you save your settings in this version, command key shortcuts will not work when you first open a *previous* version of MIDI2LR (I had to reassign the command key value to control keys and add a new command key value for saved settings). If you must revert to an earlier version, just edit the key assignments in the plugin to fix.
