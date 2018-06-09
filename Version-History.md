@@ -1,8 +1,25 @@
-## version 2.9.1.1
+## version 2.9.2.0
 
 **Special note.** Lightroom 7.3 and 7.3.1 have bugs causing the following problems.
 * **Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked.** This is a Lightroom bug.
 * **Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset.** This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
+
+Changes in this version
+* Bug fix. Enhanced error handling that should help get to the bottom of some crashes that certain users are experiencing with versions after 2.7.
+* Bug fix. compile.sh and compile.bat improvements.
+* Enhancement. Improved production of debug versions, making it simple to distribute those with the regular versions for each release.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+* Windows.
+  * CRC32: 3BF2F259
+  * MD5: DD0B8595DAC1A2A22242361B5C8219BC
+  * SHA-1: C950F68562C963D92D1AFE03A16CF1B4CAC1F053
+* MacOS
+  * CRC32: 0327B9E6
+  * MD5: 89B82E6B3B60A28418C718D0BE62AE4C
+  * SHA-1: 8193AC8258CD45E9AFFE0A601BFED1DFAE0D672A
+
+## version 2.9.1.1
 
 **This version is a bug fix only** for version 2.9.0 and 2.8. Fixes a crash on Windows machines on startup or soon after startup.
 
