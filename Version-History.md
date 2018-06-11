@@ -1,9 +1,23 @@
-## version 2.9.2.0
+## version 2.9.3.0
+
+Users of earlier 2.9 versions: No need to download this update if your system is working correctly. This update just adds more error-tracking capabilities.
 
 **Special note.** Lightroom 7.3 and 7.3.1 have bugs causing the following problems.
 * **Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked.** This is a Lightroom bug.
 * **Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset.** This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
 
+Changes in this update.
+* Bug fix. Enhanced error handling. Now keeps a log file of errors *MIDI2LR.log* located in C:\Users\YOURNAMEHERE\AppData\Roaming (Windows) or ~/Library/Logs (MacOS). Also catches more errors, including those on the message loop handled by Juce native code.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+* Windows.
+  * CRC32: E789D4A6
+  * MD5: 03CF20C894DCAEF9D554A48FFC6938C7
+  * SHA-1: E3EAAF54EE74171B1FC488122CB57A1F52350410
+* MacOS
+  * CRC32: 29B62D9F
+  * MD5: 60C5352BC3C1D6BAC04C688E8A1BD17A
+  * SHA-1: 15C678461D66CB4DEEF9970EDAE18EF4A8C53A08## version 2.9.2.0
 Changes in this version
 * Bug fix. Enhanced error handling that should help get to the bottom of some crashes that certain users are experiencing with versions after 2.7.
 * Bug fix. compile.sh and compile.bat improvements.
