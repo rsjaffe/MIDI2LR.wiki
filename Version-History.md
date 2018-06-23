@@ -1,10 +1,47 @@
-## version 2.9.3.0
+## version 2.9.5.0
 
-Users of earlier 2.9 versions: No need to download this update if your system is working correctly. This update just adds more error-tracking capabilities.
+Users of earlier 2.9 versions: No need to download this update if your system is working correctly.
 
 **Special note.** Lightroom 7.3 and 7.3.1 have bugs causing the following problems.
 * **Dehaze adjustment causes Effects Panel to open up when *Reveal adjusted panel* is checked.** This is a Lightroom bug.
-* **Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset.** This is a Lightroom bug. Either revert to LR 7.2 or wait for Adobe to issue a fix if you want to use develop presets in MIDI2LR.
+* **Applying develop presets via MIDI2LR will reset all settings that aren't specified in the preset.** This is a Lightroom bug.
+Version 7.4 fixed Adobe's develop presets bug.
+
+Changes in this update.
+* Bug fix. Guarded against concurrency errors in commandmap.
+* Improvement. Increased logging. Log file *MIDI2LR.log* now located in C:\Users\YOURNAMEHERE\AppData\Roaming\MIDI2LR (Windows) or ~/Library/Logs/MIDI2LR (MacOS).
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+* Windows.
+  * CRC32: 7C6F57D5
+  * MD5: C3F9064D46679142ABC8F0321B2CD1D4
+  * SHA-1: EF66ACB3D246300BB799827CCD6072D409DDCC01
+* MacOS
+  * CRC32: 10D870DF
+  * MD5: 21D58942DDCF90EA33D8EBC4312BC655
+  * SHA-1: 233BE55C186A7B992F469D10E5AAAABB65DBF881
+
+## version 2.9.4.0
+
+Users of earlier 2.9 versions: No need to download this update if your system is working correctly. This update just adds a fix for crashes some users are having.
+
+Changes in this update.
+* Bug fix. Fixes race conditions.
+* New requirement. For MacOS, will only work with version 10.12 or newer, as a result of the bug fix requirements.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+* Windows.
+  * CRC32: 63C51D9F
+  * MD5: A404DE123BF85E58311D34ADC89D2B8A
+  * SHA-1: 6CD7065985135B4CD8A398016CE5BE154CCDAC76
+* MacOS
+  * CRC32: B12114F4
+  * MD5: E3A64A70E46E588A5BD81EE310AFE984
+  * SHA-1: 583BB229299636D00F5AD4A0D0FBB658C6693C6E
+
+## version 2.9.3.0
+
+Users of earlier 2.9 versions: No need to download this update if your system is working correctly. This update just adds more error-tracking capabilities.
 
 Changes in this update.
 * Bug fix. Enhanced error handling. Now keeps a log file of errors *MIDI2LR.log* located in C:\Users\YOURNAMEHERE\AppData\Roaming (Windows) or ~/Library/Logs (MacOS). Also catches more errors, including those on the message loop handled by Juce native code.
@@ -17,7 +54,10 @@ File hashes for installers. File hashes not provided for debug versions. Always 
 * MacOS
   * CRC32: 29B62D9F
   * MD5: 60C5352BC3C1D6BAC04C688E8A1BD17A
-  * SHA-1: 15C678461D66CB4DEEF9970EDAE18EF4A8C53A08## version 2.9.2.0
+  * SHA-1: 15C678461D66CB4DEEF9970EDAE18EF4A8C53A08
+
+## version 2.9.2.0
+
 Changes in this version
 * Bug fix. Enhanced error handling that should help get to the bottom of some crashes that certain users are experiencing with versions after 2.7.
 * Bug fix. compile.sh and compile.bat improvements.
