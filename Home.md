@@ -14,8 +14,8 @@ Use the [MIDI2LR discussion forum](https://groups.google.com/forum/#!forum/midi2
 3. In Lightroom, add the MIDI2LR plugin by going to File⇢Plugin-Manager⇢Add and navigating to and selecting the MIDI2LR.lrplugin folder.
 4. The MIDI2LR application should automatically launch. If it is closed, it can be launched by going to File⇢Plug-in Extras⇢Start MIDI2LR
 5. Moving any controllers will populate the mapping table and allow you to set functions. You can also save/load mappings.
-6. If you want to stop sending messages to Lightroom while setting up the application, press the *Halt sending to Lightroom* button at the bottom of the application. The connection indicator will turn yellow while the connection is halted. Press the button again to restart communications. 
-
+6. If you want to stop sending messages to Lightroom while setting up the application, press the *Halt sending to Lightroom* button at the bottom of the application. The connection indicator will turn yellow while the connection is halted. Press the button again to restart communications.
+7. In MacOS Mojave or later there is an additional step to enable keystrokes to be sent from MIDI2LR to Lightroom. If you are using MIDI2LR Version 3 or later, you will see the following prompt the first time you attempt to send a key to Lightroom: ![Application permission request](http://rsjaffe.github.io/MIDI2LR/images/MacAppRequest.png) Open the Security & Privacy tab in System Preferences, and enable MIDI2LR: ![Application permission request](http://rsjaffe.github.io/MIDI2LR/images/MacPriv.png)
 If you need more details, <a href="http://regex.info/blog/lightroom-goodies/plugin-installation" target="_blank">Jeffrey Friedl has extensive generic plugin installation instructions</a>.
 
 # Instructions
