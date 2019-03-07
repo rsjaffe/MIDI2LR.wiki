@@ -75,19 +75,23 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* Abbreviation: ShoVwloupe. |
 | Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviation: ShoVwcompare. |
 | Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviation: ShoVwsurvey. |
-| Enable/Disable Zoom | *button* Abbreviation: ToggleZoomOffOn. |
+| Full screen, hide panels | Changes the screen mode to Full Screen and Hide Panels. Supported in LR versions 7.4 and later. *button* Abbreviation: ShoFullHidePanels. |
+| Full screen preview | Changes the screen mode to Full Screen Preview. Supported in LR versions 7.4 and later. *button* Abbreviation: ShoFullPreview. |
+| Enable/Disable Zoom |  *button* Abbreviation: ToggleZoomOffOn. |
 | Zoom In Some Zoom Out Some | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomInOut. |
 | Zoom Out Some Zoom In Some | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomOutIn. |
-| Zoom In | *button* Abbreviation: ZoomInLargeStep. |
-| Zoom In Some | *button* Abbreviation: ZoomInSmallStep. |
-| Zoom Out Some | *button* Abbreviation: ZoomOutSmallStep. |
-| Zoom Out | *button* Abbreviation: ZoomOutLargeStep. |
+| Zoom In |  *button* Abbreviation: ZoomInLargeStep. |
+| Zoom In Some |  *button* Abbreviation: ZoomInSmallStep. |
+| Zoom Out Some |  *button* Abbreviation: ZoomOutSmallStep. |
+| Zoom Out |  *button* Abbreviation: ZoomOutLargeStep. |
 | Add to Selection Left Right | Extend selection to right or left. Turning knob clockwise sends select Right signals to Lightroom, counterclockwise select Left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: SelectRightLeft. |
 | Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: Select1Left. |
 | Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: Select1Right. |
 | Next Photo — Previous Photo | Move to next or previous photo. Turning knob clockwise sends Next signals to Lightroom, counterclockwise Previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: NextPrev. |
-| Next Photo | *button* Abbreviation: Next. |
-| Previous Photo | *button* Abbreviation: Prev. |
+| Next Photo |  *button* Abbreviation: Next. |
+| Previous Photo |  *button* Abbreviation: Prev. |
+| Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateLeft. |
+| Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateRight. |
 | Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries1. |
 | Series of commands 2 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries2. |
 | Series of commands 3 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries3. |
@@ -101,22 +105,25 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Library |  |
 | ---- | ---- |
 | Show Library | Switch to Library module. *button* Abbreviation: SwToMlibrary. |
-| Set Pick Flag | *button* Abbreviation: Pick. |
-| Set Rejected Flag | *button* Abbreviation: Reject. |
-| Unflagged | *button* Abbreviation: RemoveFlag. |
-| 0 Stars | *button* Abbreviation: SetRating0. |
-| 1 Star | *button* Abbreviation: SetRating1. |
-| 2 Stars | *button* Abbreviation: SetRating2. |
-| 3 Stars | *button* Abbreviation: SetRating3. |
-| 4 Stars | *button* Abbreviation: SetRating4. |
-| 5 Stars | *button* Abbreviation: SetRating5. |
-| Increase Rating | *button* Abbreviation: IncreaseRating. |
-| Decrease Rating | *button* Abbreviation: DecreaseRating. |
-| Label Blue Enable/Disable | *button* Abbreviation: ToggleBlue. |
-| Label Green Enable/Disable | *button* Abbreviation: ToggleGreen. |
-| Label Red Enable/Disable | *button* Abbreviation: ToggleRed. |
-| Label Purple Enable/Disable | *button* Abbreviation: TogglePurple. |
-| Label Yellow Enable/Disable | *button* Abbreviation: ToggleYellow. |
+| Set Pick Flag |  *button* Abbreviation: Pick. |
+| Set Rejected Flag |  *button* Abbreviation: Reject. |
+| Unflagged |  *button* Abbreviation: RemoveFlag. |
+| 0 Stars |  *button* Abbreviation: SetRating0. |
+| 1 Star |  *button* Abbreviation: SetRating1. |
+| 2 Stars |  *button* Abbreviation: SetRating2. |
+| 3 Stars |  *button* Abbreviation: SetRating3. |
+| 4 Stars |  *button* Abbreviation: SetRating4. |
+| 5 Stars |  *button* Abbreviation: SetRating5. |
+| Increase Rating |  *button* Abbreviation: IncreaseRating. |
+| Decrease Rating |  *button* Abbreviation: DecreaseRating. |
+| Label Blue Enable/Disable |  *button* Abbreviation: ToggleBlue. |
+| Label Green Enable/Disable |  *button* Abbreviation: ToggleGreen. |
+| Label Red Enable/Disable |  *button* Abbreviation: ToggleRed. |
+| Label Purple Enable/Disable |  *button* Abbreviation: TogglePurple. |
+| Label Yellow Enable/Disable |  *button* Abbreviation: ToggleYellow. |
+| Edit in Photoshop | Edit the current photo in Photoshop. Supported in LR versions 7.4 and later. *button* Abbreviation: EditPhotoshop. |
+| Export... | Opens export dialog for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportDialog. |
+| Export again | Opens export with previous settings for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportWithPreviousDialog. |
 | Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviation: ShoVwpeople. |
 
 | Develop |  |
@@ -134,27 +141,27 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | More | Increases the selected develop slider. *button* Abbreviation: SliderIncrease. |
 | Less | Decreases the selected develop slider. *button* Abbreviation: SliderDecrease. |
 | Redo – Undo | Turning knob clockwise sends Redo signals to Lightroom, counterclockwise Undo. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
-| Undo | *button* Abbreviation: Undo. |
-| Redo | *button* Abbreviation: Redo. |
-| Primary Display Before/After Left/Right | *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
-| Primary Display Before/After Top/Bottom | *button* Abbreviation: ShoVwdevelop_before_after_vert. |
-| Primary Display Before | *button* Abbreviation: ShoVwdevelop_before. |
-| Primary Display Reference View — Left/Right | *button* Abbreviation: ShoVwRefHoriz. |
-| Primary Display Reference View — Top/Bottom | *button* Abbreviation: ShoVwRefVert. |
-| Primary Display Loupe | *button* Abbreviation: ShoVwdevelop_loupe. |
+| Undo |  *button* Abbreviation: Undo. |
+| Redo |  *button* Abbreviation: Redo. |
+| Primary Display Before/After Left/Right |  *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
+| Primary Display Before/After Top/Bottom |  *button* Abbreviation: ShoVwdevelop_before_after_vert. |
+| Primary Display Before |  *button* Abbreviation: ShoVwdevelop_before. |
+| Primary Display Reference View — Left/Right |  *button* Abbreviation: ShoVwRefHoriz. |
+| Primary Display Reference View — Top/Bottom |  *button* Abbreviation: ShoVwRefVert. |
+| Primary Display Loupe |  *button* Abbreviation: ShoVwdevelop_loupe. |
 
 | Basic Tone |  |
 | ---- | ---- |
 | Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviation: RevealPanelAdjust. |
 | White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* Abbreviation: WhiteBalanceAs_Shot. |
-| White Balance Auto※ | Have Lightroom determine Temperature and Tint. *button* Abbreviation: WhiteBalanceAuto. |
+| White Balance Auto | Have Lightroom determine Temperature and Tint. *button* Abbreviation: WhiteBalanceAuto. |
 | White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviation: WhiteBalanceCloudy. |
 | White Balance Daylight※ | Use daylight white balance. *button* Abbreviation: WhiteBalanceDaylight. |
 | White Balance Flash※ | Use flash white balance. *button* Abbreviation: WhiteBalanceFlash. |
 | White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviation: WhiteBalanceFluorescent. |
 | White Balance Shade※ | Use shade white balance. *button* Abbreviation: WhiteBalanceShade. |
 | White Balance Tungsten※ | Use tungsten white balance. *button* Abbreviation: WhiteBalanceTungsten. |
-| Basic Tone Auto Tone※ | Auto Tone. *button* Abbreviation: AutoTone. |
+| Auto Tone | Auto Tone. *button* Abbreviation: AutoTone. |
 | Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. Abbreviation: Temperature. |
 | Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviation: Tint. |
 | Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. Abbreviation: Exposure. |
@@ -182,6 +189,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Tone Curve |  |
 | ---- | ---- |
 | Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: RevealPanelTone. |
+| Enable Tone Curve※ | Enable or disable tone curve.  Supported in LR versions 7.4 and later. *button* Abbreviation: EnableToneCurve. |
 | Dark Tones | Adjust darks. Abbreviation: ParametricDarks. |
 | Light Tones | Adjust lights. Abbreviation: ParametricLights. |
 | Shadow Tones | Adjust shadows. Abbreviation: ParametricShadows. |
@@ -319,13 +327,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Lens Corrections |  |
 | ---- | ---- |
 | Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* Abbreviation: RevealPanelLens. |
-| Enable Lens Corrections※ | Enable or disable all lens corrections. *button* Abbreviation: EnableLensCorrections. |
-| Toggle Profile Corrections※ | Enable or disable lens profile correction. *button* Abbreviation: LensProfileEnable. |
-| Remove Chromatic Aberration※ | Toggle Remove Chromatic Aberration. *button* Abbreviation: AutoLateralCA. |
+| Enable Lens Corrections | Enable or disable all lens corrections. *button* Abbreviation: EnableLensCorrections. |
+| Toggle Profile Corrections | Enable or disable lens profile correction. *button* Abbreviation: LensProfileEnable. |
+| Remove Chromatic Aberration | Toggle Remove Chromatic Aberration. *button* Abbreviation: AutoLateralCA. |
 | Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviation: LensProfileDistortionScale. |
 | Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: LensProfileChromaticAberrationScale. |
 | Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviation: LensProfileVignettingScale. |
-| Constrain to Warp※ | Enable or disable Constrain Crop. *button* Abbreviation: CropConstrainToWarp. |
+| Constrain to Warp | Enable or disable Constrain Crop. *button* Abbreviation: CropConstrainToWarp. |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviation: ResetLensProfileDistortionScale. |
 | Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviation: ResetLensProfileChromaticAberrationScale. |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: ResetLensProfileVignettingScale. |
@@ -366,6 +374,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. Abbreviation: PerspectiveAspect. |
 | Perspective X※ | Moves the center of the image laterally. Abbreviation: PerspectiveX. |
 | Perspective Y※ | Moves the center of the image vertically. Abbreviation: PerspectiveY. |
+
+| Develop |  |
+| ---- | ---- |
+| Reset all transforms | Clears all transforms from the current photo. Must be called while the Develop module is active. Supported in LR versions 7.4 and later. *button* Abbreviation: ResetTransforms. |
+
+| Transform |  |
+| ---- | ---- |
 | Reset Perspective Vertical | Reset to default. *button* Abbreviation: ResetPerspectiveVertical. |
 | Reset Perspective Horizontal | Reset to default. *button* Abbreviation: ResetPerspectiveHorizontal. |
 | Reset Perspective Rotate | Reset to default. *button* Abbreviation: ResetPerspectiveRotate. |
@@ -406,32 +421,32 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: RevealPanelCalibrate. |
 | Enable Calibration※ | Enable or disable custom camera calibration. *button* Abbreviation: EnableCalibration. |
-| Adobe Standard※ | Applies the Adobe Standard profile. *button* Abbreviation: Profile_Adobe_Standard. |
-| Camera Bold※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Bold. |
+| Standard※ | Applies the Adobe Standard profile. *button* Abbreviation: Profile_Adobe_Standard. |
+| Camera Bold※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Bold. |
 | Camera Clear※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Clear. |
-| Camera Color※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Color. |
-| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Darker_Skin_Tone. |
+| Camera Color※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Color. |
+| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Darker_Skin_Tone. |
 | Camera Deep※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Deep. |
-| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Faithful. |
-| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Flat. |
+| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Faithful. |
+| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Flat. |
 | Camera Landscape※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Landscape. |
 | Camera Light※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Light. |
-| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Lighter_Skin_Tone. |
-| Camera L-Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_LMonochrome. |
-| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monochrome. |
-| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monotone. |
-| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Muted. |
-| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* Abbreviation: Profile_Camera_Natural. |
+| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Lighter_Skin_Tone. |
+| Camera L-Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_LMonochrome. |
+| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monochrome. |
+| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monotone. |
+| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Muted. |
+| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* *button* Abbreviation: Profile_Camera_Natural. |
 | Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Neutral. |
 | Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Portrait. |
-| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Positive_Film. |
-| Camera Scenery※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Scenery. |
+| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Positive_Film. |
+| Camera Scenery※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Scenery. |
 | Camera Standard※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Standard. |
-| Camera Vibrant※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Vibrant. |
+| Camera Vibrant※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vibrant. |
 | Camera Vivid※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Vivid. |
-| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Blue. |
-| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Green. |
-| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionallly, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Red. |
+| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Blue. |
+| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Green. |
+| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Red. |
 | Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviation: ShadowTint. |
 | Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: RedHue. |
 | Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: RedSaturation. |
@@ -560,8 +575,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Brush — Size — smaller | Reduce adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeSmaller. |
 | Brush — Size — larger | Increase adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeLarger. |
 | Brush — Feather | Change adjustment brush feather size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeFeatherSize. |
-| Brush — Feather — smaller | Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command.  *button* Abbreviation: BrushFeatherSmaller. |
-| Brush — Feather — larger | Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command.  *button* Abbreviation: BrushFeatherLarger. |
+| Brush — Feather — smaller | Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushFeatherSmaller. |
+| Brush — Feather — larger | Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushFeatherLarger. |
 | Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
 | Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
 | Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |
@@ -655,7 +670,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: ShoScndVwslideshow. |
 | Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: ToggleScreenTwo. |
 
-| Profiles |  |
+| Profile |  |
 | ---- | ---- |
 | Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: profile1. |
 | Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: profile2. |
@@ -667,4 +682,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Profile: 8 | Change to MIDI mapping profile 8. *button* Abbreviation: profile8. |
 | Profile: 9 | Change to MIDI mapping profile 9. *button* Abbreviation: profile9. |
 | Profile: 10 | Change to MIDI mapping profile 10. *button* Abbreviation: profile10. |
+| Previous Profile | Change to previous (by alpha order) MIDI mapping profile. *button* Abbreviation: PrevPro. |
+| Next Profile | Change to next (by alpha order) MIDI mapping profile. *button* Abbreviation: NextPro. |
 | Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: FullRefresh. |
