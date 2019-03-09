@@ -1,14 +1,6 @@
-The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ Set options**. There are six main tabs: [**Paste Selections**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#paste-selections), [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles), [**Library filter**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter), [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings), [**Series of commands**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands), and [**Local adjustment presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#local-adjustment-presets). Changes made in this dialog will be discarded if you press the **cancel** button.
+The **Set options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ Set options**. There are five main tabs: [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles), [**Library filter**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter), [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings), [**Series of commands**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands), and [**Local adjustment presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#local-adjustment-presets). Changes made in this dialog will be discarded if you press the **cancel** button.
 
 Note that [**Presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Presets-Dialog) have been moved to their own, separate, dialog. This saves time opening dialogs and reduces overall dialog box size, which was an issue with small screens.
-
-## Paste selections
-
-![Paste Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogPaste.png)
-
-The **Paste selections** dialog allows you to specify which settings will be pasted using the **Paste Selected Settings** action. Only those settings with a check mark will be pasted. Others (blank or colored-in) will not. The **clear all** button unchecks all boxes, the **set all** button checks all boxes.
-
-Checking **Ask each time** will cause the Paste selections dialog to pop up whenever executing a **Paste Selected Settings** action. This allows you to customize the selections for each paste. By design, changes made in the pop up will not be saved to disk, as this may represent temporary preferences. Only changes made in the Options dialog will be saved. If you want to save a set of settings for **Paste selections**, open it up in the Options dialog then press ok.
 
 ## Profiles
 
