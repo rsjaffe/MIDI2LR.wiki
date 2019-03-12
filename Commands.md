@@ -172,6 +172,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Whites (no effect in PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
 | Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: Blacks. |
 | Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: Clarity. |
+| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: Dehaze. |
 | Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: Vibrance. |
 | Saturation | Adjusts the saturation of all image colors equally from -100 (monochrome) to +100 (double the saturation). Abbreviation: Saturation. |
 | Reset Temperature | Reset to default. *button* Abbreviation: ResetTemperature. |
@@ -393,7 +394,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Effects | Open Effects Panel in Develop Module. *button* Abbreviation: RevealPanelEffects. |
 | Enable Effects※ | Enable or disable effects. *button* Abbreviation: EnableEffects. |
-| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: Dehaze. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. Abbreviation: PostCropVignetteAmount. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviation: PostCropVignetteMidpoint. |
 | Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. Abbreviation: PostCropVignetteFeather. |
