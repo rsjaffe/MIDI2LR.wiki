@@ -8,680 +8,680 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Keyboard Shortcuts for User |  |
 | ---- | ---- |
-| Key 1 | Key 1. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key1. |
-| Key 2 | Key 2. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key2. |
-| Key 3 | Key 3. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key3. |
-| Key 4 | Key 4. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key4. |
-| Key 5 | Key 5. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key5. |
-| Key 6 | Key 6. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key6. |
-| Key 7 | Key 7. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key7. |
-| Key 8 | Key 8. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key8. |
-| Key 9 | Key 9. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key9. |
-| Key 10 | Key 10. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key10. |
-| Key 11 | Key 11. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key11. |
-| Key 12 | Key 12. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key12. |
-| Key 13 | Key 13. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key13. |
-| Key 14 | Key 14. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key14. |
-| Key 15 | Key 15. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key15. |
-| Key 16 | Key 16. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key16. |
-| Key 17 | Key 17. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key17. |
-| Key 18 | Key 18. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key18. |
-| Key 19 | Key 19. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key19. |
-| Key 20 | Key 20. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key20. |
-| Key 21 | Key 21. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key21. |
-| Key 22 | Key 22. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key22. |
-| Key 23 | Key 23. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key23. |
-| Key 24 | Key 24. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key24. |
-| Key 25 | Key 25. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key25. |
-| Key 26 | Key 26. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key26. |
-| Key 27 | Key 27. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key27. |
-| Key 28 | Key 28. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key28. |
-| Key 29 | Key 29. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key29. |
-| Key 30 | Key 30. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key30. |
-| Key 31 | Key 31. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key31. |
-| Key 32 | Key 32. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key32. |
-| Key 33 | Key 33. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key33. |
-| Key 34 | Key 34. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key34. |
-| Key 35 | Key 35. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key35. |
-| Key 36 | Key 36. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key36. |
-| Key 37 | Key 37. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key37. |
-| Key 38 | Key 38. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key38. |
-| Key 39 | Key 39. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key39. |
-| Key 40 | Key 40. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: Key40. |
-| Key 32 – Key 31 | Turning knob clockwise sends Key32 signals to Lightroom, counterclockwise Key31. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key32Key31. |
-| Key 34 – Key 33 | Turning knob clockwise sends Key34 signals to Lightroom, counterclockwise Key33. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key34Key33. |
-| Key 36 – Key 35 | Turning knob clockwise sends Key36 signals to Lightroom, counterclockwise Key35. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key36Key35. |
-| Key 38 – Key 37 | Turning knob clockwise sends Key38 signals to Lightroom, counterclockwise Key37. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key38Key37. |
-| Key 40 – Key 39 | Turning knob clockwise sends Key40 signals to Lightroom, counterclockwise Key39. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key40Key39. |
+| Key 1 | Key 1. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key1</span>. |
+| Key 2 | Key 2. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key2</span>. |
+| Key 3 | Key 3. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key3</span>. |
+| Key 4 | Key 4. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key4</span>. |
+| Key 5 | Key 5. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key5</span>. |
+| Key 6 | Key 6. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key6</span>. |
+| Key 7 | Key 7. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key7</span>. |
+| Key 8 | Key 8. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key8</span>. |
+| Key 9 | Key 9. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key9</span>. |
+| Key 10 | Key 10. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key10</span>. |
+| Key 11 | Key 11. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key11</span>. |
+| Key 12 | Key 12. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key12</span>. |
+| Key 13 | Key 13. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key13</span>. |
+| Key 14 | Key 14. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key14</span>. |
+| Key 15 | Key 15. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key15</span>. |
+| Key 16 | Key 16. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key16</span>. |
+| Key 17 | Key 17. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key17</span>. |
+| Key 18 | Key 18. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key18</span>. |
+| Key 19 | Key 19. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key19</span>. |
+| Key 20 | Key 20. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key20</span>. |
+| Key 21 | Key 21. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key21</span>. |
+| Key 22 | Key 22. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key22</span>. |
+| Key 23 | Key 23. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key23</span>. |
+| Key 24 | Key 24. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key24</span>. |
+| Key 25 | Key 25. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key25</span>. |
+| Key 26 | Key 26. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key26</span>. |
+| Key 27 | Key 27. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key27</span>. |
+| Key 28 | Key 28. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key28</span>. |
+| Key 29 | Key 29. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key29</span>. |
+| Key 30 | Key 30. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key30</span>. |
+| Key 31 | Key 31. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key31</span>. |
+| Key 32 | Key 32. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key32</span>. |
+| Key 33 | Key 33. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key33</span>. |
+| Key 34 | Key 34. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key34</span>. |
+| Key 35 | Key 35. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key35</span>. |
+| Key 36 | Key 36. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key36</span>. |
+| Key 37 | Key 37. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key37</span>. |
+| Key 38 | Key 38. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key38</span>. |
+| Key 39 | Key 39. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key39</span>. |
+| Key 40 | Key 40. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: <span class="notranslate">Key40</span>. |
+| Key 32 – Key 31 | Turning knob clockwise sends Key32 signals to Lightroom, counterclockwise Key31. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">Key32Key31</span>. |
+| Key 34 – Key 33 | Turning knob clockwise sends Key34 signals to Lightroom, counterclockwise Key33. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">Key34Key33</span>. |
+| Key 36 – Key 35 | Turning knob clockwise sends Key36 signals to Lightroom, counterclockwise Key35. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">Key36Key35</span>. |
+| Key 38 – Key 37 | Turning knob clockwise sends Key38 signals to Lightroom, counterclockwise Key37. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">Key38Key37</span>. |
+| Key 40 – Key 39 | Turning knob clockwise sends Key40 signals to Lightroom, counterclockwise Key39. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">Key40Key39</span>. |
 
 | Library filter |  |
 | ---- | ---- |
-| Library filter 1 | Library filter 1. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_1. |
-| Library filter 2 | Library filter 2. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_2. |
-| Library filter 3 | Library filter 3. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_3. |
-| Library filter 4 | Library filter 4. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_4. |
-| Library filter 5 | Library filter 5. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_5. |
-| Library filter 6 | Library filter 6. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_6. |
-| Library filter 7 | Library filter 7. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_7. |
-| Library filter 8 | Library filter 8. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_8. |
-| Library filter 9 | Library filter 9. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_9. |
-| Library filter 10 | Library filter 10. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_10. |
-| Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_11. |
-| Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_12. |
+| Library filter 1 | Library filter 1. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_1</span>. |
+| Library filter 2 | Library filter 2. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_2</span>. |
+| Library filter 3 | Library filter 3. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_3</span>. |
+| Library filter 4 | Library filter 4. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_4</span>. |
+| Library filter 5 | Library filter 5. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_5</span>. |
+| Library filter 6 | Library filter 6. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_6</span>. |
+| Library filter 7 | Library filter 7. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_7</span>. |
+| Library filter 8 | Library filter 8. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_8</span>. |
+| Library filter 9 | Library filter 9. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_9</span>. |
+| Library filter 10 | Library filter 10. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_10</span>. |
+| Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_11</span>. |
+| Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: <span class="notranslate">Filter_12</span>. |
 
 | General |  |
 | ---- | ---- |
-| Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* Abbreviation: ShoVwgrid. |
-| Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* Abbreviation: ShoVwloupe. |
-| Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviation: ShoVwcompare. |
-| Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviation: ShoVwsurvey. |
-| Full screen, hide panels | Changes the screen mode to Full Screen and Hide Panels. Supported in LR versions 7.4 and later. *button* Abbreviation: ShoFullHidePanels. |
-| Full screen preview | Changes the screen mode to Full Screen Preview. Supported in LR versions 7.4 and later. *button* Abbreviation: ShoFullPreview. |
-| Enable/Disable Zoom |  *button* Abbreviation: ToggleZoomOffOn. |
-| Zoom In Some Zoom Out Some | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomInOut. |
-| Zoom Out Some Zoom In Some | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomOutIn. |
-| Zoom In |  *button* Abbreviation: ZoomInLargeStep. |
-| Zoom In Some |  *button* Abbreviation: ZoomInSmallStep. |
-| Zoom Out Some |  *button* Abbreviation: ZoomOutSmallStep. |
-| Zoom Out |  *button* Abbreviation: ZoomOutLargeStep. |
-| Add to Selection Left Right | Extend selection to right or left. Turning knob clockwise sends select Right signals to Lightroom, counterclockwise select Left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: SelectRightLeft. |
-| Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: Select1Left. |
-| Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: Select1Right. |
-| Next Photo — Previous Photo | Move to next or previous photo. Turning knob clockwise sends Next signals to Lightroom, counterclockwise Previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: NextPrev. |
-| Next Photo |  *button* Abbreviation: Next. |
-| Previous Photo |  *button* Abbreviation: Prev. |
-| Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateLeft. |
-| Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateRight. |
-| Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries1. |
-| Series of commands 2 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries2. |
-| Series of commands 3 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries3. |
-| Series of commands 4 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries4. |
-| Series of commands 5 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries5. |
-| Series of commands 6 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries6. |
-| Series of commands 7 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries7. |
-| Series of commands 8 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries8. |
-| Series of commands 9 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries9. |
+| Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* Abbreviation: <span class="notranslate">ShoVwgrid</span>. |
+| Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* Abbreviation: <span class="notranslate">ShoVwloupe</span>. |
+| Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviation: <span class="notranslate">ShoVwcompare</span>. |
+| Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviation: <span class="notranslate">ShoVwsurvey</span>. |
+| Full screen, hide panels | Changes the screen mode to Full Screen and Hide Panels. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">ShoFullHidePanels</span>. |
+| Full screen preview | Changes the screen mode to Full Screen Preview. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">ShoFullPreview</span>. |
+| Enable/Disable Zoom |  *button* Abbreviation: <span class="notranslate">ToggleZoomOffOn</span>. |
+| Zoom In Some Zoom Out Some | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">ZoomInOut</span>. |
+| Zoom Out Some Zoom In Some | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">ZoomOutIn</span>. |
+| Zoom In |  *button* Abbreviation: <span class="notranslate">ZoomInLargeStep</span>. |
+| Zoom In Some |  *button* Abbreviation: <span class="notranslate">ZoomInSmallStep</span>. |
+| Zoom Out Some |  *button* Abbreviation: <span class="notranslate">ZoomOutSmallStep</span>. |
+| Zoom Out |  *button* Abbreviation: <span class="notranslate">ZoomOutLargeStep</span>. |
+| Add to Selection Left Right | Extend selection to right or left. Turning knob clockwise sends select Right signals to Lightroom, counterclockwise select Left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">SelectRightLeft</span>. |
+| Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: <span class="notranslate">Select1Left</span>. |
+| Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: <span class="notranslate">Select1Right</span>. |
+| Next Photo — Previous Photo | Move to next or previous photo. Turning knob clockwise sends Next signals to Lightroom, counterclockwise Previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">NextPrev</span>. |
+| Next Photo |  *button* Abbreviation: <span class="notranslate">Next</span>. |
+| Previous Photo |  *button* Abbreviation: <span class="notranslate">Prev</span>. |
+| Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">RotateLeft</span>. |
+| Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">RotateRight</span>. |
+| Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries1</span>. |
+| Series of commands 2 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries2</span>. |
+| Series of commands 3 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries3</span>. |
+| Series of commands 4 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries4</span>. |
+| Series of commands 5 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries5</span>. |
+| Series of commands 6 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries6</span>. |
+| Series of commands 7 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries7</span>. |
+| Series of commands 8 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries8</span>. |
+| Series of commands 9 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: <span class="notranslate">ActionSeries9</span>. |
 
 | Library |  |
 | ---- | ---- |
-| Show Library | Switch to Library module. *button* Abbreviation: SwToMlibrary. |
-| Set Pick Flag |  *button* Abbreviation: Pick. |
-| Set Rejected Flag |  *button* Abbreviation: Reject. |
-| Unflagged |  *button* Abbreviation: RemoveFlag. |
-| 0 Stars |  *button* Abbreviation: SetRating0. |
-| 1 Star |  *button* Abbreviation: SetRating1. |
-| 2 Stars |  *button* Abbreviation: SetRating2. |
-| 3 Stars |  *button* Abbreviation: SetRating3. |
-| 4 Stars |  *button* Abbreviation: SetRating4. |
-| 5 Stars |  *button* Abbreviation: SetRating5. |
-| Increase Rating |  *button* Abbreviation: IncreaseRating. |
-| Decrease Rating |  *button* Abbreviation: DecreaseRating. |
-| Label Blue Enable/Disable |  *button* Abbreviation: ToggleBlue. |
-| Label Green Enable/Disable |  *button* Abbreviation: ToggleGreen. |
-| Label Red Enable/Disable |  *button* Abbreviation: ToggleRed. |
-| Label Purple Enable/Disable |  *button* Abbreviation: TogglePurple. |
-| Label Yellow Enable/Disable |  *button* Abbreviation: ToggleYellow. |
-| Edit in Photoshop | Edit the current photo in Photoshop. Supported in LR versions 7.4 and later. *button* Abbreviation: EditPhotoshop. |
-| Export... | Opens export dialog for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportDialog. |
-| Export again | Opens export with previous settings for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportWithPreviousDialog. |
-| Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviation: ShoVwpeople. |
+| Show Library | Switch to Library module. *button* Abbreviation: <span class="notranslate">SwToMlibrary</span>. |
+| Set Pick Flag |  *button* Abbreviation: <span class="notranslate">Pick</span>. |
+| Set Rejected Flag |  *button* Abbreviation: <span class="notranslate">Reject</span>. |
+| Unflagged |  *button* Abbreviation: <span class="notranslate">RemoveFlag</span>. |
+| 0 Stars |  *button* Abbreviation: <span class="notranslate">SetRating0</span>. |
+| 1 Star |  *button* Abbreviation: <span class="notranslate">SetRating1</span>. |
+| 2 Stars |  *button* Abbreviation: <span class="notranslate">SetRating2</span>. |
+| 3 Stars |  *button* Abbreviation: <span class="notranslate">SetRating3</span>. |
+| 4 Stars |  *button* Abbreviation: <span class="notranslate">SetRating4</span>. |
+| 5 Stars |  *button* Abbreviation: <span class="notranslate">SetRating5</span>. |
+| Increase Rating |  *button* Abbreviation: <span class="notranslate">IncreaseRating</span>. |
+| Decrease Rating |  *button* Abbreviation: <span class="notranslate">DecreaseRating</span>. |
+| Label Blue Enable/Disable |  *button* Abbreviation: <span class="notranslate">ToggleBlue</span>. |
+| Label Green Enable/Disable |  *button* Abbreviation: <span class="notranslate">ToggleGreen</span>. |
+| Label Red Enable/Disable |  *button* Abbreviation: <span class="notranslate">ToggleRed</span>. |
+| Label Purple Enable/Disable |  *button* Abbreviation: <span class="notranslate">TogglePurple</span>. |
+| Label Yellow Enable/Disable |  *button* Abbreviation: <span class="notranslate">ToggleYellow</span>. |
+| Edit in Photoshop | Edit the current photo in Photoshop. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">EditPhotoshop</span>. |
+| Export... | Opens export dialog for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">openExportDialog</span>. |
+| Export again | Opens export with previous settings for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">openExportWithPreviousDialog</span>. |
+| Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviation: <span class="notranslate">ShoVwpeople</span>. |
 
 | Develop |  |
 | ---- | ---- |
-| Show Develop | Switch to Develop module. *button* Abbreviation: SwToMdevelop. |
-| Lightroom Copy Settings | Lightroom Copy (open the selection box). *button* Abbreviation: LRCopy. |
-| Lightroom Paste Settings | Lightroom Paste. *button* Abbreviation: LRPaste. |
-| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: VirtualCopy. |
-| Reset Settings | Reset to defaults. *button* Abbreviation: ResetAll. |
-| Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: ResetLast. |
-| More – Less Last Modified | Increments or decrements the last parameter that was adjusted by an encoder or fader. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeLastDevelopParameter. |
-| Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: IncrementLastDevelopParameter. |
-| Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: DecrementLastDevelopParameter. |
-| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeCurrentSlider. |
-| More | Increases the selected develop slider. *button* Abbreviation: SliderIncrease. |
-| Less | Decreases the selected develop slider. *button* Abbreviation: SliderDecrease. |
-| Redo – Undo | Turning knob clockwise sends Redo signals to Lightroom, counterclockwise Undo. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
-| Undo |  *button* Abbreviation: Undo. |
-| Redo |  *button* Abbreviation: Redo. |
-| Primary Display Before/After Left/Right |  *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
-| Primary Display Before/After Top/Bottom |  *button* Abbreviation: ShoVwdevelop_before_after_vert. |
-| Primary Display Before |  *button* Abbreviation: ShoVwdevelop_before. |
-| Primary Display Reference View — Left/Right |  *button* Abbreviation: ShoVwRefHoriz. |
-| Primary Display Reference View — Top/Bottom |  *button* Abbreviation: ShoVwRefVert. |
-| Primary Display Loupe |  *button* Abbreviation: ShoVwdevelop_loupe. |
+| Show Develop | Switch to Develop module. *button* Abbreviation: <span class="notranslate">SwToMdevelop</span>. |
+| Lightroom Copy Settings | Lightroom Copy (open the selection box). *button* Abbreviation: <span class="notranslate">LRCopy</span>. |
+| Lightroom Paste Settings | Lightroom Paste. *button* Abbreviation: <span class="notranslate">LRPaste</span>. |
+| Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: <span class="notranslate">VirtualCopy</span>. |
+| Reset Settings | Reset to defaults. *button* Abbreviation: <span class="notranslate">ResetAll</span>. |
+| Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: <span class="notranslate">ResetLast</span>. |
+| More – Less Last Modified | Increments or decrements the last parameter that was adjusted by an encoder or fader. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">ChangeLastDevelopParameter</span>. |
+| Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: <span class="notranslate">IncrementLastDevelopParameter</span>. |
+| Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: <span class="notranslate">DecrementLastDevelopParameter</span>. |
+| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">ChangeCurrentSlider</span>. |
+| More | Increases the selected develop slider. *button* Abbreviation: <span class="notranslate">SliderIncrease</span>. |
+| Less | Decreases the selected develop slider. *button* Abbreviation: <span class="notranslate">SliderDecrease</span>. |
+| Redo – Undo | Turning knob clockwise sends Redo signals to Lightroom, counterclockwise Undo. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">RedoUndo</span>. |
+| Undo |  *button* Abbreviation: <span class="notranslate">Undo</span>. |
+| Redo |  *button* Abbreviation: <span class="notranslate">Redo</span>. |
+| Primary Display Before/After Left/Right |  *button* Abbreviation: <span class="notranslate">ShoVwdevelop_before_after_horiz</span>. |
+| Primary Display Before/After Top/Bottom |  *button* Abbreviation: <span class="notranslate">ShoVwdevelop_before_after_vert</span>. |
+| Primary Display Before |  *button* Abbreviation: <span class="notranslate">ShoVwdevelop_before</span>. |
+| Primary Display Reference View — Left/Right |  *button* Abbreviation: <span class="notranslate">ShoVwRefHoriz</span>. |
+| Primary Display Reference View — Top/Bottom |  *button* Abbreviation: <span class="notranslate">ShoVwRefVert</span>. |
+| Primary Display Loupe |  *button* Abbreviation: <span class="notranslate">ShoVwdevelop_loupe</span>. |
 
 | Basic Tone |  |
 | ---- | ---- |
-| Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviation: RevealPanelAdjust. |
-| White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* Abbreviation: WhiteBalanceAs_Shot. |
-| White Balance Auto | Have Lightroom determine Temperature and Tint. *button* Abbreviation: WhiteBalanceAuto. |
-| White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviation: WhiteBalanceCloudy. |
-| White Balance Daylight※ | Use daylight white balance. *button* Abbreviation: WhiteBalanceDaylight. |
-| White Balance Flash※ | Use flash white balance. *button* Abbreviation: WhiteBalanceFlash. |
-| White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviation: WhiteBalanceFluorescent. |
-| White Balance Shade※ | Use shade white balance. *button* Abbreviation: WhiteBalanceShade. |
-| White Balance Tungsten※ | Use tungsten white balance. *button* Abbreviation: WhiteBalanceTungsten. |
-| Auto Tone | Auto Tone. *button* Abbreviation: AutoTone. |
-| Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. Abbreviation: Temperature. |
-| Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviation: Tint. |
-| Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. Abbreviation: Exposure. |
-| Contrast | Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast. Abbreviation: Contrast. |
-| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. Abbreviation: Highlights. |
-| Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV2003 or PV2010) Abbreviation: Brightness. |
-| Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: Shadows. |
-| Whites (no effect in PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
-| Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: Blacks. |
-| Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: Clarity. |
-| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: Dehaze. |
-| Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: Vibrance. |
-| Saturation | Adjusts the saturation of all image colors equally from -100 (monochrome) to +100 (double the saturation). Abbreviation: Saturation. |
-| Reset Temperature | Reset to default. *button* Abbreviation: ResetTemperature. |
-| Reset Tint | Reset to default. *button* Abbreviation: ResetTint. |
-| Reset Exposure | Reset to default. *button* Abbreviation: ResetExposure. |
-| Reset Contrast | Reset to default. *button* Abbreviation: ResetContrast. |
-| Reset Highlights | Reset to default. *button* Abbreviation: ResetHighlights. |
-| Reset Shadows | Reset to default. *button* Abbreviation: ResetShadows. |
-| Reset Whites | Reset to default. *button* Abbreviation: ResetWhites. |
-| Reset Blacks | Reset to default. *button* Abbreviation: ResetBlacks. |
-| Reset Clarity | Reset to default. *button* Abbreviation: ResetClarity. |
-| Reset Vibrance | Reset to default. *button* Abbreviation: ResetVibrance. |
-| Reset Saturation | Reset to default. *button* Abbreviation: ResetSaturation. |
+| Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelAdjust</span>. |
+| White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* Abbreviation: <span class="notranslate">WhiteBalanceAs_Shot</span>. |
+| White Balance Auto | Have Lightroom determine Temperature and Tint. *button* Abbreviation: <span class="notranslate">WhiteBalanceAuto</span>. |
+| White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviation: <span class="notranslate">WhiteBalanceCloudy</span>. |
+| White Balance Daylight※ | Use daylight white balance. *button* Abbreviation: <span class="notranslate">WhiteBalanceDaylight</span>. |
+| White Balance Flash※ | Use flash white balance. *button* Abbreviation: <span class="notranslate">WhiteBalanceFlash</span>. |
+| White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviation: <span class="notranslate">WhiteBalanceFluorescent</span>. |
+| White Balance Shade※ | Use shade white balance. *button* Abbreviation: <span class="notranslate">WhiteBalanceShade</span>. |
+| White Balance Tungsten※ | Use tungsten white balance. *button* Abbreviation: <span class="notranslate">WhiteBalanceTungsten</span>. |
+| Auto Tone | Auto Tone. *button* Abbreviation: <span class="notranslate">AutoTone</span>. |
+| Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. Abbreviation: <span class="notranslate">Temperature</span>. |
+| Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviation: <span class="notranslate">Tint</span>. |
+| Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. Abbreviation: <span class="notranslate">Exposure</span>. |
+| Contrast | Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast. Abbreviation: <span class="notranslate">Contrast</span>. |
+| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. Abbreviation: <span class="notranslate">Highlights</span>. |
+| Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV2003 or PV2010) Abbreviation: <span class="notranslate">Brightness</span>. |
+| Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: <span class="notranslate">Shadows</span>. |
+| Whites (no effect in PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: <span class="notranslate">Whites</span>. |
+| Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: <span class="notranslate">Blacks</span>. |
+| Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: <span class="notranslate">Clarity</span>. |
+| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: <span class="notranslate">Dehaze</span>. |
+| Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: <span class="notranslate">Vibrance</span>. |
+| Saturation | Adjusts the saturation of all image colors equally from -100 (monochrome) to +100 (double the saturation). Abbreviation: <span class="notranslate">Saturation</span>. |
+| Reset Temperature | Reset to default. *button* Abbreviation: <span class="notranslate">ResetTemperature</span>. |
+| Reset Tint | Reset to default. *button* Abbreviation: <span class="notranslate">ResetTint</span>. |
+| Reset Exposure | Reset to default. *button* Abbreviation: <span class="notranslate">ResetExposure</span>. |
+| Reset Contrast | Reset to default. *button* Abbreviation: <span class="notranslate">ResetContrast</span>. |
+| Reset Highlights | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHighlights</span>. |
+| Reset Shadows | Reset to default. *button* Abbreviation: <span class="notranslate">ResetShadows</span>. |
+| Reset Whites | Reset to default. *button* Abbreviation: <span class="notranslate">ResetWhites</span>. |
+| Reset Blacks | Reset to default. *button* Abbreviation: <span class="notranslate">ResetBlacks</span>. |
+| Reset Clarity | Reset to default. *button* Abbreviation: <span class="notranslate">ResetClarity</span>. |
+| Reset Dehaze Amount | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDehaze</span>. |
+| Reset Vibrance | Reset to default. *button* Abbreviation: <span class="notranslate">ResetVibrance</span>. |
+| Reset Saturation | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturation</span>. |
 
 | Tone Curve |  |
 | ---- | ---- |
-| Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: RevealPanelTone. |
-| Enable Tone Curve※ | Enable or disable tone curve.  Supported in LR versions 7.4 and later. *button* Abbreviation: EnableToneCurve. |
-| Dark Tones | Adjust darks. Abbreviation: ParametricDarks. |
-| Light Tones | Adjust lights. Abbreviation: ParametricLights. |
-| Shadow Tones | Adjust shadows. Abbreviation: ParametricShadows. |
-| Highlight Tones | Adjust highlights. Abbreviation: ParametricHighlights. |
-| Shadow Split | Move division between shadows and darks. Abbreviation: ParametricShadowSplit. |
-| Midtone Split | Move division between darks and lights. Abbreviation: ParametricMidtoneSplit. |
-| Highlight Split | Move division between lights and highlights. Abbreviation: ParametricHighlightSplit. |
-| Reset Dark Tones | Reset to default. *button* Abbreviation: ResetParametricDarks. |
-| Reset Light Tones | Reset to default. *button* Abbreviation: ResetParametricLights. |
-| Reset Shadow Tones | Reset to default. *button* Abbreviation: ResetParametricShadows. |
-| Reset Highlight Tones | Reset to default. *button* Abbreviation: ResetParametricHighlights. |
-| Reset Shadow Split | Reset to default. *button* Abbreviation: ResetParametricShadowSplit. |
-| Reset Midtone Split | Reset to default. *button* Abbreviation: ResetParametricMidtoneSplit. |
-| Reset Highlight Split | Reset to default. *button* Abbreviation: ResetParametricHighlightSplit. |
-| Tone Curve Linear | Linear Point Curve. *button* Abbreviation: PointCurveLinear. |
-| Tone Curve Medium Contrast | Medium Contrast Point Curve. *button* Abbreviation: PointCurveMediumContrast. |
-| Tone Curve Strong Contrast | Strong Contrast Point Curve. *button* Abbreviation: PointCurveStrongContrast. |
+| Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelTone</span>. |
+| Enable Tone Curve※ | Enable or disable tone curve.  Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">EnableToneCurve</span>. |
+| Dark Tones | Adjust darks. Abbreviation: <span class="notranslate">ParametricDarks</span>. |
+| Light Tones | Adjust lights. Abbreviation: <span class="notranslate">ParametricLights</span>. |
+| Shadow Tones | Adjust shadows. Abbreviation: <span class="notranslate">ParametricShadows</span>. |
+| Highlight Tones | Adjust highlights. Abbreviation: <span class="notranslate">ParametricHighlights</span>. |
+| Shadow Split | Move division between shadows and darks. Abbreviation: <span class="notranslate">ParametricShadowSplit</span>. |
+| Midtone Split | Move division between darks and lights. Abbreviation: <span class="notranslate">ParametricMidtoneSplit</span>. |
+| Highlight Split | Move division between lights and highlights. Abbreviation: <span class="notranslate">ParametricHighlightSplit</span>. |
+| Reset Dark Tones | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricDarks</span>. |
+| Reset Light Tones | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricLights</span>. |
+| Reset Shadow Tones | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricShadows</span>. |
+| Reset Highlight Tones | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricHighlights</span>. |
+| Reset Shadow Split | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricShadowSplit</span>. |
+| Reset Midtone Split | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricMidtoneSplit</span>. |
+| Reset Highlight Split | Reset to default. *button* Abbreviation: <span class="notranslate">ResetParametricHighlightSplit</span>. |
+| Tone Curve Linear | Linear Point Curve. *button* Abbreviation: <span class="notranslate">PointCurveLinear</span>. |
+| Tone Curve Medium Contrast | Medium Contrast Point Curve. *button* Abbreviation: <span class="notranslate">PointCurveMediumContrast</span>. |
+| Tone Curve Strong Contrast | Strong Contrast Point Curve. *button* Abbreviation: <span class="notranslate">PointCurveStrongContrast</span>. |
 
 | Color Adjustments |  |
 | ---- | ---- |
-| Show Color Adjustments | Open Mixer Panel in Develop Module. *button* Abbreviation: RevealPanelMixer. |
-| Enable Color Adjustments※ | Enable or disable color adjustments. *button* Abbreviation: EnableColorAdjustments. |
-| Saturation Adjustment Red | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentRed. |
-| Saturation Adjustment Orange | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentOrange. |
-| Saturation Adjustment Yellow | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentYellow. |
-| Saturation Adjustment Green | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentGreen. |
-| Saturation Adjustment Aqua | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentAqua. |
-| Saturation Adjustment Blue | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentBlue. |
-| Saturation Adjustment Purple | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentPurple. |
-| Saturation Adjustment Magenta | Changes the color vividness or purity of the color. Abbreviation: SaturationAdjustmentMagenta. |
-| All Saturation Adjustment | Changes all color vividness or purity of all colors. Abbreviation: AllSaturationAdjustment. |
-| Hue Adjustment Red | Changes the color. Abbreviation: HueAdjustmentRed. |
-| Hue Adjustment Orange | Changes the color. Abbreviation: HueAdjustmentOrange. |
-| Hue Adjustment Yellow | Changes the color. Abbreviation: HueAdjustmentYellow. |
-| Hue Adjustment Green | Changes the color. Abbreviation: HueAdjustmentGreen. |
-| Hue Adjustment Aqua | Changes the color. Abbreviation: HueAdjustmentAqua. |
-| Hue Adjustment Blue | Changes the color. Abbreviation: HueAdjustmentBlue. |
-| Hue Adjustment Purple | Changes the color. Abbreviation: HueAdjustmentPurple. |
-| Hue Adjustment Magenta | Changes the color. Abbreviation: HueAdjustmentMagenta. |
-| Luminance Adjustment Red | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentRed. |
-| Luminance Adjustment Orange | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentOrange. |
-| Luminance Adjustment Yellow | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentYellow. |
-| Luminance Adjustment Green | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentGreen. |
-| Luminance Adjustment Aqua | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentAqua. |
-| Luminance Adjustment Blue | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentBlue. |
-| Luminance Adjustment Purple | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentPurple. |
-| Luminance Adjustment Magenta | Changes the brightness of the color range. Abbreviation: LuminanceAdjustmentMagenta. |
-| Convert to Grayscale※ | Enable/disable gray scale conversion. *button* Abbreviation: ConvertToGrayscale. |
-| Enable Grayscale Mix※ | Enable or disable black and white mix. *button* Abbreviation: EnableGrayscaleMix. |
-| Gray Mixer Red | Red contribution to luminance. Abbreviation: GrayMixerRed. |
-| Gray Mixer Orange | Orange contribution to luminance. Abbreviation: GrayMixerOrange. |
-| Gray Mixer Yellow | Yellow contribution to luminance. Abbreviation: GrayMixerYellow. |
-| Gray Mixer Green | Green contribution to luminance. Abbreviation: GrayMixerGreen. |
-| Gray Mixer Aqua | Aqua contribution to luminance. Abbreviation: GrayMixerAqua. |
-| Gray Mixer Blue | Blue contribution to luminance. Abbreviation: GrayMixerBlue. |
-| Gray Mixer Purple | Purple contribution to luminance. Abbreviation: GrayMixerPurple. |
-| Gray Mixer Magenta | Magenta contribution to luminance. Abbreviation: GrayMixerMagenta. |
+| Show Color Adjustments | Open Mixer Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelMixer</span>. |
+| Enable Color Adjustments※ | Enable or disable color adjustments. *button* Abbreviation: <span class="notranslate">EnableColorAdjustments</span>. |
+| Saturation Adjustment Red | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentRed</span>. |
+| Saturation Adjustment Orange | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentOrange</span>. |
+| Saturation Adjustment Yellow | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentYellow</span>. |
+| Saturation Adjustment Green | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentGreen</span>. |
+| Saturation Adjustment Aqua | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentAqua</span>. |
+| Saturation Adjustment Blue | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentBlue</span>. |
+| Saturation Adjustment Purple | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentPurple</span>. |
+| Saturation Adjustment Magenta | Changes the color vividness or purity of the color. Abbreviation: <span class="notranslate">SaturationAdjustmentMagenta</span>. |
+| All Saturation Adjustment | Changes all color vividness or purity of all colors. Abbreviation: <span class="notranslate">AllSaturationAdjustment</span>. |
+| Hue Adjustment Red | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentRed</span>. |
+| Hue Adjustment Orange | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentOrange</span>. |
+| Hue Adjustment Yellow | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentYellow</span>. |
+| Hue Adjustment Green | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentGreen</span>. |
+| Hue Adjustment Aqua | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentAqua</span>. |
+| Hue Adjustment Blue | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentBlue</span>. |
+| Hue Adjustment Purple | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentPurple</span>. |
+| Hue Adjustment Magenta | Changes the color. Abbreviation: <span class="notranslate">HueAdjustmentMagenta</span>. |
+| Luminance Adjustment Red | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentRed</span>. |
+| Luminance Adjustment Orange | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentOrange</span>. |
+| Luminance Adjustment Yellow | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentYellow</span>. |
+| Luminance Adjustment Green | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentGreen</span>. |
+| Luminance Adjustment Aqua | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentAqua</span>. |
+| Luminance Adjustment Blue | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentBlue</span>. |
+| Luminance Adjustment Purple | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentPurple</span>. |
+| Luminance Adjustment Magenta | Changes the brightness of the color range. Abbreviation: <span class="notranslate">LuminanceAdjustmentMagenta</span>. |
+| Convert to Grayscale※ | Enable/disable gray scale conversion. *button* Abbreviation: <span class="notranslate">ConvertToGrayscale</span>. |
+| Enable Grayscale Mix※ | Enable or disable black and white mix. *button* Abbreviation: <span class="notranslate">EnableGrayscaleMix</span>. |
+| Gray Mixer Red | Red contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerRed</span>. |
+| Gray Mixer Orange | Orange contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerOrange</span>. |
+| Gray Mixer Yellow | Yellow contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerYellow</span>. |
+| Gray Mixer Green | Green contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerGreen</span>. |
+| Gray Mixer Aqua | Aqua contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerAqua</span>. |
+| Gray Mixer Blue | Blue contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerBlue</span>. |
+| Gray Mixer Purple | Purple contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerPurple</span>. |
+| Gray Mixer Magenta | Magenta contribution to luminance. Abbreviation: <span class="notranslate">GrayMixerMagenta</span>. |
 
 | Reset Color Adjustments |  |
 | ---- | ---- |
-| Reset Saturation Adjustment Red | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentRed. |
-| Reset Saturation Adjustment Orange | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentOrange. |
-| Reset Saturation Adjustment Yellow | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentYellow. |
-| Reset Saturation Adjustment Green | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentGreen. |
-| Reset Saturation Adjustment Aqua | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentAqua. |
-| Reset Saturation Adjustment Blue | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentBlue. |
-| Reset Saturation Adjustment Purple | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentPurple. |
-| Reset Saturation Adjustment Magenta | Reset to default. *button* Abbreviation: ResetSaturationAdjustmentMagenta. |
-| Reset All Saturation Adjustment | Reset to default. *button* Abbreviation: ResetAllSaturationAdjustment. |
-| Reset Hue Adjustment Red | Reset to default. *button* Abbreviation: ResetHueAdjustmentRed. |
-| Reset Hue Adjustment Orange | Reset to default. *button* Abbreviation: ResetHueAdjustmentOrange. |
-| Reset Hue Adjustment Yellow | Reset to default. *button* Abbreviation: ResetHueAdjustmentYellow. |
-| Reset Hue Adjustment Green | Reset to default. *button* Abbreviation: ResetHueAdjustmentGreen. |
-| Reset Hue Adjustment Aqua | Reset to default. *button* Abbreviation: ResetHueAdjustmentAqua. |
-| Reset Hue Adjustment Blue | Reset to default. *button* Abbreviation: ResetHueAdjustmentBlue. |
-| Reset Hue Adjustment Purple | Reset to default. *button* Abbreviation: ResetHueAdjustmentPurple. |
-| Reset Hue Adjustment Magenta | Reset to default. *button* Abbreviation: ResetHueAdjustmentMagenta. |
-| Reset Luminance Adjustment Red | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentRed. |
-| Reset Luminance Adjustment Orange | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentOrange. |
-| Reset Luminance Adjustment Yellow | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentYellow. |
-| Reset Luminance Adjustment Green | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentGreen. |
-| Reset Luminance Adjustment Aqua | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentAqua. |
-| Reset Luminance Adjustment Blue | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentBlue. |
-| Reset Luminance Adjustment Purple | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentPurple. |
-| Reset Luminance Adjustment Magenta | Reset to default. *button* Abbreviation: ResetLuminanceAdjustmentMagenta. |
-| Reset Gray Mixer Red | Reset to default. *button* Abbreviation: ResetGrayMixerRed. |
-| Reset Gray Mixer Orange | Reset to default. *button* Abbreviation: ResetGrayMixerOrange. |
-| Reset Gray Mixer Yellow | Reset to default. *button* Abbreviation: ResetGrayMixerYellow. |
-| Reset Gray Mixer Green | Reset to default. *button* Abbreviation: ResetGrayMixerGreen. |
-| Reset Gray Mixer Aqua | Reset to default. *button* Abbreviation: ResetGrayMixerAqua. |
-| Reset Gray Mixer Blue | Reset to default. *button* Abbreviation: ResetGrayMixerBlue. |
-| Reset Gray Mixer Purple | Reset to default. *button* Abbreviation: ResetGrayMixerPurple. |
-| Reset Gray Mixer Magenta | Reset to default. *button* Abbreviation: ResetGrayMixerMagenta. |
+| Reset Saturation Adjustment Red | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentRed</span>. |
+| Reset Saturation Adjustment Orange | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentOrange</span>. |
+| Reset Saturation Adjustment Yellow | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentYellow</span>. |
+| Reset Saturation Adjustment Green | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentGreen</span>. |
+| Reset Saturation Adjustment Aqua | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentAqua</span>. |
+| Reset Saturation Adjustment Blue | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentBlue</span>. |
+| Reset Saturation Adjustment Purple | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentPurple</span>. |
+| Reset Saturation Adjustment Magenta | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSaturationAdjustmentMagenta</span>. |
+| Reset All Saturation Adjustment | Reset to default. *button* Abbreviation: <span class="notranslate">ResetAllSaturationAdjustment</span>. |
+| Reset Hue Adjustment Red | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentRed</span>. |
+| Reset Hue Adjustment Orange | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentOrange</span>. |
+| Reset Hue Adjustment Yellow | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentYellow</span>. |
+| Reset Hue Adjustment Green | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentGreen</span>. |
+| Reset Hue Adjustment Aqua | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentAqua</span>. |
+| Reset Hue Adjustment Blue | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentBlue</span>. |
+| Reset Hue Adjustment Purple | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentPurple</span>. |
+| Reset Hue Adjustment Magenta | Reset to default. *button* Abbreviation: <span class="notranslate">ResetHueAdjustmentMagenta</span>. |
+| Reset Luminance Adjustment Red | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentRed</span>. |
+| Reset Luminance Adjustment Orange | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentOrange</span>. |
+| Reset Luminance Adjustment Yellow | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentYellow</span>. |
+| Reset Luminance Adjustment Green | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentGreen</span>. |
+| Reset Luminance Adjustment Aqua | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentAqua</span>. |
+| Reset Luminance Adjustment Blue | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentBlue</span>. |
+| Reset Luminance Adjustment Purple | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentPurple</span>. |
+| Reset Luminance Adjustment Magenta | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceAdjustmentMagenta</span>. |
+| Reset Gray Mixer Red | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerRed</span>. |
+| Reset Gray Mixer Orange | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerOrange</span>. |
+| Reset Gray Mixer Yellow | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerYellow</span>. |
+| Reset Gray Mixer Green | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerGreen</span>. |
+| Reset Gray Mixer Aqua | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerAqua</span>. |
+| Reset Gray Mixer Blue | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerBlue</span>. |
+| Reset Gray Mixer Purple | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerPurple</span>. |
+| Reset Gray Mixer Magenta | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrayMixerMagenta</span>. |
 
 | Split Toning |  |
 | ---- | ---- |
-| Show Split Toning | Open Split Toning Panel in Develop Module. *button* Abbreviation: RevealPanelSplit. |
-| Enable Split Toning※ | Enable or disable split toning effects. *button* Abbreviation: EnableSplitToning. |
-| Shadow Hue | Color of the tone for shadows. Abbreviation: SplitToningShadowHue. |
-| Shadow Saturation | Strength of the effect. Abbreviation: SplitToningShadowSaturation. |
-| Highlight Hue | Color of the tone for highlights. Abbreviation: SplitToningHighlightHue. |
-| Highlight Saturation | Strength of the effect. Abbreviation: SplitToningHighlightSaturation. |
-| Split Toning Balance | Set the Balance slider to balance the effect between the Highlight and Shadow sliders. Positive values increase the effect of the Highlight sliders; negative values increase the effect of the Shadow sliders. Abbreviation: SplitToningBalance. |
-| Reset Shadow Hue | Reset to default. *button* Abbreviation: ResetSplitToningShadowHue. |
-| Reset Shadow Saturation | Reset to default. *button* Abbreviation: ResetSplitToningShadowSaturation. |
-| Reset Highlight Hue | Reset to default. *button* Abbreviation: ResetSplitToningHighlightHue. |
-| Reset Highlight Saturation | Reset to default. *button* Abbreviation: ResetSplitToningHighlightSaturation. |
-| Reset Split Toning Balance | Reset to default. *button* Abbreviation: ResetSplitToningBalance. |
+| Show Split Toning | Open Split Toning Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelSplit</span>. |
+| Enable Split Toning※ | Enable or disable split toning effects. *button* Abbreviation: <span class="notranslate">EnableSplitToning</span>. |
+| Shadow Hue | Color of the tone for shadows. Abbreviation: <span class="notranslate">SplitToningShadowHue</span>. |
+| Shadow Saturation | Strength of the effect. Abbreviation: <span class="notranslate">SplitToningShadowSaturation</span>. |
+| Highlight Hue | Color of the tone for highlights. Abbreviation: <span class="notranslate">SplitToningHighlightHue</span>. |
+| Highlight Saturation | Strength of the effect. Abbreviation: <span class="notranslate">SplitToningHighlightSaturation</span>. |
+| Split Toning Balance | Set the Balance slider to balance the effect between the Highlight and Shadow sliders. Positive values increase the effect of the Highlight sliders; negative values increase the effect of the Shadow sliders. Abbreviation: <span class="notranslate">SplitToningBalance</span>. |
+| Reset Shadow Hue | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSplitToningShadowHue</span>. |
+| Reset Shadow Saturation | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSplitToningShadowSaturation</span>. |
+| Reset Highlight Hue | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSplitToningHighlightHue</span>. |
+| Reset Highlight Saturation | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSplitToningHighlightSaturation</span>. |
+| Reset Split Toning Balance | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSplitToningBalance</span>. |
 
 | Detail |  |
 | ---- | ---- |
-| Show Detail | Open Detail Panel in Develop Module. *button* Abbreviation: RevealPanelDetail. |
-| Enable Detail※ | Enable or disable noise reduction and sharpening. *button* Abbreviation: EnableDetail. |
-| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. Abbreviation: Sharpness. |
-| Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. Abbreviation: SharpenRadius. |
-| Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. Abbreviation: SharpenDetail. |
-| Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. Abbreviation: SharpenEdgeMasking. |
-| Luminance Smoothing | Reduces luminance noise. Abbreviation: LuminanceSmoothing. |
-| Luminance Detail | Controls the luminance noise threshold. Useful for very noisy photos. Higher values preserve more detail but may produce noisier results. Lower values produce cleaner results but may also remove some detail. Abbreviation: LuminanceNoiseReductionDetail. |
-| Luminance Contrast | Controls luminance contrast. Useful for very noisy photos. Higher values preserve contrast but may produce noisy blotches or mottling. Lower values produce smoother results but may also have less contrast. Abbreviation: LuminanceNoiseReductionContrast. |
-| Color Noise Reduction | Reduces color noise. Abbreviation: ColorNoiseReduction. |
-| Color Noise Reduction Detail | Controls the color noise threshold. Higher values protect thin, detailed color edges but may result in color speckling. Lower values remove color speckles but may result in color bleeding. Abbreviation: ColorNoiseReductionDetail. |
-| Color Noise Reduction Smoothness | Increasing this can prevent artifacts especially in the lower frequencies. Abbreviation: ColorNoiseReductionSmoothness. |
-| Reset Sharpness | Reset to default. *button* Abbreviation: ResetSharpness. |
-| Reset Sharpen Radius | Reset to default. *button* Abbreviation: ResetSharpenRadius. |
-| Reset Sharpen Detail | Reset to default. *button* Abbreviation: ResetSharpenDetail. |
-| Reset Sharpen Edge Masking | Reset to default. *button* Abbreviation: ResetSharpenEdgeMasking. |
-| Reset Luminance Smoothing | Reset to default. *button* Abbreviation: ResetLuminanceSmoothing. |
-| Reset Luminance Detail | Reset to default. *button* Abbreviation: ResetLuminanceNoiseReductionDetail. |
-| Reset Luminance Contrast | Reset to default. *button* Abbreviation: ResetLuminanceNoiseReductionContrast. |
-| Reset Color Noise Reduction | Reset to default. *button* Abbreviation: ResetColorNoiseReduction. |
-| Reset Color Noise Reduction Detail | Reset to default. *button* Abbreviation: ResetColorNoiseReductionDetail. |
-| Reset Color Noise Reduction Smoothness | Reset to default. *button* Abbreviation: ResetColorNoiseReductionSmoothness. |
+| Show Detail | Open Detail Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelDetail</span>. |
+| Enable Detail※ | Enable or disable noise reduction and sharpening. *button* Abbreviation: <span class="notranslate">EnableDetail</span>. |
+| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. Abbreviation: <span class="notranslate">Sharpness</span>. |
+| Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. Abbreviation: <span class="notranslate">SharpenRadius</span>. |
+| Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. Abbreviation: <span class="notranslate">SharpenDetail</span>. |
+| Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. Abbreviation: <span class="notranslate">SharpenEdgeMasking</span>. |
+| Luminance Smoothing | Reduces luminance noise. Abbreviation: <span class="notranslate">LuminanceSmoothing</span>. |
+| Luminance Detail | Controls the luminance noise threshold. Useful for very noisy photos. Higher values preserve more detail but may produce noisier results. Lower values produce cleaner results but may also remove some detail. Abbreviation: <span class="notranslate">LuminanceNoiseReductionDetail</span>. |
+| Luminance Contrast | Controls luminance contrast. Useful for very noisy photos. Higher values preserve contrast but may produce noisy blotches or mottling. Lower values produce smoother results but may also have less contrast. Abbreviation: <span class="notranslate">LuminanceNoiseReductionContrast</span>. |
+| Color Noise Reduction | Reduces color noise. Abbreviation: <span class="notranslate">ColorNoiseReduction</span>. |
+| Color Noise Reduction Detail | Controls the color noise threshold. Higher values protect thin, detailed color edges but may result in color speckling. Lower values remove color speckles but may result in color bleeding. Abbreviation: <span class="notranslate">ColorNoiseReductionDetail</span>. |
+| Color Noise Reduction Smoothness | Increasing this can prevent artifacts especially in the lower frequencies. Abbreviation: <span class="notranslate">ColorNoiseReductionSmoothness</span>. |
+| Reset Sharpness | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSharpness</span>. |
+| Reset Sharpen Radius | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSharpenRadius</span>. |
+| Reset Sharpen Detail | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSharpenDetail</span>. |
+| Reset Sharpen Edge Masking | Reset to default. *button* Abbreviation: <span class="notranslate">ResetSharpenEdgeMasking</span>. |
+| Reset Luminance Smoothing | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceSmoothing</span>. |
+| Reset Luminance Detail | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceNoiseReductionDetail</span>. |
+| Reset Luminance Contrast | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLuminanceNoiseReductionContrast</span>. |
+| Reset Color Noise Reduction | Reset to default. *button* Abbreviation: <span class="notranslate">ResetColorNoiseReduction</span>. |
+| Reset Color Noise Reduction Detail | Reset to default. *button* Abbreviation: <span class="notranslate">ResetColorNoiseReductionDetail</span>. |
+| Reset Color Noise Reduction Smoothness | Reset to default. *button* Abbreviation: <span class="notranslate">ResetColorNoiseReductionSmoothness</span>. |
 
 | Lens Corrections |  |
 | ---- | ---- |
-| Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* Abbreviation: RevealPanelLens. |
-| Enable Lens Corrections | Enable or disable all lens corrections. *button* Abbreviation: EnableLensCorrections. |
-| Toggle Profile Corrections | Enable or disable lens profile correction. *button* Abbreviation: LensProfileEnable. |
-| Remove Chromatic Aberration | Toggle Remove Chromatic Aberration. *button* Abbreviation: AutoLateralCA. |
-| Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviation: LensProfileDistortionScale. |
-| Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: LensProfileChromaticAberrationScale. |
-| Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviation: LensProfileVignettingScale. |
-| Constrain to Warp | Enable or disable Constrain Crop. *button* Abbreviation: CropConstrainToWarp. |
-| Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviation: ResetLensProfileDistortionScale. |
-| Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviation: ResetLensProfileChromaticAberrationScale. |
-| Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: ResetLensProfileVignettingScale. |
-| Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. Abbreviation: DefringePurpleAmount. |
-| Defringe Purple Hue - Low | See 'Defringe Purple Amount' description for details. Abbreviation: DefringePurpleHueLo. |
-| Defringe Purple Hue - High | See 'Defringe Purple Amount' description for details. Abbreviation: DefringePurpleHueHi. |
-| Defringe Green Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. Abbreviation: DefringeGreenAmount. |
-| Defringe Green Hue - Low | See 'Defringe Green Amount' description for details. Abbreviation: DefringeGreenHueLo. |
-| Defringe Green Hue - High | See 'Defringe Green Amount' description for details. Abbreviation: DefringeGreenHueHi. |
-| Reset Defringe Purple Amount | Reset to default. *button* Abbreviation: ResetDefringePurpleAmount. |
-| Reset Defringe Purple Hue - Low | Reset to default. *button* Abbreviation: ResetDefringePurpleHueLo. |
-| Reset Defringe Purple Hue - High | Reset to default. *button* Abbreviation: ResetDefringePurpleHueHi. |
-| Reset Defringe Green Amount | Reset to default. *button* Abbreviation: ResetDefringeGreenAmount. |
-| Reset Defringe Green Hue - Low | Reset to default. *button* Abbreviation: ResetDefringeGreenHueLo. |
-| Reset Defringe Green Hue - High | Reset to default. *button* Abbreviation: ResetDefringeGreenHueHi. |
-| Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. Abbreviation: LensManualDistortionAmount. |
-| Vignette Amount※ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. Abbreviation: VignetteAmount. |
-| Vignette Midpoint※ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. Abbreviation: VignetteMidpoint. |
-| Reset Lens Manual Distortion Amount | Reset to default. *button* Abbreviation: ResetLensManualDistortionAmount. |
-| Reset Vignette Amount※ | Reset to default. *button* Abbreviation: ResetVignetteAmount. |
-| Reset Vignette Midpoint※ | Reset to default. *button* Abbreviation: ResetVignetteMidpoint. |
+| Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelLens</span>. |
+| Enable Lens Corrections | Enable or disable all lens corrections. *button* Abbreviation: <span class="notranslate">EnableLensCorrections</span>. |
+| Toggle Profile Corrections | Enable or disable lens profile correction. *button* Abbreviation: <span class="notranslate">LensProfileEnable</span>. |
+| Remove Chromatic Aberration | Toggle Remove Chromatic Aberration. *button* Abbreviation: <span class="notranslate">AutoLateralCA</span>. |
+| Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviation: <span class="notranslate">LensProfileDistortionScale</span>. |
+| Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: <span class="notranslate">LensProfileChromaticAberrationScale</span>. |
+| Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviation: <span class="notranslate">LensProfileVignettingScale</span>. |
+| Constrain to Warp | Enable or disable Constrain Crop. *button* Abbreviation: <span class="notranslate">CropConstrainToWarp</span>. |
+| Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLensProfileDistortionScale</span>. |
+| Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLensProfileChromaticAberrationScale</span>. |
+| Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLensProfileVignettingScale</span>. |
+| Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. Abbreviation: <span class="notranslate">DefringePurpleAmount</span>. |
+| Defringe Purple Hue - Low | See 'Defringe Purple Amount' description for details. Abbreviation: <span class="notranslate">DefringePurpleHueLo</span>. |
+| Defringe Purple Hue - High | See 'Defringe Purple Amount' description for details. Abbreviation: <span class="notranslate">DefringePurpleHueHi</span>. |
+| Defringe Green Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. Abbreviation: <span class="notranslate">DefringeGreenAmount</span>. |
+| Defringe Green Hue - Low | See 'Defringe Green Amount' description for details. Abbreviation: <span class="notranslate">DefringeGreenHueLo</span>. |
+| Defringe Green Hue - High | See 'Defringe Green Amount' description for details. Abbreviation: <span class="notranslate">DefringeGreenHueHi</span>. |
+| Reset Defringe Purple Amount | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDefringePurpleAmount</span>. |
+| Reset Defringe Purple Hue - Low | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDefringePurpleHueLo</span>. |
+| Reset Defringe Purple Hue - High | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDefringePurpleHueHi</span>. |
+| Reset Defringe Green Amount | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDefringeGreenAmount</span>. |
+| Reset Defringe Green Hue - Low | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDefringeGreenHueLo</span>. |
+| Reset Defringe Green Hue - High | Reset to default. *button* Abbreviation: <span class="notranslate">ResetDefringeGreenHueHi</span>. |
+| Lens Manual Distortion Amount | Drag to the right to correct barrel distortion and straighten lines that bend away from the center. Drag to the left to correct pincushion distortion and straighten lines that bend toward the center. Abbreviation: <span class="notranslate">LensManualDistortionAmount</span>. |
+| Vignette Amount※ | Sets the amount of lightening or darkening along the edges of an image. Corrects images that have darkened corners caused by lens faults or improper lens shading. Abbreviation: <span class="notranslate">VignetteAmount</span>. |
+| Vignette Midpoint※ | Specifies the width of area affected by the Amount slider. Specify a lower number to affect more of the image. Specify a higher number to restrict the effect to the edges of the image. Abbreviation: <span class="notranslate">VignetteMidpoint</span>. |
+| Reset Lens Manual Distortion Amount | Reset to default. *button* Abbreviation: <span class="notranslate">ResetLensManualDistortionAmount</span>. |
+| Reset Vignette Amount※ | Reset to default. *button* Abbreviation: <span class="notranslate">ResetVignetteAmount</span>. |
+| Reset Vignette Midpoint※ | Reset to default. *button* Abbreviation: <span class="notranslate">ResetVignetteMidpoint</span>. |
 
 | Transform |  |
 | ---- | ---- |
-| Show Transform | Open Transform Panel in Develop Module. *button* Abbreviation: RevealPanelTransform. |
-| Enable Transform※ | Enable or disable all tranforms. *button* Abbreviation: EnableTransform. |
-| Perspective Correction Off | Upright mode off. *button* Abbreviation: UprightOff. |
-| Perspective Correction Auto | Balanced level, aspect ratio, and perspective corrections. *button* Abbreviation: UprightAuto. |
-| Perspective Correction Level | Perspective corrections are weighted toward horizontal details. *button* Abbreviation: UprightLevel. |
-| Perspective Correction Vertical | Perspective corrections are weighted toward vertical details. *button* Abbreviation: UprightVertical. |
-| Perspective Correction Guided | Perspective corrections guide by drawing lines. *button* Abbreviation: UprightGuided. |
-| Perspective Correction Full | Combination of full Level, Vertical, and Auto perspective corrections. *button* Abbreviation: UprightFull. |
-| Reset Upright Settings | Reset to default. *button* Abbreviation: ResetPerspectiveUpright. |
-| Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. Abbreviation: PerspectiveVertical. |
-| Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. Abbreviation: PerspectiveHorizontal. |
-| Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. Abbreviation: PerspectiveRotate. |
-| Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. Abbreviation: PerspectiveScale. |
-| Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. Abbreviation: PerspectiveAspect. |
-| Perspective X※ | Moves the center of the image laterally. Abbreviation: PerspectiveX. |
-| Perspective Y※ | Moves the center of the image vertically. Abbreviation: PerspectiveY. |
+| Show Transform | Open Transform Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelTransform</span>. |
+| Enable Transform※ | Enable or disable all tranforms. *button* Abbreviation: <span class="notranslate">EnableTransform</span>. |
+| Perspective Correction Off | Upright mode off. *button* Abbreviation: <span class="notranslate">UprightOff</span>. |
+| Perspective Correction Auto | Balanced level, aspect ratio, and perspective corrections. *button* Abbreviation: <span class="notranslate">UprightAuto</span>. |
+| Perspective Correction Level | Perspective corrections are weighted toward horizontal details. *button* Abbreviation: <span class="notranslate">UprightLevel</span>. |
+| Perspective Correction Vertical | Perspective corrections are weighted toward vertical details. *button* Abbreviation: <span class="notranslate">UprightVertical</span>. |
+| Perspective Correction Guided | Perspective corrections guide by drawing lines. *button* Abbreviation: <span class="notranslate">UprightGuided</span>. |
+| Perspective Correction Full | Combination of full Level, Vertical, and Auto perspective corrections. *button* Abbreviation: <span class="notranslate">UprightFull</span>. |
+| Reset Upright Settings | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveUpright</span>. |
+| Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. Abbreviation: <span class="notranslate">PerspectiveVertical</span>. |
+| Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. Abbreviation: <span class="notranslate">PerspectiveHorizontal</span>. |
+| Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. Abbreviation: <span class="notranslate">PerspectiveRotate</span>. |
+| Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. Abbreviation: <span class="notranslate">PerspectiveScale</span>. |
+| Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. Abbreviation: <span class="notranslate">PerspectiveAspect</span>. |
+| Perspective X※ | Moves the center of the image laterally. Abbreviation: <span class="notranslate">PerspectiveX</span>. |
+| Perspective Y※ | Moves the center of the image vertically. Abbreviation: <span class="notranslate">PerspectiveY</span>. |
 
 | Develop |  |
 | ---- | ---- |
-| Reset all transforms | Clears all transforms from the current photo. Must be called while the Develop module is active. Supported in LR versions 7.4 and later. *button* Abbreviation: ResetTransforms. |
+| Reset all transforms | Clears all transforms from the current photo. Must be called while the Develop module is active. Supported in LR versions 7.4 and later. *button* Abbreviation: <span class="notranslate">ResetTransforms</span>. |
 
 | Transform |  |
 | ---- | ---- |
-| Reset Perspective Vertical | Reset to default. *button* Abbreviation: ResetPerspectiveVertical. |
-| Reset Perspective Horizontal | Reset to default. *button* Abbreviation: ResetPerspectiveHorizontal. |
-| Reset Perspective Rotate | Reset to default. *button* Abbreviation: ResetPerspectiveRotate. |
-| Reset Perspective Scale | Reset to default. *button* Abbreviation: ResetPerspectiveScale. |
-| Reset Perspective Aspect | Reset to default. *button* Abbreviation: ResetPerspectiveAspect. |
-| Reset Perspective X※ | Reset to default. *button* Abbreviation: ResetPerspectiveX. |
-| Reset Perspective Y※ | Reset to default. *button* Abbreviation: ResetPerspectiveY. |
+| Reset Perspective Vertical | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveVertical</span>. |
+| Reset Perspective Horizontal | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveHorizontal</span>. |
+| Reset Perspective Rotate | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveRotate</span>. |
+| Reset Perspective Scale | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveScale</span>. |
+| Reset Perspective Aspect | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveAspect</span>. |
+| Reset Perspective X※ | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveX</span>. |
+| Reset Perspective Y※ | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPerspectiveY</span>. |
 
 | Effects |  |
 | ---- | ---- |
-| Show Effects | Open Effects Panel in Develop Module. *button* Abbreviation: RevealPanelEffects. |
-| Enable Effects※ | Enable or disable effects. *button* Abbreviation: EnableEffects. |
-| Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. Abbreviation: PostCropVignetteAmount. |
-| Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviation: PostCropVignetteMidpoint. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. Abbreviation: PostCropVignetteFeather. |
-| Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. Abbreviation: PostCropVignetteRoundness. |
-| Post Crop Vignette Style※ | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviation: PostCropVignetteStyle. |
-| Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* Abbreviation: PostCropVignetteStyleHighlightPriority. |
-| Color Priority※ | Post Crop Vignette Style: Color Priority. *button* Abbreviation: PostCropVignetteStyleColorPriority. |
-| Paint Overlay※ | Post Crop Vignette Style: Paint Overlay. *button* Abbreviation: PostCropVignetteStylePaintOverlay. |
-| Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. Abbreviation: PostCropVignetteHighlightContrast. |
-| Grain Amount | Controls the amount of grain applied to the image. Drag to the right to increase the amount. Set to zero to disable grain. Abbreviation: GrainAmount. |
-| Grain Size | Controls grain particle size. At sizes of 25 or greater, blue is added to make the effect look better with noise reduction. Abbreviation: GrainSize. |
-| Grain Roughness |  Controls the regularity of the grain. Drag to the left to make the grain more uniform; drag to the right to make the grain more uneven. Abbreviation: GrainFrequency. |
-| Reset Dehaze Amount | Reset to default. *button* Abbreviation: ResetDehaze. |
-| Reset Post Crop Vignette Amount | Reset to default. *button* Abbreviation: ResetPostCropVignetteAmount. |
-| Reset Post Crop Vignette Midpoint | Reset to default. *button* Abbreviation: ResetPostCropVignetteMidpoint. |
-| Reset Post Crop Vignette Feather | Reset to default. *button* Abbreviation: ResetPostCropVignetteFeather. |
-| Reset Post Crop Vignette Roundness | Reset to default. *button* Abbreviation: ResetPostCropVignetteRoundness. |
-| Reset Post Crop Vignette Style | Reset to default. *button* Abbreviation: ResetPostCropVignetteStyle. |
-| Reset Post Crop Vignette Highlight Contrast | Reset to default. *button* Abbreviation: ResetPostCropVignetteHighlightContrast. |
-| Reset Grain Amount | Reset to default. *button* Abbreviation: ResetGrainAmount. |
-| Reset Grain Size | Reset to default. *button* Abbreviation: ResetGrainSize. |
-| Reset Grain Roughness | Reset to default. *button* Abbreviation: ResetGrainFrequency. |
+| Show Effects | Open Effects Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelEffects</span>. |
+| Enable Effects※ | Enable or disable effects. *button* Abbreviation: <span class="notranslate">EnableEffects</span>. |
+| Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. Abbreviation: <span class="notranslate">PostCropVignetteAmount</span>. |
+| Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviation: <span class="notranslate">PostCropVignetteMidpoint</span>. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. Abbreviation: <span class="notranslate">PostCropVignetteFeather</span>. |
+| Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. Abbreviation: <span class="notranslate">PostCropVignetteRoundness</span>. |
+| Post Crop Vignette Style※ | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviation: <span class="notranslate">PostCropVignetteStyle</span>. |
+| Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* Abbreviation: <span class="notranslate">PostCropVignetteStyleHighlightPriority</span>. |
+| Color Priority※ | Post Crop Vignette Style: Color Priority. *button* Abbreviation: <span class="notranslate">PostCropVignetteStyleColorPriority</span>. |
+| Paint Overlay※ | Post Crop Vignette Style: Paint Overlay. *button* Abbreviation: <span class="notranslate">PostCropVignetteStylePaintOverlay</span>. |
+| Post Crop Vignette Highlight Contrast | (Highlight Priority and Color Priority only) Controls the degree of highlight contrast preserved when Amount is negative. Suitable for photos with small highlights, such as candles and lamps. Abbreviation: <span class="notranslate">PostCropVignetteHighlightContrast</span>. |
+| Grain Amount | Controls the amount of grain applied to the image. Drag to the right to increase the amount. Set to zero to disable grain. Abbreviation: <span class="notranslate">GrainAmount</span>. |
+| Grain Size | Controls grain particle size. At sizes of 25 or greater, blue is added to make the effect look better with noise reduction. Abbreviation: <span class="notranslate">GrainSize</span>. |
+| Grain Roughness |  Controls the regularity of the grain. Drag to the left to make the grain more uniform; drag to the right to make the grain more uneven. Abbreviation: <span class="notranslate">GrainFrequency</span>. |
+| Reset Post Crop Vignette Amount | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPostCropVignetteAmount</span>. |
+| Reset Post Crop Vignette Midpoint | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPostCropVignetteMidpoint</span>. |
+| Reset Post Crop Vignette Feather | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPostCropVignetteFeather</span>. |
+| Reset Post Crop Vignette Roundness | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPostCropVignetteRoundness</span>. |
+| Reset Post Crop Vignette Style | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPostCropVignetteStyle</span>. |
+| Reset Post Crop Vignette Highlight Contrast | Reset to default. *button* Abbreviation: <span class="notranslate">ResetPostCropVignetteHighlightContrast</span>. |
+| Reset Grain Amount | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrainAmount</span>. |
+| Reset Grain Size | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrainSize</span>. |
+| Reset Grain Roughness | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGrainFrequency</span>. |
 
 | Calibration |  |
 | ---- | ---- |
-| Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: RevealPanelCalibrate. |
-| Enable Calibration※ | Enable or disable custom camera calibration. *button* Abbreviation: EnableCalibration. |
-| Standard※ | Applies the Adobe Standard profile. *button* Abbreviation: Profile_Adobe_Standard. |
-| Camera Bold※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Bold. |
-| Camera Clear※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Clear. |
-| Camera Color※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Color. |
-| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Darker_Skin_Tone. |
-| Camera Deep※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Deep. |
-| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Faithful. |
-| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Flat. |
-| Camera Landscape※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Landscape. |
-| Camera Light※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Light. |
-| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Lighter_Skin_Tone. |
-| Camera L-Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_LMonochrome. |
-| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monochrome. |
-| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monotone. |
-| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Muted. |
-| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* *button* Abbreviation: Profile_Camera_Natural. |
-| Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Neutral. |
-| Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Portrait. |
-| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Positive_Film. |
-| Camera Scenery※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Scenery. |
-| Camera Standard※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Standard. |
-| Camera Vibrant※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vibrant. |
-| Camera Vivid※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Vivid. |
-| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Blue. |
-| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Green. |
-| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Vivid_Red. |
-| Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviation: ShadowTint. |
-| Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: RedHue. |
-| Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: RedSaturation. |
-| Green Hue Calibration | For the green primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: GreenHue. |
-| Green Saturation Calibration | For the green primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: GreenSaturation. |
-| Blue Hue Calibration | For the blue primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: BlueHue. |
-| Blue Saturation Calibration | For the blue primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: BlueSaturation. |
-| Reset Shadow Tint Calibration | Reset to default. *button* Abbreviation: ResetShadowTint. |
-| Reset Red Hue Calibration | Reset to default. *button* Abbreviation: ResetRedHue. |
-| Reset Red Saturation Calibration | Reset to default. *button* Abbreviation: ResetRedSaturation. |
-| Reset Green Hue Calibration | Reset to default. *button* Abbreviation: ResetGreenHue. |
-| Reset Green Saturation Calibration | Reset to default. *button* Abbreviation: ResetGreenSaturation. |
-| Reset Blue Hue Calibration | Reset to default. *button* Abbreviation: ResetBlueHue. |
-| Reset Blue Saturation Calibration | Reset to default. *button* Abbreviation: ResetBlueSaturation. |
+| Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: <span class="notranslate">RevealPanelCalibrate</span>. |
+| Enable Calibration※ | Enable or disable custom camera calibration. *button* Abbreviation: <span class="notranslate">EnableCalibration</span>. |
+| Standard※ | Applies the Adobe Standard profile. *button* Abbreviation: <span class="notranslate">Profile_Adobe_Standard</span>. |
+| Camera Bold※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Bold</span>. |
+| Camera Clear※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Clear</span>. |
+| Camera Color※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Color</span>. |
+| Camera Darker Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Darker_Skin_Tone</span>. |
+| Camera Deep※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Deep</span>. |
+| Camera Faithful※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Faithful</span>. |
+| Camera Flat※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Flat</span>. |
+| Camera Landscape※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Landscape</span>. |
+| Camera Light※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Light</span>. |
+| Camera Lighter Skin Tone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Lighter_Skin_Tone</span>. |
+| Camera L-Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_LMonochrome</span>. |
+| Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Monochrome</span>. |
+| Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Monotone</span>. |
+| Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Muted</span>. |
+| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* *button* Abbreviation: <span class="notranslate">Profile_Camera_Natural</span>. |
+| Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Neutral</span>. |
+| Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Portrait</span>. |
+| Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Positive_Film</span>. |
+| Camera Scenery※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Scenery</span>. |
+| Camera Standard※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Standard</span>. |
+| Camera Vibrant※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Vibrant</span>. |
+| Camera Vivid※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: <span class="notranslate">Profile_Camera_Vivid</span>. |
+| Camera Vivid Blue※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Vivid_Blue</span>. |
+| Camera Vivid Green※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Vivid_Green</span>. |
+| Camera Vivid Red※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: <span class="notranslate">Profile_Camera_Vivid_Red</span>. |
+| Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviation: <span class="notranslate">ShadowTint</span>. |
+| Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: <span class="notranslate">RedHue</span>. |
+| Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: <span class="notranslate">RedSaturation</span>. |
+| Green Hue Calibration | For the green primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: <span class="notranslate">GreenHue</span>. |
+| Green Saturation Calibration | For the green primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: <span class="notranslate">GreenSaturation</span>. |
+| Blue Hue Calibration | For the blue primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: <span class="notranslate">BlueHue</span>. |
+| Blue Saturation Calibration | For the blue primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: <span class="notranslate">BlueSaturation</span>. |
+| Reset Shadow Tint Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetShadowTint</span>. |
+| Reset Red Hue Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetRedHue</span>. |
+| Reset Red Saturation Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetRedSaturation</span>. |
+| Reset Green Hue Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGreenHue</span>. |
+| Reset Green Saturation Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetGreenSaturation</span>. |
+| Reset Blue Hue Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetBlueHue</span>. |
+| Reset Blue Saturation Calibration | Reset to default. *button* Abbreviation: <span class="notranslate">ResetBlueSaturation</span>. |
 
 | Develop Presets |  |
 | ---- | ---- |
-| Develop Preset 1 | Apply preset 1 to active photo only. *button* Abbreviation: Preset_1. |
-| Develop Preset 2 | Apply preset 2 to active photo only. *button* Abbreviation: Preset_2. |
-| Develop Preset 3 | Apply preset 3 to active photo only. *button* Abbreviation: Preset_3. |
-| Develop Preset 4 | Apply preset 4 to active photo only. *button* Abbreviation: Preset_4. |
-| Develop Preset 5 | Apply preset 5 to active photo only. *button* Abbreviation: Preset_5. |
-| Develop Preset 6 | Apply preset 6 to active photo only. *button* Abbreviation: Preset_6. |
-| Develop Preset 7 | Apply preset 7 to active photo only. *button* Abbreviation: Preset_7. |
-| Develop Preset 8 | Apply preset 8 to active photo only. *button* Abbreviation: Preset_8. |
-| Develop Preset 9 | Apply preset 9 to active photo only. *button* Abbreviation: Preset_9. |
-| Develop Preset 10 | Apply preset 10 to active photo only. *button* Abbreviation: Preset_10. |
-| Develop Preset 11 | Apply preset 11 to active photo only. *button* Abbreviation: Preset_11. |
-| Develop Preset 12 | Apply preset 12 to active photo only. *button* Abbreviation: Preset_12. |
-| Develop Preset 13 | Apply preset 13 to active photo only. *button* Abbreviation: Preset_13. |
-| Develop Preset 14 | Apply preset 14 to active photo only. *button* Abbreviation: Preset_14. |
-| Develop Preset 15 | Apply preset 15 to active photo only. *button* Abbreviation: Preset_15. |
-| Develop Preset 16 | Apply preset 16 to active photo only. *button* Abbreviation: Preset_16. |
-| Develop Preset 17 | Apply preset 17 to active photo only. *button* Abbreviation: Preset_17. |
-| Develop Preset 18 | Apply preset 18 to active photo only. *button* Abbreviation: Preset_18. |
-| Develop Preset 19 | Apply preset 19 to active photo only. *button* Abbreviation: Preset_19. |
-| Develop Preset 20 | Apply preset 20 to active photo only. *button* Abbreviation: Preset_20. |
-| Develop Preset 21 | Apply preset 21 to active photo only. *button* Abbreviation: Preset_21. |
-| Develop Preset 22 | Apply preset 22 to active photo only. *button* Abbreviation: Preset_22. |
-| Develop Preset 23 | Apply preset 23 to active photo only. *button* Abbreviation: Preset_23. |
-| Develop Preset 24 | Apply preset 24 to active photo only. *button* Abbreviation: Preset_24. |
-| Develop Preset 25 | Apply preset 25 to active photo only. *button* Abbreviation: Preset_25. |
-| Develop Preset 26 | Apply preset 26 to active photo only. *button* Abbreviation: Preset_26. |
-| Develop Preset 27 | Apply preset 27 to active photo only. *button* Abbreviation: Preset_27. |
-| Develop Preset 28 | Apply preset 28 to active photo only. *button* Abbreviation: Preset_28. |
-| Develop Preset 29 | Apply preset 29 to active photo only. *button* Abbreviation: Preset_29. |
-| Develop Preset 30 | Apply preset 30 to active photo only. *button* Abbreviation: Preset_30. |
-| Develop Preset 31 | Apply preset 31 to active photo only. *button* Abbreviation: Preset_31. |
-| Develop Preset 32 | Apply preset 32 to active photo only. *button* Abbreviation: Preset_32. |
-| Develop Preset 33 | Apply preset 33 to active photo only. *button* Abbreviation: Preset_33. |
-| Develop Preset 34 | Apply preset 34 to active photo only. *button* Abbreviation: Preset_34. |
-| Develop Preset 35 | Apply preset 35 to active photo only. *button* Abbreviation: Preset_35. |
-| Develop Preset 36 | Apply preset 36 to active photo only. *button* Abbreviation: Preset_36. |
-| Develop Preset 37 | Apply preset 37 to active photo only. *button* Abbreviation: Preset_37. |
-| Develop Preset 38 | Apply preset 38 to active photo only. *button* Abbreviation: Preset_38. |
-| Develop Preset 39 | Apply preset 39 to active photo only. *button* Abbreviation: Preset_39. |
-| Develop Preset 40 | Apply preset 40 to active photo only. *button* Abbreviation: Preset_40. |
-| Develop Preset 41 | Apply preset 41 to active photo only. *button* Abbreviation: Preset_41. |
-| Develop Preset 42 | Apply preset 42 to active photo only. *button* Abbreviation: Preset_42. |
-| Develop Preset 43 | Apply preset 43 to active photo only. *button* Abbreviation: Preset_43. |
-| Develop Preset 44 | Apply preset 44 to active photo only. *button* Abbreviation: Preset_44. |
-| Develop Preset 45 | Apply preset 45 to active photo only. *button* Abbreviation: Preset_45. |
-| Develop Preset 46 | Apply preset 46 to active photo only. *button* Abbreviation: Preset_46. |
-| Develop Preset 47 | Apply preset 47 to active photo only. *button* Abbreviation: Preset_47. |
-| Develop Preset 48 | Apply preset 48 to active photo only. *button* Abbreviation: Preset_48. |
-| Develop Preset 49 | Apply preset 49 to active photo only. *button* Abbreviation: Preset_49. |
-| Develop Preset 50 | Apply preset 50 to active photo only. *button* Abbreviation: Preset_50. |
-| Develop Preset 51 | Apply preset 51 to active photo only. *button* Abbreviation: Preset_51. |
-| Develop Preset 52 | Apply preset 52 to active photo only. *button* Abbreviation: Preset_52. |
-| Develop Preset 53 | Apply preset 53 to active photo only. *button* Abbreviation: Preset_53. |
-| Develop Preset 54 | Apply preset 54 to active photo only. *button* Abbreviation: Preset_54. |
-| Develop Preset 55 | Apply preset 55 to active photo only. *button* Abbreviation: Preset_55. |
-| Develop Preset 56 | Apply preset 56 to active photo only. *button* Abbreviation: Preset_56. |
-| Develop Preset 57 | Apply preset 57 to active photo only. *button* Abbreviation: Preset_57. |
-| Develop Preset 58 | Apply preset 58 to active photo only. *button* Abbreviation: Preset_58. |
-| Develop Preset 59 | Apply preset 59 to active photo only. *button* Abbreviation: Preset_59. |
-| Develop Preset 60 | Apply preset 60 to active photo only. *button* Abbreviation: Preset_60. |
-| Develop Preset 61 | Apply preset 61 to active photo only. *button* Abbreviation: Preset_61. |
-| Develop Preset 62 | Apply preset 62 to active photo only. *button* Abbreviation: Preset_62. |
-| Develop Preset 63 | Apply preset 63 to active photo only. *button* Abbreviation: Preset_63. |
-| Develop Preset 64 | Apply preset 64 to active photo only. *button* Abbreviation: Preset_64. |
-| Develop Preset 65 | Apply preset 65 to active photo only. *button* Abbreviation: Preset_65. |
-| Develop Preset 66 | Apply preset 66 to active photo only. *button* Abbreviation: Preset_66. |
-| Develop Preset 67 | Apply preset 67 to active photo only. *button* Abbreviation: Preset_67. |
-| Develop Preset 68 | Apply preset 68 to active photo only. *button* Abbreviation: Preset_68. |
-| Develop Preset 69 | Apply preset 69 to active photo only. *button* Abbreviation: Preset_69. |
-| Develop Preset 70 | Apply preset 70 to active photo only. *button* Abbreviation: Preset_70. |
-| Develop Preset 71 | Apply preset 71 to active photo only. *button* Abbreviation: Preset_71. |
-| Develop Preset 72 | Apply preset 72 to active photo only. *button* Abbreviation: Preset_72. |
-| Develop Preset 73 | Apply preset 73 to active photo only. *button* Abbreviation: Preset_73. |
-| Develop Preset 74 | Apply preset 74 to active photo only. *button* Abbreviation: Preset_74. |
-| Develop Preset 75 | Apply preset 75 to active photo only. *button* Abbreviation: Preset_75. |
-| Develop Preset 76 | Apply preset 76 to active photo only. *button* Abbreviation: Preset_76. |
-| Develop Preset 77 | Apply preset 77 to active photo only. *button* Abbreviation: Preset_77. |
-| Develop Preset 78 | Apply preset 78 to active photo only. *button* Abbreviation: Preset_78. |
-| Develop Preset 79 | Apply preset 79 to active photo only. *button* Abbreviation: Preset_79. |
-| Develop Preset 80 | Apply preset 80 to active photo only. *button* Abbreviation: Preset_80. |
+| Develop Preset 1 | Apply preset 1 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_1</span>. |
+| Develop Preset 2 | Apply preset 2 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_2</span>. |
+| Develop Preset 3 | Apply preset 3 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_3</span>. |
+| Develop Preset 4 | Apply preset 4 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_4</span>. |
+| Develop Preset 5 | Apply preset 5 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_5</span>. |
+| Develop Preset 6 | Apply preset 6 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_6</span>. |
+| Develop Preset 7 | Apply preset 7 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_7</span>. |
+| Develop Preset 8 | Apply preset 8 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_8</span>. |
+| Develop Preset 9 | Apply preset 9 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_9</span>. |
+| Develop Preset 10 | Apply preset 10 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_10</span>. |
+| Develop Preset 11 | Apply preset 11 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_11</span>. |
+| Develop Preset 12 | Apply preset 12 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_12</span>. |
+| Develop Preset 13 | Apply preset 13 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_13</span>. |
+| Develop Preset 14 | Apply preset 14 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_14</span>. |
+| Develop Preset 15 | Apply preset 15 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_15</span>. |
+| Develop Preset 16 | Apply preset 16 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_16</span>. |
+| Develop Preset 17 | Apply preset 17 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_17</span>. |
+| Develop Preset 18 | Apply preset 18 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_18</span>. |
+| Develop Preset 19 | Apply preset 19 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_19</span>. |
+| Develop Preset 20 | Apply preset 20 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_20</span>. |
+| Develop Preset 21 | Apply preset 21 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_21</span>. |
+| Develop Preset 22 | Apply preset 22 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_22</span>. |
+| Develop Preset 23 | Apply preset 23 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_23</span>. |
+| Develop Preset 24 | Apply preset 24 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_24</span>. |
+| Develop Preset 25 | Apply preset 25 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_25</span>. |
+| Develop Preset 26 | Apply preset 26 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_26</span>. |
+| Develop Preset 27 | Apply preset 27 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_27</span>. |
+| Develop Preset 28 | Apply preset 28 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_28</span>. |
+| Develop Preset 29 | Apply preset 29 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_29</span>. |
+| Develop Preset 30 | Apply preset 30 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_30</span>. |
+| Develop Preset 31 | Apply preset 31 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_31</span>. |
+| Develop Preset 32 | Apply preset 32 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_32</span>. |
+| Develop Preset 33 | Apply preset 33 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_33</span>. |
+| Develop Preset 34 | Apply preset 34 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_34</span>. |
+| Develop Preset 35 | Apply preset 35 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_35</span>. |
+| Develop Preset 36 | Apply preset 36 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_36</span>. |
+| Develop Preset 37 | Apply preset 37 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_37</span>. |
+| Develop Preset 38 | Apply preset 38 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_38</span>. |
+| Develop Preset 39 | Apply preset 39 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_39</span>. |
+| Develop Preset 40 | Apply preset 40 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_40</span>. |
+| Develop Preset 41 | Apply preset 41 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_41</span>. |
+| Develop Preset 42 | Apply preset 42 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_42</span>. |
+| Develop Preset 43 | Apply preset 43 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_43</span>. |
+| Develop Preset 44 | Apply preset 44 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_44</span>. |
+| Develop Preset 45 | Apply preset 45 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_45</span>. |
+| Develop Preset 46 | Apply preset 46 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_46</span>. |
+| Develop Preset 47 | Apply preset 47 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_47</span>. |
+| Develop Preset 48 | Apply preset 48 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_48</span>. |
+| Develop Preset 49 | Apply preset 49 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_49</span>. |
+| Develop Preset 50 | Apply preset 50 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_50</span>. |
+| Develop Preset 51 | Apply preset 51 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_51</span>. |
+| Develop Preset 52 | Apply preset 52 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_52</span>. |
+| Develop Preset 53 | Apply preset 53 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_53</span>. |
+| Develop Preset 54 | Apply preset 54 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_54</span>. |
+| Develop Preset 55 | Apply preset 55 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_55</span>. |
+| Develop Preset 56 | Apply preset 56 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_56</span>. |
+| Develop Preset 57 | Apply preset 57 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_57</span>. |
+| Develop Preset 58 | Apply preset 58 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_58</span>. |
+| Develop Preset 59 | Apply preset 59 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_59</span>. |
+| Develop Preset 60 | Apply preset 60 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_60</span>. |
+| Develop Preset 61 | Apply preset 61 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_61</span>. |
+| Develop Preset 62 | Apply preset 62 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_62</span>. |
+| Develop Preset 63 | Apply preset 63 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_63</span>. |
+| Develop Preset 64 | Apply preset 64 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_64</span>. |
+| Develop Preset 65 | Apply preset 65 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_65</span>. |
+| Develop Preset 66 | Apply preset 66 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_66</span>. |
+| Develop Preset 67 | Apply preset 67 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_67</span>. |
+| Develop Preset 68 | Apply preset 68 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_68</span>. |
+| Develop Preset 69 | Apply preset 69 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_69</span>. |
+| Develop Preset 70 | Apply preset 70 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_70</span>. |
+| Develop Preset 71 | Apply preset 71 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_71</span>. |
+| Develop Preset 72 | Apply preset 72 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_72</span>. |
+| Develop Preset 73 | Apply preset 73 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_73</span>. |
+| Develop Preset 74 | Apply preset 74 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_74</span>. |
+| Develop Preset 75 | Apply preset 75 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_75</span>. |
+| Develop Preset 76 | Apply preset 76 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_76</span>. |
+| Develop Preset 77 | Apply preset 77 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_77</span>. |
+| Develop Preset 78 | Apply preset 78 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_78</span>. |
+| Develop Preset 79 | Apply preset 79 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_79</span>. |
+| Develop Preset 80 | Apply preset 80 to active photo only. *button* Abbreviation: <span class="notranslate">Preset_80</span>. |
 
 | Keywords |  |
 | ---- | ---- |
-| Keyword 1 | Apply keyword 1 to active photo only. *button* Abbreviation: Keyword1. |
-| Keyword 2 | Apply keyword 2 to active photo only. *button* Abbreviation: Keyword2. |
-| Keyword 3 | Apply keyword 3 to active photo only. *button* Abbreviation: Keyword3. |
-| Keyword 4 | Apply keyword 4 to active photo only. *button* Abbreviation: Keyword4. |
-| Keyword 5 | Apply keyword 5 to active photo only. *button* Abbreviation: Keyword5. |
-| Keyword 6 | Apply keyword 6 to active photo only. *button* Abbreviation: Keyword6. |
-| Keyword 7 | Apply keyword 7 to active photo only. *button* Abbreviation: Keyword7. |
-| Keyword 8 | Apply keyword 8 to active photo only. *button* Abbreviation: Keyword8. |
-| Keyword 9 | Apply keyword 9 to active photo only. *button* Abbreviation: Keyword9. |
-| Keyword 10 | Apply keyword 10 to active photo only. *button* Abbreviation: Keyword10. |
-| Keyword 11 | Apply keyword 11 to active photo only. *button* Abbreviation: Keyword11. |
-| Keyword 12 | Apply keyword 12 to active photo only. *button* Abbreviation: Keyword12. |
-| Keyword 13 | Apply keyword 13 to active photo only. *button* Abbreviation: Keyword13. |
-| Keyword 14 | Apply keyword 14 to active photo only. *button* Abbreviation: Keyword14. |
-| Keyword 15 | Apply keyword 15 to active photo only. *button* Abbreviation: Keyword15. |
-| Keyword 16 | Apply keyword 16 to active photo only. *button* Abbreviation: Keyword16. |
+| Keyword 1 | Apply keyword 1 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword1</span>. |
+| Keyword 2 | Apply keyword 2 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword2</span>. |
+| Keyword 3 | Apply keyword 3 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword3</span>. |
+| Keyword 4 | Apply keyword 4 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword4</span>. |
+| Keyword 5 | Apply keyword 5 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword5</span>. |
+| Keyword 6 | Apply keyword 6 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword6</span>. |
+| Keyword 7 | Apply keyword 7 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword7</span>. |
+| Keyword 8 | Apply keyword 8 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword8</span>. |
+| Keyword 9 | Apply keyword 9 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword9</span>. |
+| Keyword 10 | Apply keyword 10 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword10</span>. |
+| Keyword 11 | Apply keyword 11 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword11</span>. |
+| Keyword 12 | Apply keyword 12 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword12</span>. |
+| Keyword 13 | Apply keyword 13 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword13</span>. |
+| Keyword 14 | Apply keyword 14 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword14</span>. |
+| Keyword 15 | Apply keyword 15 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword15</span>. |
+| Keyword 16 | Apply keyword 16 to active photo only. *button* Abbreviation: <span class="notranslate">Keyword16</span>. |
 
 | Local Adjustments |  |
 | ---- | ---- |
-| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: GraduatedFilter. |
-| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RadialFilter. |
-| Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
-| Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
-| Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
-| Brush — Size | Change adjustment brush size. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeBrushSize. |
-| Brush — Size — smaller | Reduce adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeSmaller. |
-| Brush — Size — larger | Increase adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeLarger. |
-| Brush — Feather | Change adjustment brush feather size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeFeatherSize. |
-| Brush — Feather — smaller | Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushFeatherSmaller. |
-| Brush — Feather — larger | Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushFeatherLarger. |
-| Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
-| Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
-| Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |
-| Local Adjustments Contrast (PV2010 and PV2012) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Contrast. |
-| Local Adjustments Highlights (PV2012) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Highlights. |
-| Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Shadows. |
-| Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Whites2012. |
-| Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Blacks2012. |
-| Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Clarity. |
-| Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Dehaze. |
-| Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Saturation. |
-| Local Adjustments Sharpness (PV2010 and PV2012) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Sharpness. |
-| Local Adjustments Luminence Noise Reduction (PV2012) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_LuminanceNoise. |
-| Local Adjustments Moire (PV2012) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Moire. |
-| Local Adjustments Defringe (PV2012) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Defringe. |
-| Local Toning Luminance (PV2010) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_ToningLuminance. |
-| Reset Local Adjustments Temp. (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Temperature. |
-| Reset Local Adjustments Tint (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Tint. |
-| Reset Local Adjustments Exposure (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Exposure. |
-| Reset Local Adjustments Contrast (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Contrast. |
-| Reset Local Adjustments Highlights (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Highlights. |
-| Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Shadows. |
-| Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Whites2012. |
-| Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Blacks2012. |
-| Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Clarity. |
-| Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Dehaze. |
-| Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Saturation. |
-| Reset Local Adjustments Sharpness (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Sharpness. |
-| Reset Local Adjustments Luminence Noise Reduction (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_LuminanceNoise. |
-| Reset Local Adjustments Moire (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Moire. |
-| Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Defringe. |
-| Reset Local Toning Luminance (PV2010) | Reset to default. *button* Abbreviation: Resetlocal_ToningLuminance. |
-| Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviation: EnableCircularGradientBasedCorrections. |
-| Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviation: EnableGradientBasedCorrections. |
-| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviation: EnablePaintBasedCorrections. |
-| Enable Red-Eye※ | Enable or disable red eye correction. *button* Abbreviation: EnableRedEye. |
-| Enable Spot Removal※ | Enable or disable spot removal. *button* Abbreviation: EnableRetouch. |
-| Reset Radial Filters | Delete radial filter. *button* Abbreviation: ResetCircGrad. |
-| Reset Graduated Filters | Delete graduated filter. *button* Abbreviation: ResetGradient. |
-| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: ResetBrushing. |
-| Reset Red-Eye | Delete red eye correction. *button* Abbreviation: ResetRedeye. |
-| Reset Spot Removal | Delete spot removal. *button* Abbreviation: ResetSpotRem. |
-| Show Mask Overlay | Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
-| Overlay Color | Change Mask Overlay Color. *button* Abbreviation: CycleMaskOverlayColor. |
-| Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: LocalPreset1. |
-| Local adjustments presets 2 | Use preset 2 for localized adjustments. *button* Abbreviation: LocalPreset2. |
-| Local adjustments presets 3 | Use preset 3 for localized adjustments. *button* Abbreviation: LocalPreset3. |
-| Local adjustments presets 4 | Use preset 4 for localized adjustments. *button* Abbreviation: LocalPreset4. |
-| Local adjustments presets 5 | Use preset 5 for localized adjustments. *button* Abbreviation: LocalPreset5. |
-| Local adjustments presets 6 | Use preset 6 for localized adjustments. *button* Abbreviation: LocalPreset6. |
-| Local adjustments presets 7 | Use preset 7 for localized adjustments. *button* Abbreviation: LocalPreset7. |
-| Local adjustments presets 8 | Use preset 8 for localized adjustments. *button* Abbreviation: LocalPreset8. |
-| Local adjustments presets 9 | Use preset 9 for localized adjustments. *button* Abbreviation: LocalPreset9. |
-| Local adjustments presets 10 | Use preset 10 for localized adjustments. *button* Abbreviation: LocalPreset10. |
-| Local adjustments presets 11 | Use preset 11 for localized adjustments. *button* Abbreviation: LocalPreset11. |
-| Local adjustments presets 12 | Use preset 12 for localized adjustments. *button* Abbreviation: LocalPreset12. |
-| Local adjustments presets 13 | Use preset 13 for localized adjustments. *button* Abbreviation: LocalPreset13. |
-| Local adjustments presets 14 | Use preset 14 for localized adjustments. *button* Abbreviation: LocalPreset14. |
-| Local adjustments presets 15 | Use preset 15 for localized adjustments. *button* Abbreviation: LocalPreset15. |
-| Local adjustments presets 16 | Use preset 16 for localized adjustments. *button* Abbreviation: LocalPreset16. |
+| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: <span class="notranslate">GraduatedFilter</span>. |
+| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: <span class="notranslate">RadialFilter</span>. |
+| Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: <span class="notranslate">RedEye</span>. |
+| Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: <span class="notranslate">SpotRemoval</span>. |
+| Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: <span class="notranslate">AdjustmentBrush</span>. |
+| Brush — Size | Change adjustment brush size. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">ChangeBrushSize</span>. |
+| Brush — Size — smaller | Reduce adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: <span class="notranslate">BrushSizeSmaller</span>. |
+| Brush — Size — larger | Increase adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: <span class="notranslate">BrushSizeLarger</span>. |
+| Brush — Feather | Change adjustment brush feather size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: <span class="notranslate">ChangeFeatherSize</span>. |
+| Brush — Feather — smaller | Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: <span class="notranslate">BrushFeatherSmaller</span>. |
+| Brush — Feather — larger | Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: <span class="notranslate">BrushFeatherLarger</span>. |
+| Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Temperature</span>. |
+| Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Tint</span>. |
+| Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Exposure</span>. |
+| Local Adjustments Contrast (PV2010 and PV2012) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Contrast</span>. |
+| Local Adjustments Highlights (PV2012) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Highlights</span>. |
+| Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Shadows</span>. |
+| Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Whites2012</span>. |
+| Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Blacks2012</span>. |
+| Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Clarity</span>. |
+| Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Dehaze</span>. |
+| Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Saturation</span>. |
+| Local Adjustments Sharpness (PV2010 and PV2012) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Sharpness</span>. |
+| Local Adjustments Luminence Noise Reduction (PV2012) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_LuminanceNoise</span>. |
+| Local Adjustments Moire (PV2012) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Moire</span>. |
+| Local Adjustments Defringe (PV2012) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_Defringe</span>. |
+| Local Toning Luminance (PV2010) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: <span class="notranslate">local_ToningLuminance</span>. |
+| Reset Local Adjustments Temp. (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Temperature</span>. |
+| Reset Local Adjustments Tint (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Tint</span>. |
+| Reset Local Adjustments Exposure (PV2010 and PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Exposure</span>. |
+| Reset Local Adjustments Contrast (PV2010 and PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Contrast</span>. |
+| Reset Local Adjustments Highlights (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Highlights</span>. |
+| Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Shadows</span>. |
+| Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Whites2012</span>. |
+| Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Blacks2012</span>. |
+| Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Clarity</span>. |
+| Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Dehaze</span>. |
+| Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Saturation</span>. |
+| Reset Local Adjustments Sharpness (PV2010 and PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Sharpness</span>. |
+| Reset Local Adjustments Luminence Noise Reduction (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_LuminanceNoise</span>. |
+| Reset Local Adjustments Moire (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Moire</span>. |
+| Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_Defringe</span>. |
+| Reset Local Toning Luminance (PV2010) | Reset to default. *button* Abbreviation: <span class="notranslate">Resetlocal_ToningLuminance</span>. |
+| Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviation: <span class="notranslate">EnableCircularGradientBasedCorrections</span>. |
+| Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviation: <span class="notranslate">EnableGradientBasedCorrections</span>. |
+| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviation: <span class="notranslate">EnablePaintBasedCorrections</span>. |
+| Enable Red-Eye※ | Enable or disable red eye correction. *button* Abbreviation: <span class="notranslate">EnableRedEye</span>. |
+| Enable Spot Removal※ | Enable or disable spot removal. *button* Abbreviation: <span class="notranslate">EnableRetouch</span>. |
+| Reset Radial Filters | Delete radial filter. *button* Abbreviation: <span class="notranslate">ResetCircGrad</span>. |
+| Reset Graduated Filters | Delete graduated filter. *button* Abbreviation: <span class="notranslate">ResetGradient</span>. |
+| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: <span class="notranslate">ResetBrushing</span>. |
+| Reset Red-Eye | Delete red eye correction. *button* Abbreviation: <span class="notranslate">ResetRedeye</span>. |
+| Reset Spot Removal | Delete spot removal. *button* Abbreviation: <span class="notranslate">ResetSpotRem</span>. |
+| Show Mask Overlay | Show or hide the mask overlay. *button* Abbreviation: <span class="notranslate">ShowMaskOverlay</span>. |
+| Overlay Color | Change Mask Overlay Color. *button* Abbreviation: <span class="notranslate">CycleMaskOverlayColor</span>. |
+| Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset1</span>. |
+| Local adjustments presets 2 | Use preset 2 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset2</span>. |
+| Local adjustments presets 3 | Use preset 3 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset3</span>. |
+| Local adjustments presets 4 | Use preset 4 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset4</span>. |
+| Local adjustments presets 5 | Use preset 5 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset5</span>. |
+| Local adjustments presets 6 | Use preset 6 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset6</span>. |
+| Local adjustments presets 7 | Use preset 7 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset7</span>. |
+| Local adjustments presets 8 | Use preset 8 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset8</span>. |
+| Local adjustments presets 9 | Use preset 9 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset9</span>. |
+| Local adjustments presets 10 | Use preset 10 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset10</span>. |
+| Local adjustments presets 11 | Use preset 11 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset11</span>. |
+| Local adjustments presets 12 | Use preset 12 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset12</span>. |
+| Local adjustments presets 13 | Use preset 13 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset13</span>. |
+| Local adjustments presets 14 | Use preset 14 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset14</span>. |
+| Local adjustments presets 15 | Use preset 15 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset15</span>. |
+| Local adjustments presets 16 | Use preset 16 for localized adjustments. *button* Abbreviation: <span class="notranslate">LocalPreset16</span>. |
 
 | Crop |  |
 | ---- | ---- |
-| Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: straightenAngle. |
-| Crop Angle※ | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. Abbreviation: CropAngle. |
-| Crop - Bottom※ | Adjust bottom of crop rectangle. Abbreviation: CropBottom. |
-| Crop - Left※ | Adjust left side of crop rectangle. Abbreviation: CropLeft. |
-| Crop - Right※ | Adjust right side of crop rectangle. Abbreviation: CropRight. |
-| Crop - Top※ | Adjust top of crop rectangle. Abbreviation: CropTop. |
-| Reset Crop | Reset the crop angle and frame for the current photo. *button* Abbreviation: ResetCrop. |
-| Reset Straighten Angle | Reset crop angle. *button* Abbreviation: ResetstraightenAngle. |
-| Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: CropOverlay. |
+| Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: <span class="notranslate">straightenAngle</span>. |
+| Crop Angle※ | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. Abbreviation: <span class="notranslate">CropAngle</span>. |
+| Crop - Bottom※ | Adjust bottom of crop rectangle. Abbreviation: <span class="notranslate">CropBottom</span>. |
+| Crop - Left※ | Adjust left side of crop rectangle. Abbreviation: <span class="notranslate">CropLeft</span>. |
+| Crop - Right※ | Adjust right side of crop rectangle. Abbreviation: <span class="notranslate">CropRight</span>. |
+| Crop - Top※ | Adjust top of crop rectangle. Abbreviation: <span class="notranslate">CropTop</span>. |
+| Reset Crop | Reset the crop angle and frame for the current photo. *button* Abbreviation: <span class="notranslate">ResetCrop</span>. |
+| Reset Straighten Angle | Reset crop angle. *button* Abbreviation: <span class="notranslate">ResetstraightenAngle</span>. |
+| Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: <span class="notranslate">CropOverlay</span>. |
 
 | Select Tools, Modules and Panels |  |
 | ---- | ---- |
-| Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviation: Loupe. |
-| Show Map | Switch to Map module. *button* Abbreviation: SwToMmap. |
-| Show Book | Switch to Book module. *button* Abbreviation: SwToMbook. |
-| Show Slideshow | Switch to Slideshow module. *button* Abbreviation: SwToMslideshow. |
-| Show Print | Switch to Print module. *button* Abbreviation: SwToMprint. |
-| Show Web | Switch to Web module. *button* Abbreviation: SwToMweb. |
+| Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviation: <span class="notranslate">Loupe</span>. |
+| Show Map | Switch to Map module. *button* Abbreviation: <span class="notranslate">SwToMmap</span>. |
+| Show Book | Switch to Book module. *button* Abbreviation: <span class="notranslate">SwToMbook</span>. |
+| Show Slideshow | Switch to Slideshow module. *button* Abbreviation: <span class="notranslate">SwToMslideshow</span>. |
+| Show Print | Switch to Print module. *button* Abbreviation: <span class="notranslate">SwToMprint</span>. |
+| Show Web | Switch to Web module. *button* Abbreviation: <span class="notranslate">SwToMweb</span>. |
 
 | Secondary Display |  |
 | ---- | ---- |
-| Secondary Display Loupe | Shows Loupe view on the secondary screen, or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: ShoScndVwloupe. |
-| Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen, or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: ShoScndVwlive_loupe. |
-| Secondary Display Locked Loupe | Shows Locked Loupe view on the secondary screen, or hides the secondary screen if Locked Loupe view was previously being shown. *button* Abbreviation: ShoScndVwlocked_loupe. |
-| Secondary Display Grid | Shows Grid view on the secondary screen, or hides the secondary screen if Grid view was previously being shown. *button* Abbreviation: ShoScndVwgrid. |
-| Secondary Display Compare | Shows Compare view on the secondary screen, or hides the secondary screen if Compare view was previously being shown. *button* Abbreviation: ShoScndVwcompare. |
-| Secondary Display Survey | Shows Survey view on the secondary screen, or hides the secondary screen if Survey view was previously being shown. *button* Abbreviation: ShoScndVwsurvey. |
-| Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: ShoScndVwslideshow. |
-| Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: ToggleScreenTwo. |
+| Secondary Display Loupe | Shows Loupe view on the secondary screen, or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwloupe</span>. |
+| Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen, or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwlive_loupe</span>. |
+| Secondary Display Locked Loupe | Shows Locked Loupe view on the secondary screen, or hides the secondary screen if Locked Loupe view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwlocked_loupe</span>. |
+| Secondary Display Grid | Shows Grid view on the secondary screen, or hides the secondary screen if Grid view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwgrid</span>. |
+| Secondary Display Compare | Shows Compare view on the secondary screen, or hides the secondary screen if Compare view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwcompare</span>. |
+| Secondary Display Survey | Shows Survey view on the secondary screen, or hides the secondary screen if Survey view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwsurvey</span>. |
+| Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: <span class="notranslate">ShoScndVwslideshow</span>. |
+| Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: <span class="notranslate">ToggleScreenTwo</span>. |
 
 | Profile |  |
 | ---- | ---- |
-| Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: profile1. |
-| Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: profile2. |
-| Profile: 3 | Change to MIDI mapping profile 3. *button* Abbreviation: profile3. |
-| Profile: 4 | Change to MIDI mapping profile 4. *button* Abbreviation: profile4. |
-| Profile: 5 | Change to MIDI mapping profile 5. *button* Abbreviation: profile5. |
-| Profile: 6 | Change to MIDI mapping profile 6. *button* Abbreviation: profile6. |
-| Profile: 7 | Change to MIDI mapping profile 7. *button* Abbreviation: profile7. |
-| Profile: 8 | Change to MIDI mapping profile 8. *button* Abbreviation: profile8. |
-| Profile: 9 | Change to MIDI mapping profile 9. *button* Abbreviation: profile9. |
-| Profile: 10 | Change to MIDI mapping profile 10. *button* Abbreviation: profile10. |
-| Previous Profile | Change to previous (by alpha order) MIDI mapping profile. *button* Abbreviation: PrevPro. |
-| Next Profile | Change to next (by alpha order) MIDI mapping profile. *button* Abbreviation: NextPro. |
-| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: FullRefresh. |
+| Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: <span class="notranslate">profile1</span>. |
+| Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: <span class="notranslate">profile2</span>. |
+| Profile: 3 | Change to MIDI mapping profile 3. *button* Abbreviation: <span class="notranslate">profile3</span>. |
+| Profile: 4 | Change to MIDI mapping profile 4. *button* Abbreviation: <span class="notranslate">profile4</span>. |
+| Profile: 5 | Change to MIDI mapping profile 5. *button* Abbreviation: <span class="notranslate">profile5</span>. |
+| Profile: 6 | Change to MIDI mapping profile 6. *button* Abbreviation: <span class="notranslate">profile6</span>. |
+| Profile: 7 | Change to MIDI mapping profile 7. *button* Abbreviation: <span class="notranslate">profile7</span>. |
+| Profile: 8 | Change to MIDI mapping profile 8. *button* Abbreviation: <span class="notranslate">profile8</span>. |
+| Profile: 9 | Change to MIDI mapping profile 9. *button* Abbreviation: <span class="notranslate">profile9</span>. |
+| Profile: 10 | Change to MIDI mapping profile 10. *button* Abbreviation: <span class="notranslate">profile10</span>. |
+| Previous Profile | Change to previous (by alpha order) MIDI mapping profile. *button* Abbreviation: <span class="notranslate">PrevPro</span>. |
+| Next Profile | Change to next (by alpha order) MIDI mapping profile. *button* Abbreviation: <span class="notranslate">NextPro</span>. |
+| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: <span class="notranslate">FullRefresh</span>. |
