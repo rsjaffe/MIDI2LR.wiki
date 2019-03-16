@@ -1,3 +1,27 @@
+## Version 3.0.1.0
+
+### Bugfix release
+No need to update if 3.0.0.11 is working satisfactorily.
+
+**See release notes for 3.0.0.11 for all changes in this release from earlier versions.**
+
+### Fixes
+* No longer freeezes on starting MIDI2LR if deprecated commands are in the default profile. These will now show up as **Unmapped** when you load the profile. You can replace CopySettings with LRCopy, and PasteSettings or PasteSelectedSettings with LRPaste.
+* Plugin no longer crashes when there are errors in the saved Limits data. Now, it will reset all Limits to default if it encounters errors.
+* Missing Chinese translations now included.
+* Minor translation improvement for all languages.
+
+#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
+Windows
+  * CRC32: C11892C3
+  * MD5: 890CDD7B5B9D100500FA6A36E066CFD8
+  * SHA-1: B8BBE25FD11CFC138FC6B2EC7C1913A5E0F51102
+
+MacOS
+  * CRC32: BFD5387A
+  * MD5: 4D0C12A53BBAF06095AE16CA7F4BBD9F
+  * SHA-1: B88AA49DB91EE40035308DB9217DA7FACE2C2745
+
 ## Version 3.0.0.12
 
 Some old commands have been removed from MIDI2LR. You will get an error if you load a profile with these commands. To fix, edit the profile files and replace the commands as follows:
