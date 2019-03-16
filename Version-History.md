@@ -29,6 +29,10 @@ Some old commands have been removed from MIDI2LR. You will get an error if you l
 * **PasteSettings** is now **LRPaste**
 * **PasteSelectedSettings** is now **LRPaste**
 
+And some Profiles have been renamed
+* **Previous Profile** is now **PrevPro**
+* **Next Profile** is now **NextPro**
+
 **If you have some of these old commands in your default profile, this version of MIDI2LR may freeze the first time you start it after upgrading.** To fix this, either update to 3.0.1.0 or remove default.xml and update your default profile. In Windows, you will find default.xml in the %appdata%\MIDI2LR directory (type that in the address bar of the file explorer to jump to the correct directory). On the Mac, it will be at ~/Library/Application Support/MIDI2LR/. Also, edit your profiles containing the old commands prior to starting MIDI2LR.
 
 Feedback is needed, particularly from MacOS users and non-English users—please post feedback in the [MIDI2LR Google Discussion Group](https://groups.google.com/forum/#!forum/midi2lr). There are several big changes in the Mac version that should address the issues sending keystrokes to LR. Read below for details. And there is a major change to the app interface for languages other than English.
