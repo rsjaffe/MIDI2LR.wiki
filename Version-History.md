@@ -1,3 +1,22 @@
+## Version 3.0.2.0
+
+### Bugfix release
+No need to update if 3.0.0.11 is working satisfactorily. **See release notes for 3.0.0.11 for all changes in this release from earlier versions.**
+
+**Bug fix for users of Lightroom versions 6.0–6.5**. Fixes error: ClientUtilities.lua49: Table index is nil
+
+#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
+Windows
+  * CRC32: D98AD4E7
+  * MD5: DB2047861DB94AC1F15D9BD3507114AF
+  * SHA-1: ED5D638D7FFEA79D7F56051C60B6A1F8BD3D31DA
+
+
+MacOS
+  * CRC32: 6D8C8594
+  * MD5: FD9F135CEA14D0F82966B872E8AB90CA
+  * SHA-1: 7199678005A9B8F7A1413DAF1677601AD5AC2938
+
 ## Version 3.0.1.0
 
 ### Bugfix release
