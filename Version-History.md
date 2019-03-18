@@ -1,7 +1,7 @@
 ## Version 3.0.2.0
 
 ### Bugfix release
-No need to update if 3.0.0.11 is working satisfactorily. **See release notes for 3.0.0.11 for all changes in this release from earlier versions.**
+No need to update if 3.0.0.11 is working satisfactorily. **[See release notes for 3.0.0.11](#version-30011) for all changes in this release from earlier versions.**
 
 **Bug fix for users of Lightroom versions 6.0–6.5**. Fixes error: ClientUtilities.lua49: Table index is nil
 
@@ -22,7 +22,7 @@ MacOS
 ### Bugfix release
 No need to update if 3.0.0.11 is working satisfactorily.
 
-**See release notes for 3.0.0.11 for all changes in this release from earlier versions.**
+**[See release notes for 3.0.0.11](#version-30011) for all changes in this release from earlier versions.**
 
 ### Fixes
 * No longer freeezes on starting MIDI2LR if deprecated commands are in the default profile. These will now show up as **Unmapped** when you load the profile. You can replace CopySettings with LRCopy, and PasteSettings or PasteSelectedSettings with LRPaste.
@@ -41,7 +41,7 @@ MacOS
   * MD5: 460869E43BE7E3D01D737537EB9C6276
   * SHA-1: B4A19E4874342679A42E18DAAD156090208530D8
 
-## Version 3.0.0.12
+## Version 3.0.0.11
 
 Some old commands have been removed from MIDI2LR. You will get an error if you load a profile with these commands. To fix, edit the profile files and replace the commands as follows:
 * **CopySettings** is now **LRCopy**
