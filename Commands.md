@@ -541,22 +541,22 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Keywords |  |
 | ---- | ---- |
-| Keyword 1 | Apply keyword 1 to active photo only. *button* Abbreviation: Keyword1. |
-| Keyword 2 | Apply keyword 2 to active photo only. *button* Abbreviation: Keyword2. |
-| Keyword 3 | Apply keyword 3 to active photo only. *button* Abbreviation: Keyword3. |
-| Keyword 4 | Apply keyword 4 to active photo only. *button* Abbreviation: Keyword4. |
-| Keyword 5 | Apply keyword 5 to active photo only. *button* Abbreviation: Keyword5. |
-| Keyword 6 | Apply keyword 6 to active photo only. *button* Abbreviation: Keyword6. |
-| Keyword 7 | Apply keyword 7 to active photo only. *button* Abbreviation: Keyword7. |
-| Keyword 8 | Apply keyword 8 to active photo only. *button* Abbreviation: Keyword8. |
-| Keyword 9 | Apply keyword 9 to active photo only. *button* Abbreviation: Keyword9. |
-| Keyword 10 | Apply keyword 10 to active photo only. *button* Abbreviation: Keyword10. |
-| Keyword 11 | Apply keyword 11 to active photo only. *button* Abbreviation: Keyword11. |
-| Keyword 12 | Apply keyword 12 to active photo only. *button* Abbreviation: Keyword12. |
-| Keyword 13 | Apply keyword 13 to active photo only. *button* Abbreviation: Keyword13. |
-| Keyword 14 | Apply keyword 14 to active photo only. *button* Abbreviation: Keyword14. |
-| Keyword 15 | Apply keyword 15 to active photo only. *button* Abbreviation: Keyword15. |
-| Keyword 16 | Apply keyword 16 to active photo only. *button* Abbreviation: Keyword16. |
+| Keyword 1 | Apply keyword 1 to all selected photos. *button* Abbreviation: Keyword1. |
+| Keyword 2 | Apply keyword 2 to all selected photos. *button* Abbreviation: Keyword2. |
+| Keyword 3 | Apply keyword 3 to all selected photos. *button* Abbreviation: Keyword3. |
+| Keyword 4 | Apply keyword 4 to all selected photos. *button* Abbreviation: Keyword4. |
+| Keyword 5 | Apply keyword 5 to all selected photos. *button* Abbreviation: Keyword5. |
+| Keyword 6 | Apply keyword 6 to all selected photos. *button* Abbreviation: Keyword6. |
+| Keyword 7 | Apply keyword 7 to all selected photos. *button* Abbreviation: Keyword7. |
+| Keyword 8 | Apply keyword 8 to all selected photos. *button* Abbreviation: Keyword8. |
+| Keyword 9 | Apply keyword 9 to all selected photos. *button* Abbreviation: Keyword9. |
+| Keyword 10 | Apply keyword 10 to all selected photos. *button* Abbreviation: Keyword10. |
+| Keyword 11 | Apply keyword 11 to all selected photos. *button* Abbreviation: Keyword11. |
+| Keyword 12 | Apply keyword 12 to all selected photos. *button* Abbreviation: Keyword12. |
+| Keyword 13 | Apply keyword 13 to all selected photos. *button* Abbreviation: Keyword13. |
+| Keyword 14 | Apply keyword 14 to all selected photos. *button* Abbreviation: Keyword14. |
+| Keyword 15 | Apply keyword 15 to all selected photos. *button* Abbreviation: Keyword15. |
+| Keyword 16 | Apply keyword 16 to all selected photos. *button* Abbreviation: Keyword16. |
 
 | Local Adjustments |  |
 | ---- | ---- |
