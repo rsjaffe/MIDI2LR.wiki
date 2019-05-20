@@ -1,3 +1,53 @@
+## Version 3.1.0.4
+
+### MacOS-specific Changes
+* Adobe changed name of application in version 8.3, causing a crash when sending keystrokes. This revision fixes that.
+* Removes crash on Lightroom exit.  
+* Displays an alert if cannot send keys due to permission denied in MacOS (Mojave and later) with instructions on how to fix the problem. 
+### Improvements
+* If you have unsaved edits to the profile you are currently using, the app will ask if you want to save the new profile before overwriting it or closing the application.
+* Improved translations
+* Reorganized actions menu to reduce submenu size and make ordering of actions more logical
+* Now uses native operating system dialog boxes for open/close files instead of custom ones.
+* When choosing a directory to save profile files, dialog now defaults to user's document directory instead of the directory containing MIDI2LR.
+### New actions
+* Quick develop actions. These are available in either the Library or Develop module and are applied to all selected photos.
+  * Color treatment Grayscale
+  * Color treatment Color
+  * White balance auto
+  * White balance cloudy
+  * White balance daylight
+  * White balance flash
+  * White balance fluorescent
+  * White balance shade
+  * White balance tungsten
+  * Set crop aspect ratio original
+  * Set crop aspect ratio as shot
+  * Set crop aspect ratio 1 by 1
+  * Set crop aspect ratio 4 by 5
+  * Set crop aspect ratio 8.5 by 11
+  * Set crop aspect ratio 5 by 7
+  * Set crop aspect ratio 2 by 3
+* Other actions.
+  * Show/hide develop histogram clipping indicators
+  * Show/hide local adjustment mask overlay
+  * Cycle loupe view info style
+  * Cycle grid view info style
+  * Cycle screen mode
+  * Texture
+  * Toggle Loupe View
+#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
+Windows
+  * CRC32: CRC32: 4F9C2CC7
+  * MD5: C7325A362648C6D6AB85469854312F74
+  * SHA-1: 1186C8961A45F2A0A07812CEE41E2F20B59081B2
+
+
+MacOS
+  * CRC32: 412A47C3
+  * MD5: 248AA9B4FC87122784A9AF2AD17FB777
+  * SHA-1: 37B8081BE37D5F936117572E25B6C07AF71975B7
+
 ## Version 3.0.2.0
 
 ### Bugfix release

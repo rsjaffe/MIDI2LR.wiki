@@ -54,6 +54,18 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Key 38 – Key 37 | Turning knob clockwise sends Key38 signals to Lightroom, counterclockwise Key37. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key38Key37. |
 | Key 40 – Key 39 | Turning knob clockwise sends Key40 signals to Lightroom, counterclockwise Key39. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: Key40Key39. |
 
+| Series of commands |  |
+| ---- | ---- |
+| Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries1. |
+| Series of commands 2 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries2. |
+| Series of commands 3 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries3. |
+| Series of commands 4 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries4. |
+| Series of commands 5 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries5. |
+| Series of commands 6 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries6. |
+| Series of commands 7 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries7. |
+| Series of commands 8 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries8. |
+| Series of commands 9 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries9. |
+
 | Library filter |  |
 | ---- | ---- |
 | Library filter 1 | Library filter 1. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_1. |
@@ -69,14 +81,20 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_11. |
 | Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: Filter_12. |
 
-| General |  |
+| View |  |
 | ---- | ---- |
+| Show Library | Switch to Library module. *button* Abbreviation: SwToMlibrary. |
+| Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviation: ShoVwpeople. |
 | Primary Display Grid | Displays photos as thumbnails in cells, which can be viewed in compact and expanded sizes. *button* Abbreviation: ShoVwgrid. |
+| Cycle grid views | Changes the grid view style. Supported in LR versions 7.4 and later. *button* Abbreviation: GridViewStyle. |
 | Primary Display Loupe | Displays a single photo. Zoom levels up to 11:1 are available. *button* Abbreviation: ShoVwloupe. |
+| Loupe Cycle view style | Changes the Loupe View Info style. Only works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: CycleLoupeViewInfo. |
 | Primary Display Compare | Displays photos side by side so that you can evaluate them. *button* Abbreviation: ShoVwcompare. |
 | Primary Display Survey | Displays the active photo with selected photos so that you can evaluate them. The active photo has the lightest colored cell. *button* Abbreviation: ShoVwsurvey. |
 | Full screen, hide panels | Changes the screen mode to Full Screen and Hide Panels. Supported in LR versions 7.4 and later. *button* Abbreviation: ShoFullHidePanels. |
 | Full screen preview | Changes the screen mode to Full Screen Preview. Supported in LR versions 7.4 and later. *button* Abbreviation: ShoFullPreview. |
+| Cycle to next screen mode | Changes to the next screen mode. Supported in LR versions 7.4 and later. *button* Abbreviation: NextScreenMode. |
+| Loupe view activate/inactivate | Toggle loupe view while in Library. Supported in LR versions 7.4 and later. *button* Abbreviation: ToggleLoupe. |
 | Enable/Disable Zoom |  *button* Abbreviation: ToggleZoomOffOn. |
 | Zoom In Some Zoom Out Some | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomInOut. |
 | Zoom Out Some Zoom In Some | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ZoomOutIn. |
@@ -84,30 +102,9 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Zoom In Some |  *button* Abbreviation: ZoomInSmallStep. |
 | Zoom Out Some |  *button* Abbreviation: ZoomOutSmallStep. |
 | Zoom Out |  *button* Abbreviation: ZoomOutLargeStep. |
-| Add to Selection Left Right | Extend selection to right or left. Turning knob clockwise sends select Right signals to Lightroom, counterclockwise select Left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: SelectRightLeft. |
-| Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: Select1Left. |
-| Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: Select1Right. |
-| Next Photo — Previous Photo | Move to next or previous photo. Turning knob clockwise sends Next signals to Lightroom, counterclockwise Previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: NextPrev. |
-| Next Photo |  *button* Abbreviation: Next. |
-| Previous Photo |  *button* Abbreviation: Prev. |
-| Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateLeft. |
-| Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateRight. |
-| Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries1. |
-| Series of commands 2 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries2. |
-| Series of commands 3 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries3. |
-| Series of commands 4 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries4. |
-| Series of commands 5 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries5. |
-| Series of commands 6 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries6. |
-| Series of commands 7 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries7. |
-| Series of commands 8 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries8. |
-| Series of commands 9 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries9. |
 
-| Library |  |
+| Rating |  |
 | ---- | ---- |
-| Show Library | Switch to Library module. *button* Abbreviation: SwToMlibrary. |
-| Set Pick Flag |  *button* Abbreviation: Pick. |
-| Set Rejected Flag |  *button* Abbreviation: Reject. |
-| Unflagged |  *button* Abbreviation: RemoveFlag. |
 | 0 Stars |  *button* Abbreviation: SetRating0. |
 | 1 Star |  *button* Abbreviation: SetRating1. |
 | 2 Stars |  *button* Abbreviation: SetRating2. |
@@ -116,15 +113,50 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | 5 Stars |  *button* Abbreviation: SetRating5. |
 | Increase Rating |  *button* Abbreviation: IncreaseRating. |
 | Decrease Rating |  *button* Abbreviation: DecreaseRating. |
+
+| Flagging |  |
+| ---- | ---- |
+| Set Pick Flag |  *button* Abbreviation: Pick. |
+| Set Rejected Flag |  *button* Abbreviation: Reject. |
+| Unflagged |  *button* Abbreviation: RemoveFlag. |
 | Label Blue Enable/Disable |  *button* Abbreviation: ToggleBlue. |
 | Label Green Enable/Disable |  *button* Abbreviation: ToggleGreen. |
 | Label Red Enable/Disable |  *button* Abbreviation: ToggleRed. |
 | Label Purple Enable/Disable |  *button* Abbreviation: TogglePurple. |
 | Label Yellow Enable/Disable |  *button* Abbreviation: ToggleYellow. |
+
+| Photos |  |
+| ---- | ---- |
 | Edit in Photoshop | Edit the current photo in Photoshop. Supported in LR versions 7.4 and later. *button* Abbreviation: EditPhotoshop. |
-| Export... | Opens export dialog for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportDialog. |
-| Export again | Opens export with previous settings for the current photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportWithPreviousDialog. |
-| Primary Display People | In the People view, the different faces are organized by people stacks. *button* Abbreviation: ShoVwpeople. |
+| Export... | Opens export dialog for all selected photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportDialog. |
+| Export again | Exports with previous settings for all selected photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportWithPreviousDialog. |
+| Add to Selection Left Right | Extend selection to right or left. Turning knob clockwise sends select Right signals to Lightroom, counterclockwise select Left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: SelectRightLeft. |
+| Add to Selection Left | Extend selection one picture to the left. *button* Abbreviation: Select1Left. |
+| Add to Selection Right | Extend selection one picture to the right. *button* Abbreviation: Select1Right. |
+| Next Photo — Previous Photo | Move to next or previous photo. Turning knob clockwise sends Next signals to Lightroom, counterclockwise Previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: NextPrev. |
+| Next Photo |  *button* Abbreviation: Next. |
+| Previous Photo |  *button* Abbreviation: Prev. |
+| Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateLeft. |
+| Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateRight. |
+
+| Quick develop |  |
+| ---- | ---- |
+| Quick develop White Balance Auto | Using the Library’s quick develop mode, sets auto white balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBAuto. |
+| Quick develop White Balance Daylight | Using the Library’s quick develop mode, sets daylight white balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBDaylight. |
+| Quick develop White Balance Cloudy | Using the Library’s quick develop mode, sets cloudy white balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBCloudy. |
+| Quick develop White Balance Shade | Using the Library’s quick develop mode, sets shade white balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBShade. |
+| Quick develop White Balance Tungsten | Using the Library’s quick develop mode, sets tungsten white balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBTungsten. |
+| Quick develop White Balance Fluorescent | Using the Library’s quick develop mode, sets fluorescent white balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBFluorescent. |
+| Quick develop White Balance Flash | Using the Library’s quick develop mode, sets Auto flash balance for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevWBFlash. |
+| Quick develop Set treatment B&W | Using the Library’s quick develop mode, sets the treatment to B&W for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: SetTreatmentBW. |
+| Quick develop Set treatment Color | Using the Library’s quick develop mode, sets the treatment to Color for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: SetTreatmentColor. |
+| Quick develop Set crop aspect ratio Original | Set crop ratio to original. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspectOriginal. |
+| Quick develop Set crop aspect ratio As shot | Set crop ratio to as shot. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspectAsShot. |
+| Quick develop Set crop aspect ratio 1 x 1 | Set crop ratio to 1 by 1. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect1x1. |
+| Quick develop Set crop aspect ratio 4 x 5 | Set crop ratio to 4 by 5. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect4x5. |
+| Quick develop Set crop aspect ratio 8.5 x 11 | Set crop ratio to 8.5 by 11. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect85x11. |
+| Quick develop Set crop aspect ratio 5 x 7 | Set crop ratio to 5 by 7. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect5x7. |
+| Quick develop Set crop aspect ratio 2 x 3 | Set crop ratio to 2 by 3. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect2x3. |
 
 | Develop |  |
 | ---- | ---- |
@@ -143,6 +175,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Redo – Undo | Turning knob clockwise sends Redo signals to Lightroom, counterclockwise Undo. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
 | Undo |  *button* Abbreviation: Undo. |
 | Redo |  *button* Abbreviation: Redo. |
+| Show clipping | Toggles clipping indicators on/off. Must be called while the Develop module is active. Supported in LR versions 7.4 and later. *button* Abbreviation: ShowClipping. |
 | Primary Display Before/After Left/Right |  *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
 | Primary Display Before/After Top/Bottom |  *button* Abbreviation: ShoVwdevelop_before_after_vert. |
 | Primary Display Before |  *button* Abbreviation: ShoVwdevelop_before. |
@@ -155,12 +188,12 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviation: RevealPanelAdjust. |
 | White Balance As Shot※ | Use Temperature and Tint as determined by camera. *button* Abbreviation: WhiteBalanceAs_Shot. |
 | White Balance Auto | Have Lightroom determine Temperature and Tint. *button* Abbreviation: WhiteBalanceAuto. |
-| White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviation: WhiteBalanceCloudy. |
 | White Balance Daylight※ | Use daylight white balance. *button* Abbreviation: WhiteBalanceDaylight. |
-| White Balance Flash※ | Use flash white balance. *button* Abbreviation: WhiteBalanceFlash. |
-| White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviation: WhiteBalanceFluorescent. |
+| White Balance Cloudy※ | Use cloudy white balance. *button* Abbreviation: WhiteBalanceCloudy. |
 | White Balance Shade※ | Use shade white balance. *button* Abbreviation: WhiteBalanceShade. |
 | White Balance Tungsten※ | Use tungsten white balance. *button* Abbreviation: WhiteBalanceTungsten. |
+| White Balance Fluorescent※ | Use fluorescent white balance. *button* Abbreviation: WhiteBalanceFluorescent. |
+| White Balance Flash※ | Use flash white balance. *button* Abbreviation: WhiteBalanceFlash. |
 | Auto Tone | Auto Tone. *button* Abbreviation: AutoTone. |
 | Temperature | Fine-tunes the white balance using the Kelvin color temperature scale. Move the slider to the left to make the photo appear cooler, and right to warm the photo colors. Abbreviation: Temperature. |
 | Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviation: Tint. |
@@ -171,6 +204,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: Shadows. |
 | Whites (doesn't work with PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
 | Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: Blacks. |
+| Texture※ | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later. Abbreviation: Texture. |
 | Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: Clarity. |
 | Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: Dehaze. |
 | Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: Vibrance. |
@@ -183,6 +217,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Shadows | Reset to default. *button* Abbreviation: ResetShadows. |
 | Reset Whites | Reset to default. *button* Abbreviation: ResetWhites. |
 | Reset Blacks | Reset to default. *button* Abbreviation: ResetBlacks. |
+| ResetTexture※ | Reset to default. For Lightroom version 8.3 and later. *button* Abbreviation: ResetTexture. |
 | Reset Clarity | Reset to default. *button* Abbreviation: ResetClarity. |
 | Reset Dehaze Amount | Reset to default. *button* Abbreviation: ResetDehaze. |
 | Reset Vibrance | Reset to default. *button* Abbreviation: ResetVibrance. |
@@ -305,7 +340,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Detail | Open Detail Panel in Develop Module. *button* Abbreviation: RevealPanelDetail. |
 | Enable Detail※ | Enable or disable noise reduction and sharpening. *button* Abbreviation: EnableDetail. |
-| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixelsâ€™ contrast by the amount you specify. Abbreviation: Sharpness. |
+| Sharpness | Adjusts edge definition. Increase the Amount value to increase sharpening. A value of zero (0) turns off sharpening. In general, set Amount to a lower value for cleaner images. The adjustment locates pixels that differ from surrounding pixels based on the threshold you specify and increases the pixels’ contrast by the amount you specify. Abbreviation: Sharpness. |
 | Sharpen Radius | Adjusts the size of the details that sharpening is applied to. Photos with very fine details may need a lower radius setting. Photos with larger details may be able to use a larger radius. Using too large a radius generally results in unnatural-looking results. Abbreviation: SharpenRadius. |
 | Sharpen Detail | Adjusts how much high-frequency information is sharpened in the image and how much the sharpening process emphasizes edges. Lower settings primarily sharpen edges to remove blurring. Higher values are useful for making the textures in the image more pronounced. Abbreviation: SharpenDetail. |
 | Sharpen Edge Masking | Controls an edge mask. With a setting of zero (0), everything in the image receives the same amount of sharpening. With a setting of 100, sharpening is mostly restricted to those areas near the strongest edges. Abbreviation: SharpenEdgeMasking. |
@@ -340,11 +375,11 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviation: ResetLensProfileChromaticAberrationScale. |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: ResetLensProfileVignettingScale. |
 | Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. Abbreviation: DefringePurpleAmount. |
-| Defringe Purple Hue - Low | See 'Defringe Purple Amount' description for details. Abbreviation: DefringePurpleHueLo. |
-| Defringe Purple Hue - High | See 'Defringe Purple Amount' description for details. Abbreviation: DefringePurpleHueHi. |
+| Defringe Purple Hue - Low | See ‘Defringe Purple Amount’ description for details. Abbreviation: DefringePurpleHueLo. |
+| Defringe Purple Hue - High | See ‘Defringe Purple Amount’ description for details. Abbreviation: DefringePurpleHueHi. |
 | Defringe Green Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. The default spacing for the green sliders is narrow to protect green/yellow image colors, like foliage. Abbreviation: DefringeGreenAmount. |
-| Defringe Green Hue - Low | See 'Defringe Green Amount' description for details. Abbreviation: DefringeGreenHueLo. |
-| Defringe Green Hue - High | See 'Defringe Green Amount' description for details. Abbreviation: DefringeGreenHueHi. |
+| Defringe Green Hue - Low | See ‘Defringe Green Amount’ description for details. Abbreviation: DefringeGreenHueLo. |
+| Defringe Green Hue - High | See ‘Defringe Green Amount’ description for details. Abbreviation: DefringeGreenHueHi. |
 | Reset Defringe Purple Amount | Reset to default. *button* Abbreviation: ResetDefringePurpleAmount. |
 | Reset Defringe Purple Hue - Low | Reset to default. *button* Abbreviation: ResetDefringePurpleHueLo. |
 | Reset Defringe Purple Hue - High | Reset to default. *button* Abbreviation: ResetDefringePurpleHueHi. |
@@ -391,7 +426,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Enable Effects※ | Enable or disable effects. *button* Abbreviation: EnableEffects. |
 | Post Crop Vignette Amount | Negative values darken the corners of the photo. Positive values lighten the corners. Abbreviation: PostCropVignetteAmount. |
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviation: PostCropVignetteMidpoint. |
-| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignetteâ€™s surrounding pixels. Higher values increase the softening. Abbreviation: PostCropVignetteFeather. |
+| Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette’s surrounding pixels. Higher values increase the softening. Abbreviation: PostCropVignetteFeather. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. Abbreviation: PostCropVignetteRoundness. |
 | Post Crop Vignette Style※ | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviation: PostCropVignetteStyle. |
 | Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* Abbreviation: PostCropVignetteStyleHighlightPriority. |
@@ -430,7 +465,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Camera Monochrome※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monochrome. |
 | Camera Monotone※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Monotone. |
 | Camera Muted※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Muted. |
-| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set *for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. button* *button* Abbreviation: Profile_Camera_Natural. |
+| Camera Natural※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Natural. |
 | Camera Neutral※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Neutral. |
 | Camera Portrait※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. *button* Abbreviation: Profile_Camera_Portrait. |
 | Camera Positive Film※ | These profiles attempt to match the camera manufacturer’s color appearance under specific settings. If Adobe doesn’t have this profile set up for your camera, using it may have unexpected results. Additionally, the code for this particular setting has not been fully tested, so even if Adobe has this profile set for your camera, it may not work. Please [post an issue](https://groups.google.com/forum/#!forum/midi2lr) if this happens. *button* Abbreviation: Profile_Camera_Positive_Film. |
@@ -565,6 +600,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
+| Show Mask Overlay | Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
+| Local Adjustments Correction mask overlay show or hide | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Supported in LR versions 7.4 and later. Abbreviation: ToggleOverlay. |
+| Overlay Color | Change Mask Overlay Color. *button* Abbreviation: CycleMaskOverlayColor. |
+| Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviation: EnableCircularGradientBasedCorrections. |
+| Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviation: EnableGradientBasedCorrections. |
+| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviation: EnablePaintBasedCorrections. |
+| Enable Red-Eye※ | Enable or disable red eye correction. *button* Abbreviation: EnableRedEye. |
+| Enable Spot Removal※ | Enable or disable spot removal. *button* Abbreviation: EnableRetouch. |
 | Brush — Size | Change adjustment brush size. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeBrushSize. |
 | Brush — Size — smaller | Reduce adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeSmaller. |
 | Brush — Size — larger | Increase adjustment brush size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushSizeLarger. |
@@ -579,6 +622,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Shadows. |
 | Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Whites2012. |
 | Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Blacks2012. |
+| Local Adjustments Texture※ | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. For Lightroom version 8.3 and later. Abbreviation: local_Texture. |
 | Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Clarity. |
 | Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Dehaze. |
 | Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Saturation. |
@@ -587,6 +631,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Moire (PV2012) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Moire. |
 | Local Adjustments Defringe (PV2012) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Defringe. |
 | Local Adjustments Luminance (PV2010) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_ToningLuminance. |
+
+| Reset Local Adjustments |  |
+| ---- | ---- |
+| Reset Radial Filters | Delete radial filter. *button* Abbreviation: ResetCircGrad. |
+| Reset Graduated Filters | Delete graduated filter. *button* Abbreviation: ResetGradient. |
+| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: ResetBrushing. |
+| Reset Red-Eye | Delete red eye correction. *button* Abbreviation: ResetRedeye. |
+| Reset Spot Removal | Delete spot removal. *button* Abbreviation: ResetSpotRem. |
 | Reset Local Adjustments Temp. (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Temperature. |
 | Reset Local Adjustments Tint (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Tint. |
 | Reset Local Adjustments Exposure (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Exposure. |
@@ -595,6 +647,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Shadows. |
 | Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Whites2012. |
 | Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Blacks2012. |
+| Reset Local Adjustments Texture※ | Reset to default. For Lightroom version 8.3 and later. *button* Abbreviation: Resetlocal_Texture. |
 | Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Clarity. |
 | Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Dehaze. |
 | Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Saturation. |
@@ -603,18 +656,9 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Moire (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Moire. |
 | Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Defringe. |
 | Reset Local Adjustments Luminanz (PV2010) | Reset to default. *button* Abbreviation: Resetlocal_ToningLuminance. |
-| Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviation: EnableCircularGradientBasedCorrections. |
-| Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviation: EnableGradientBasedCorrections. |
-| Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviation: EnablePaintBasedCorrections. |
-| Enable Red-Eye※ | Enable or disable red eye correction. *button* Abbreviation: EnableRedEye. |
-| Enable Spot Removal※ | Enable or disable spot removal. *button* Abbreviation: EnableRetouch. |
-| Reset Radial Filters | Delete radial filter. *button* Abbreviation: ResetCircGrad. |
-| Reset Graduated Filters | Delete graduated filter. *button* Abbreviation: ResetGradient. |
-| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: ResetBrushing. |
-| Reset Red-Eye | Delete red eye correction. *button* Abbreviation: ResetRedeye. |
-| Reset Spot Removal | Delete spot removal. *button* Abbreviation: ResetSpotRem. |
-| Show Mask Overlay | Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
-| Overlay Color | Change Mask Overlay Color. *button* Abbreviation: CycleMaskOverlayColor. |
+
+| Local adjustments presets |  |
+| ---- | ---- |
 | Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: LocalPreset1. |
 | Local adjustments presets 2 | Use preset 2 for localized adjustments. *button* Abbreviation: LocalPreset2. |
 | Local adjustments presets 3 | Use preset 3 for localized adjustments. *button* Abbreviation: LocalPreset3. |
@@ -664,7 +708,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: ShoScndVwslideshow. |
 | Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: ToggleScreenTwo. |
 
-| Profile |  |
+| Profiles |  |
 | ---- | ---- |
 | Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: profile1. |
 | Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: profile2. |
