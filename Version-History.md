@@ -34,7 +34,7 @@
   * Cycle loupe view info style
   * Cycle grid view info style
   * Cycle screen mode
-  * Texture
+  * Texture (both in Basic Adjustments and Local Adjustments)
   * Toggle Loupe View
 #### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
