@@ -162,20 +162,20 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Develop |  |
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* Abbreviation: SwToMdevelop. |
-| Lightroom Copy Settings | Lightroom Copy (open the selection box). Sends the keystroke <kbd>Control</kbd>+<kbd>c</kbd> (Windows) or <kbd>Command</kbd>+<kbd>c</kbd> (OSX) to Lightroom. *button* Abbreviation: LRCopy. |
-| Lightroom Paste Settings | Lightroom Paste. Sends the keystroke <kbd>Control</kbd>+<kbd>v</kbd> (Windows) or <kbd>Command</kbd>+<kbd>v</kbd> (OSX) to Lightroom. *button* Abbreviation: LRPaste. |
+| Lightroom Copy Settings | Lightroom Copy (open the selection box). Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>c</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>c</kbd> (OSX) to Lightroom. *button* Abbreviation: LRCopy. |
+| Lightroom Paste Settings | Lightroom Paste. Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>v</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>v</kbd> (OSX) to Lightroom. *button* Abbreviation: LRPaste. |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: VirtualCopy. |
 | Reset Settings | Reset to defaults. *button* Abbreviation: ResetAll. |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: ResetLast. |
 | More – Less Last Modified | Increments or decrements the last parameter that was adjusted by an encoder or fader. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeLastDevelopParameter. |
 | Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: IncrementLastDevelopParameter. |
 | Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: DecrementLastDevelopParameter. |
-| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment (<kbd>Cursor Right</kbd>) key strokes to Lightroom, counterclockwise Decrement (<kbd>Cursor Left</kbd>). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeCurrentSlider. |
-| More | Sends the keystroke <kbd>Cursor Right</kbd> to Lightroom. Increases the selected develop slider. *button* Abbreviation: SliderIncrease. |
-| Less | Sends the keystroke <kbd>Cursor Left</kbd> to Lightroom. Decreases the selected develop slider. *button* Abbreviation: SliderDecrease. |
-| Redo – Undo | Turning knob clockwise sends Redo keystrokes (<kbd>Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>z</kbd> (OSX)) to Lightroom, counterclockwise Undo (<kbd>Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>Command</kbd>+<kbd>z</kbd> (OSX)). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
-| Undo | Sends the keystroke <kbd>Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>Command</kbd>+<kbd>z</kbd> (OSX) to Lightroom. *button* Abbreviation: Undo. |
-| Redo | Sends the keystroke <kbd>Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>Command</kbd>+<kbd>Shift</kbd>+<kbd>z</kbd> (OSX) to Lightroom. *button* Abbreviation: Redo. |
+| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment (<kbd>➡ Cursor Right</kbd>) key strokes to Lightroom, counterclockwise Decrement (<kbd>⬅ Cursor Left</kbd>). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeCurrentSlider. |
+| More | Sends the keystroke <kbd>➡ Cursor Right</kbd> to Lightroom. Increases the selected develop slider. *button* Abbreviation: SliderIncrease. |
+| Less | Sends the keystroke <kbd>⬅ Cursor Left</kbd> to Lightroom. Decreases the selected develop slider. *button* Abbreviation: SliderDecrease. |
+| Redo – Undo | Turning knob clockwise sends Redo keystrokes (<kbd>⌃ Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>z</kbd> (OSX)) to Lightroom, counterclockwise Undo (<kbd>⌃ Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>z</kbd> (OSX)). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
+| Undo | Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>z</kbd> (OSX) to Lightroom. *button* Abbreviation: Undo. |
+| Redo | Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>z</kbd> (OSX) to Lightroom. *button* Abbreviation: Redo. |
 | Show clipping | Toggles clipping indicators on/off. Must be called while the Develop module is active. Supported in LR versions 7.4 and later. *button* Abbreviation: ShowClipping. |
 | Primary Display Before/After Left/Right |  *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
 | Primary Display Before/After Top/Bottom |  *button* Abbreviation: ShoVwdevelop_before_after_vert. |
@@ -603,7 +603,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
 | Show Mask Overlay | Sends the keystroke <kbd>o</kbd> to Lightroom. Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
 | Local Adjustments Correction mask overlay show or hide | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Supported in LR versions 7.4 and later. Abbreviation: ToggleOverlay. |
-| Overlay Color | Sends the keystroke <kbd>Shift</kbd>+<kbd>o</kbd> to Lightroom. Change Mask Overlay Color. *button* Abbreviation: CycleMaskOverlayColor. |
+| Overlay Color | Sends the keystroke <kbd>⇧ Shift</kbd>+<kbd>o</kbd> to Lightroom. Change Mask Overlay Color. *button* Abbreviation: CycleMaskOverlayColor. |
 | Enable Radial Filter※ | Enable or disable radial filter. *button* Abbreviation: EnableCircularGradientBasedCorrections. |
 | Enable Graduated Filter※ | Enable or disable graduated filter. *button* Abbreviation: EnableGradientBasedCorrections. |
 | Enable Brush Adjustments※ | Enable or disable brush adjustments. *button* Abbreviation: EnablePaintBasedCorrections. |
