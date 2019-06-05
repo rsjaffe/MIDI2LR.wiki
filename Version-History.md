@@ -38,7 +38,7 @@
   * Toggle Loupe View
 #### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
-  * CRC32: CRC32: 4F9C2CC7
+  * CRC32: 4F9C2CC7
   * MD5: C7325A362648C6D6AB85469854312F74
   * SHA-1: 1186C8961A45F2A0A07812CEE41E2F20B59081B2
 
