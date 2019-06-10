@@ -1,3 +1,29 @@
+﻿## Version 3.2.2.0
+
+### Bug fix
+* LRCopy and LRPaste should now work. Other built-in keyboard shortcuts were also simplified to make them more reliable. However, if you have edited the language resource file to use custom keyboard shortcuts, now you will have to use the [Keyboard Shortcuts assignment](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts), as MIDI2LR no longer reads the resource file to identify the keyboard shortcuts in use.
+### Improvements
+* On slower computers, the latest version of Lightroom appears to be less responsive to commands from the plugin and can sometimes be changing parameters long after the MIDI control knob was moved, so the rate of commands has been limited to 10 per second, which should not cause any noticeable changes in controller behavior but does speed up Lightroom. 
+* When bezel displays adjustments, it will now use the adjustment name for the current photo's Process Version instead of showing both possibilities. For example, setting *Highlights* will display **Highlight Recovery** in PVs 1 and 2 and **Highlights** in later versions.
+* Improved translations.
+### New actions
+* Quick develop actions. These are available in either the Library or Develop module and are applied to all selected photos.
+  * Set crop aspect ratio 9 by 16
+  * Set crop aspect ratio 3 by 4 (other ratios are available, and were added in version 3.1)
+* Other actions.
+  * Add/remove from target collection (in Photos submenu).
+  * Change Process Version of selected photos to Version 5 (in Develop submenu).
+#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+Windows
+  * CRC32: 4183BD02
+  * MD5: 7C39F18E86BE40355FD98F309E78536E
+  * SHA-1: D234904DAE52FE88D8B4B2CF98521E5F476FDBC7
+
+MacOS
+  * CRC32: F48BB69C
+  * MD5: C638E40413257710E47A9C156D29A1B9
+  * SHA-1: EDC7C4D24A5439B96DD9A2B245274D5683540870
+
 ## Version 3.1.0.4
 
 ### MacOS-specific Changes
@@ -41,7 +67,6 @@ Windows
   * CRC32: 4F9C2CC7
   * MD5: C7325A362648C6D6AB85469854312F74
   * SHA-1: 1186C8961A45F2A0A07812CEE41E2F20B59081B2
-
 
 MacOS
   * CRC32: 412A47C3
