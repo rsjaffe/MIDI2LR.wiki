@@ -127,6 +127,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Photos |  |
 | ---- | ---- |
+| Add to the target collection | Adds all selected photos to target collection. If the photos are already in the target collection, removes them from it. Supported in LR versions 7.4 and later. *button* Abbreviation: AddOrRemoveFromTargetColl. |
 | Edit in Photoshop | Edit the current photo in Photoshop. Supported in LR versions 7.4 and later. *button* Abbreviation: EditPhotoshop. |
 | Export... | Opens export dialog for all selected photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportDialog. |
 | Export again | Exports with previous settings for all selected photos. Supported in LR versions 7.4 and later. *button* Abbreviation: openExportWithPreviousDialog. |
@@ -158,12 +159,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Quick develop Set crop aspect ratio 4 x 5 | Set crop ratio to 4 by 5. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect4x5. |
 | Quick develop Set crop aspect ratio 5 x 7 | Set crop ratio to 5 by 7. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect5x7. |
 | Quick develop Set crop aspect ratio 8.5 x 11 | Set crop ratio to 8.5 by 11. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect85x11. |
+| Quick develop Set crop aspect ratio 9 x 16 | Set crop ratio to 9 by 16. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: QuickDevCropAspect9x16. |
 
 | Develop |  |
 | ---- | ---- |
 | Show Develop | Switch to Develop module. *button* Abbreviation: SwToMdevelop. |
-| Lightroom Copy Settings | Lightroom Copy (open the selection box). Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>c</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>c</kbd> (OSX) to Lightroom. *button* Abbreviation: LRCopy. |
-| Lightroom Paste Settings | Lightroom Paste. Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>v</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>v</kbd> (OSX) to Lightroom. *button* Abbreviation: LRPaste. |
+| Lightroom Copy Settings | Lightroom Copy (open the selection box). Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>⇧ Shift</kbd>+<kbd>c</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>c</kbd> (OSX) to Lightroom. *button* Abbreviation: LRCopy. |
+| Lightroom Paste Settings | Lightroom Paste. Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>⇧ Shift</kbd>+<kbd>v</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>v</kbd> (OSX) to Lightroom. *button* Abbreviation: LRPaste. |
 | Create Virtual Copy | Creates a virtual copy for each of the currently selected photos and videos. The new virtual copies will be selected. *button* Abbreviation: VirtualCopy. |
 | Reset Settings | Reset to defaults. *button* Abbreviation: ResetAll. |
 | Reset Last Modified | Resets the last parameter that was adjusted by an encoder or fader to default. *button* Abbreviation: ResetLast. |
@@ -176,6 +178,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Redo – Undo | Turning knob clockwise sends Redo keystrokes (<kbd>⌃ Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>z</kbd> (OSX)) to Lightroom, counterclockwise Undo (<kbd>⌃ Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>z</kbd> (OSX)). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: RedoUndo. |
 | Undo | Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>z</kbd> (OSX) to Lightroom. *button* Abbreviation: Undo. |
 | Redo | Sends the keystroke <kbd>⌃ Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>z</kbd> (OSX) to Lightroom. *button* Abbreviation: Redo. |
+| Update process version to 5 | Sets the Process Version of all selected photos to the latest (PV 5). Will not work in earlier Lightroom versions that do not support PV 5. *button* Abbreviation: PVLatest. |
 | Show clipping | Toggles clipping indicators on/off. Must be called while the Develop module is active. Supported in LR versions 7.4 and later. *button* Abbreviation: ShowClipping. |
 | Primary Display Before/After Left/Right |  *button* Abbreviation: ShoVwdevelop_before_after_horiz. |
 | Primary Display Before/After Top/Bottom |  *button* Abbreviation: ShoVwdevelop_before_after_vert. |
@@ -200,14 +203,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Tint | Fine-tunes the white balance to compensate for a green or magenta tint. Move the slider to the left (negative values) to add green to the photo; move it to the right (positive values) to add magenta. Abbreviation: Tint. |
 | Exposure | Sets the overall image brightness. Adjust the slider until the photo looks good and the image is the desired brightness. Abbreviation: Exposure. |
 | Contrast | Increases or decreases image contrast, mainly affecting midtones. When you increase contrast, the middle-to-dark image areas become darker, and the middle-to-light image areas become lighter. The image tones are inversely affected as you decrease contrast. Abbreviation: Contrast. |
-| Highlights (Highlight Recovery in PV2003 and PV2010) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV2003 and PV2010, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. Abbreviation: Highlights. |
-| Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV2003 or PV2010) Abbreviation: Brightness. |
-| Shadows (Fill Light in PV2003 and PV2010) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV2003 and PV2010, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: Shadows. |
-| Whites (doesn't work with PV2003 and PV2010) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
+| Highlights (Highlight Recovery in PV 1 and PV 2) | Adjusts bright image areas. Drag to the left to darken highlights and recover “blown out” highlight details. Drag to the right to brighten highlights while minimizing clipping.<br /><br />In PV 1 and PV 2, controls recovery and reduces the tones of extreme highlights and attempts to recover highlight detail lost because of camera overexposure. Lightroom can recover detail in raw image files if one or two channels are clipped. Abbreviation: Highlights. |
+| Brightness | Adjusts image brightness, mainly affecting midtones. Adjust Brightness after setting Exposure, Recovery, and Blacks sliders. Large brightness adjustments can affect shadow or highlight clipping, so you may want to readjust the Exposure, Recovery, or Blacks slider after adjusting brightness. No effect unless in PV 1 or PV 2) Abbreviation: Brightness. |
+| Shadows (Fill Light in PV 1 and PV 2) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV 1 and PV 2, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: Shadows. |
+| Whites (Brightness in PV 1 and PV 2) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
 | Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: Blacks. |
-| Texture※ | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later. Abbreviation: Texture. |
+| Texture (PV 3+)※ | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later, PV 3+. Abbreviation: Texture. |
 | Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: Clarity. |
-| Dehaze Amount | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. Abbreviation: Dehaze. |
+| Dehaze Amount (PV 3+) | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. For PV 3+ only. Abbreviation: Dehaze. |
 | Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: Vibrance. |
 | Saturation | Adjusts the saturation of all image colors equally from -100 (monochrome) to +100 (double the saturation). Abbreviation: Saturation. |
 | Reset Temperature | Reset to default. *button* Abbreviation: ResetTemperature. |
@@ -615,23 +618,23 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Brush — Feather | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Change adjustment brush feather size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: ChangeFeatherSize. |
 | Brush — Feather — smaller | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushFeatherSmaller. |
 | Brush — Feather — larger | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: BrushFeatherLarger. |
-| Local Adjustments Temp. (PV2012) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
-| Local Adjustments Tint (PV2012) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
-| Local Adjustments Exposure (PV2010 and PV2012) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |
-| Local Adjustments Contrast (PV2010 and PV2012) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Contrast. |
-| Local Adjustments Highlights (PV2012) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Highlights. |
-| Local Adjustments Shadows (PV2012) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Shadows. |
-| Local Adjustments Whites (PV2012)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Whites2012. |
-| Local Adjustments Blacks (PV2012)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Blacks2012. |
+| Local Adjustments Temp. (PV 3+) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Temperature. |
+| Local Adjustments Tint (PV 3+) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Tint. |
+| Local Adjustments Exposure (PV 2 and PV 3+) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Exposure. |
+| Local Adjustments Contrast (PV 2 and PV 3+) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Contrast. |
+| Local Adjustments Highlights (PV 3+) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Highlights. |
+| Local Adjustments Shadows (PV 3+) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Shadows. |
+| Local Adjustments Whites (PV 3+)※ | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Whites2012. |
+| Local Adjustments Blacks (PV 3+)※ | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Blacks2012. |
 | Local Adjustments Texture※ | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. For Lightroom version 8.3 and later. Abbreviation: local_Texture. |
-| Local Adjustments Clarity (PV2010 and PV2012) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Clarity. |
-| Local Adjustments Dehaze (PV2012)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Dehaze. |
-| Local Adjustments Saturation (PV2010 and PV2012) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Saturation. |
-| Local Adjustments Sharpness (PV2010 and PV2012) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Sharpness. |
-| Local Adjustments Luminence Noise Reduction (PV2012) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_LuminanceNoise. |
-| Local Adjustments Moire (PV2012) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Moire. |
-| Local Adjustments Defringe (PV2012) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Defringe. |
-| Local Adjustments Luminance (PV2010) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_ToningLuminance. |
+| Local Adjustments Clarity (PV 2 and PV 3+) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Clarity. |
+| Local Adjustments Dehaze (PV 3+)※ | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Dehaze. |
+| Local Adjustments Saturation (PV 2 and PV 3+) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Saturation. |
+| Local Adjustments Sharpness (PV 2 and PV 3+) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Sharpness. |
+| Local Adjustments Luminence Noise Reduction (PV 3+) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_LuminanceNoise. |
+| Local Adjustments Moire (PV 3+) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Moire. |
+| Local Adjustments Defringe (PV 3+) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_Defringe. |
+| Local Adjustments Luminance (PV 2) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: local_ToningLuminance. |
 
 | Reset Local Adjustments |  |
 | ---- | ---- |
@@ -640,23 +643,23 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: ResetBrushing. |
 | Reset Red-Eye | Delete red eye correction. *button* Abbreviation: ResetRedeye. |
 | Reset Spot Removal | Delete spot removal. *button* Abbreviation: ResetSpotRem. |
-| Reset Local Adjustments Temp. (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Temperature. |
-| Reset Local Adjustments Tint (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Tint. |
-| Reset Local Adjustments Exposure (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Exposure. |
-| Reset Local Adjustments Contrast (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Contrast. |
-| Reset Local Adjustments Highlights (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Highlights. |
-| Reset Local Adjustments Shadows (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Shadows. |
-| Reset Local Adjustments Whites (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Whites2012. |
-| Reset Local Adjustments Blacks (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Blacks2012. |
+| Reset Local Adjustments Temp. (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Temperature. |
+| Reset Local Adjustments Tint (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Tint. |
+| Reset Local Adjustments Exposure (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Exposure. |
+| Reset Local Adjustments Contrast (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Contrast. |
+| Reset Local Adjustments Highlights (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Highlights. |
+| Reset Local Adjustments Shadows (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Shadows. |
+| Reset Local Adjustments Whites (PV 3+)※ | Reset to default. *button* Abbreviation: Resetlocal_Whites2012. |
+| Reset Local Adjustments Blacks (PV 3+)※ | Reset to default. *button* Abbreviation: Resetlocal_Blacks2012. |
 | Reset Local Adjustments Texture※ | Reset to default. For Lightroom version 8.3 and later. *button* Abbreviation: Resetlocal_Texture. |
-| Reset Local Adjustments Clarity (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Clarity. |
-| Reset Local Adjustments Dehaze (PV2012)※ | Reset to default. *button* Abbreviation: Resetlocal_Dehaze. |
-| Reset Local Adjustments Saturation (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Saturation. |
-| Reset Local Adjustments Sharpness (PV2010 and PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Sharpness. |
-| Reset Local Adjustments Luminence Noise Reduction (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_LuminanceNoise. |
-| Reset Local Adjustments Moire (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Moire. |
-| Reset Local Adjustments Defringe (PV2012) | Reset to default. *button* Abbreviation: Resetlocal_Defringe. |
-| Reset Local Adjustments Luminanz (PV2010) | Reset to default. *button* Abbreviation: Resetlocal_ToningLuminance. |
+| Reset Local Adjustments Clarity (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Clarity. |
+| Reset Local Adjustments Dehaze (PV 3+)※ | Reset to default. *button* Abbreviation: Resetlocal_Dehaze. |
+| Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Saturation. |
+| Reset Local Adjustments Sharpness (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Sharpness. |
+| Reset Local Adjustments Luminence Noise Reduction (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_LuminanceNoise. |
+| Reset Local Adjustments Moire (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Moire. |
+| Reset Local Adjustments Defringe (PV 3+) | Reset to default. *button* Abbreviation: Resetlocal_Defringe. |
+| Reset Local Adjustments Luminanz (PV 2) | Reset to default. *button* Abbreviation: Resetlocal_ToningLuminance. |
 
 | Local adjustments presets |  |
 | ---- | ---- |
