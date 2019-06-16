@@ -1,4 +1,20 @@
-﻿## Version 3.2.2.0
+﻿## Version 3.2.3.0
+
+### Bug fix
+* Poor responsiveness in version 3.2.2.0. Version 3.2.2.0 introduced a 10 commands/second "throttle" to accommodate slow computers. This cause more problems than it solved, so it was removed.
+* Random crashes in versions after 2.7 for users with complex setups. This was caused by a defect in a third-party library. That has been replaced with custom code.
+#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+Windows
+  * CRC32: 7DEE32F9
+  * MD5: 65C91D8862F1411FA3A827D47A086D36
+  * SHA-1: 957FD233708836CFC6F460C78574F040F8D04F0C
+
+MacOS
+  * CRC32: 86E6E10F
+  * MD5: FFC3709DA444F1B2A2DC905B6A231CAB
+  * SHA-1: C2D18F9E230DDAE84654975B48D2E1910645648C
+
+## Version 3.2.2.0
 
 ### Bug fix
 * LRCopy and LRPaste should now work. Other built-in keyboard shortcuts were also simplified to make them more reliable. However, if you have edited the language resource file to use custom keyboard shortcuts, now you will have to use the [Keyboard Shortcuts assignment](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts), as MIDI2LR no longer reads the resource file to identify the keyboard shortcuts in use.
