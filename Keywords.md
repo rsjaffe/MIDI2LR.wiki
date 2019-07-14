@@ -1,4 +1,4 @@
-Now you can assign a keyword to a button.
+You can assign a keyword to a button.
 
 ## In Lightroom
 Go to Files→Plugin Extras→MIDI2LR Keywords. MIDI2LR starts indexing your keywords as soon as Lightroom is started. If you have thousands of keywords, it may take a minute or two. If you open this menu before it is all indexed, you'll get a message telling you how many keywords have been indexed so far, and you'll then receive a bezel notification when the keyword indexing is completed.

@@ -1,9 +1,9 @@
 ﻿## Version 3.2.3.0
-
 ### Bug fix
 * Poor responsiveness in version 3.2.2.0. Version 3.2.2.0 introduced a 10 commands/second "throttle" to accommodate slow computers. This cause more problems than it solved, so it was removed.
 * Random crashes in versions after 2.7 for users with complex setups. This was caused by a defect in a third-party library. That has been replaced with custom code.
-#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
   * CRC32: 7DEE32F9
   * MD5: 65C91D8862F1411FA3A827D47A086D36
@@ -15,7 +15,6 @@ MacOS
   * SHA-1: C2D18F9E230DDAE84654975B48D2E1910645648C
 
 ## Version 3.2.2.0
-
 ### Bug fix
 * LRCopy and LRPaste should now work. Other built-in keyboard shortcuts were also simplified to make them more reliable. However, if you have edited the language resource file to use custom keyboard shortcuts, now you will have to use the [Keyboard Shortcuts assignment](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts), as MIDI2LR no longer reads the resource file to identify the keyboard shortcuts in use.
 ### Improvements
@@ -29,7 +28,8 @@ MacOS
 * Other actions.
   * Add/remove from target collection (in Photos submenu).
   * Change Process Version of selected photos to Version 5 (in Develop submenu).
-#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from https://github.com/rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
   * CRC32: 4183BD02
   * MD5: 7C39F18E86BE40355FD98F309E78536E
@@ -41,7 +41,6 @@ MacOS
   * SHA-1: EDC7C4D24A5439B96DD9A2B245274D5683540870
 
 ## Version 3.1.0.4
-
 ### MacOS-specific Changes
 * Adobe changed name of application in version 8.3, causing a crash when sending keystrokes. This revision fixes that.
 * Removes crash on Lightroom exit.  
@@ -78,7 +77,8 @@ MacOS
   * Cycle screen mode
   * Texture (both in Basic Adjustments and Local Adjustments)
   * Toggle Loupe View
-#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
   * CRC32: 4F9C2CC7
   * MD5: C7325A362648C6D6AB85469854312F74
@@ -90,18 +90,17 @@ MacOS
   * SHA-1: 37B8081BE37D5F936117572E25B6C07AF71975B7
 
 ## Version 3.0.2.0
-
 ### Bugfix release
 No need to update if 3.0.0.11 is working satisfactorily. **[See release notes for 3.0.0.11](#version-30011) for all changes in this release from earlier versions.**
 
 **Bug fix for users of Lightroom versions 6.0–6.5**. Fixes error: ClientUtilities.lua49: Table index is nil
 
-#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
+
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
   * CRC32: D98AD4E7
   * MD5: DB2047861DB94AC1F15D9BD3507114AF
   * SHA-1: ED5D638D7FFEA79D7F56051C60B6A1F8BD3D31DA
-
 
 MacOS
   * CRC32: 6D8C8594
@@ -109,7 +108,6 @@ MacOS
   * SHA-1: 7199678005A9B8F7A1413DAF1677601AD5AC2938
 
 ## Version 3.0.1.0
-
 ### Bugfix release
 No need to update if 3.0.0.11 is working satisfactorily.
 
@@ -121,7 +119,7 @@ No need to update if 3.0.0.11 is working satisfactorily.
 * Missing Chinese translations now included.
 * Minor translation improvement for all languages.
 
-#### File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
+File hashes for installers. File hashes not provided for debug versions. Always download debug versions directly from rsjaffe/MIDI2LR/releases, never from a secondary source.
 Windows
   * CRC32: 8608E1DC
   * MD5: C863C8584A2A36CACC825B1F8A7B4FED
@@ -133,7 +131,6 @@ MacOS
   * SHA-1: B4A19E4874342679A42E18DAAD156090208530D8
 
 ## Version 3.0.0.11
-
 Some old commands have been removed from MIDI2LR. You will get an error if you load a profile with these commands. To fix, edit the profile files and replace the commands as follows:
 * **CopySettings** is now **LRCopy**
 * **PasteSettings** is now **LRPaste**
@@ -200,7 +197,6 @@ File hashes for installers. File hashes not provided for debug versions. Always 
   * SHA-1: 0280E7E23DA9BC6CCC67987BEF58FCEF056F2257
 
 ## version 2.9.5.0
-
 Users of earlier 2.9 versions: No need to download this update if your system is working correctly.
 
 **Special note.** Lightroom 7.3 and 7.3.1 have bugs causing the following problems.
@@ -223,7 +219,6 @@ File hashes for installers. File hashes not provided for debug versions. Always 
   * SHA-1: 233BE55C186A7B992F469D10E5AAAABB65DBF881
 
 ## version 2.9.4.0
-
 Users of earlier 2.9 versions: No need to download this update if your system is working correctly. This update just adds a fix for crashes some users are having.
 
 Changes in this update.
@@ -241,7 +236,6 @@ File hashes for installers. File hashes not provided for debug versions. Always 
   * SHA-1: 583BB229299636D00F5AD4A0D0FBB658C6693C6E
 
 ## version 2.9.3.0
-
 Users of earlier 2.9 versions: No need to download this update if your system is working correctly. This update just adds more error-tracking capabilities.
 
 Changes in this update.
@@ -258,7 +252,6 @@ File hashes for installers. File hashes not provided for debug versions. Always 
   * SHA-1: 15C678461D66CB4DEEF9970EDAE18EF4A8C53A08
 
 ## version 2.9.2.0
-
 Changes in this version
 * Bug fix. Enhanced error handling that should help get to the bottom of some crashes that certain users are experiencing with versions after 2.7.
 * Bug fix. compile.sh and compile.bat improvements.
@@ -275,7 +268,6 @@ File hashes for installers. File hashes not provided for debug versions. Always 
   * SHA-1: 8193AC8258CD45E9AFFE0A601BFED1DFAE0D672A
 
 ## version 2.9.1.1
-
 **This version is a bug fix only** for version 2.9.0 and 2.8. Fixes a crash on Windows machines on startup or soon after startup.
 
 File hashes for installers.
@@ -289,7 +281,6 @@ File hashes for installers.
   * SHA-1: 44BE0F4CC05369B196DE36B058677D79AF34FB3A
 
 ## version 2.9.0.3
-
 Changes in this version
 * New feature. Added control key to mac keycode choices. Note for Mac users: if you save your settings in this version, command key shortcuts will not work when you first open a *previous* version of MIDI2LR (I had to reassign the command key value to control keys and add a new command key value for saved settings). If you must revert to an earlier version, just edit the key assignments in the plugin to fix.
 * Bug fix. Crash on profile change. Was a concurrency issue with the program's message queue.
@@ -308,7 +299,6 @@ File hashes for installers.
   * SHA-1: F33C5B4BC911B920DF495C08F7C0E97075EB01EF
 
 ## version 2.8.1.0
-
 Changes in this version
 * New feature. Added button on app to stop sending messages to Lightroom. This makes it easier to reassign buttons. Connection indicator will be yellow when message sending is stopped. When message sending is restarted, MIDI2LR will refresh the controller.
 * New feature. System info option in lightroom plugin menu to make debugging easier.
@@ -331,7 +321,6 @@ File hashes for installers.
   * SHA-1: 43981B3BA86C20904A99891754F4BBB76F96E312
 
 ## version 2.7.0.4
-
 Major new feature: keywords. See https://github.com/rsjaffe/MIDI2LR/wiki/Keywords for details.
 
 * Bug fix. MIDI2LR can now be installed in non-ascii file paths.
@@ -356,7 +345,6 @@ File hashes
   * SHA-1: A9DA6743964FD517EB14A57C71A1F0B82EDF4A4B
 
 ## version 2.6.0.14
-
 Major new feature. Repeated actions. See description below and documentation in the wiki.
 
 Fixes one of the problems introduced by Lightroom Classic on the Mac.
@@ -400,7 +388,6 @@ File hashes
   * SHA-1: 8A32EBBD44FC781BA51B3A792305196DDC0B4AF0
 
 ## version 2.5.0.3
-
 **Note:** If you've had Lightroom responsiveness issues when using MIDI2LR you definitely should update MIDI2LR.
 
 * Bug Fix: Series of commands was not accepting reset commands. It now should accept all commands that can be assigned to a button. Also inserted pause between keystrokes and direct commands to allow synchronization (keystrokes are slower than direct commands).
@@ -421,7 +408,6 @@ File Hashes
   * SHA-1: F1CDEB91C8ABF4B266C11DD4AD149D34DAE63B55
 
 ## version 2.4.0.2
-
 **Note:** If you installed 2.4.0.0 you should replace it with this version. 2.4.0.0 had serious installer issues.
 
 * Bug Fix: Some users were seeing their limits reset to default. This bug should be squashed now.
@@ -447,7 +433,6 @@ File Hashes
 
 
 ## version 2.3.0.1
-
 MacOS users definitely should update, as macOS will stop supporting 32-bit applications 2018. MIDI2LR has been restructured as a 64-bit application for both MacOS and Windows.
 
 * New commands Lightroom Copy/Paste, which use the Lightroom dialogs. No need to program keyboard shortcuts. Commands are *Lightroom Copy Settings* and *Lightroom Paste Settings* under the *Develop* section when assigning actions in the app.
@@ -472,7 +457,6 @@ File Hashes (2.3.0.1)
 
 
 ## version 2.2.0.0
-
 All users should update to this version.
 
 * Lightroom CC 2015.9 changed the way LR responds to plugin commands. This release fixes the commands broken by that update, including camera calibration, auto tone, and other button commands such as lens corrections toggle.
@@ -494,7 +478,6 @@ File Hashes (2.2.0.0)
   * SHA-1: E588A5C93058A4F18A8524751C2E2760A68D9141
 
 ## version 2.1.0.0
-
 * Improved application shutdown. Should now shut down immediately and properly on Lightroom exit on both Windows and MacOS machines. Plugin shutdown routine no longer needed, so removed option to keep application running on shutdown.
 * Improved MacOS send keys. Looking for feedback as to whether command key shortcuts now work.
 * Internal app improvements, including improved multithreading safeguards.
@@ -511,7 +494,6 @@ File Hashes (2.1.0.0)
   * SHA-1: DA906675764ADFEAB3ABC831C15E121B04236484
 
 ## version 2.0.4.0
-
 Maintenance release. No need to update unless one of the following issues affects you:
 * Updated TouchOSC documentation.
 * Addressed profile change resulting in lost limits when moving to-from Library from Develop module (subject to testing to confirm).
@@ -536,7 +518,6 @@ File Hashes (2.0.4.0)
   * SHA-1: 379C6AA8F1CF035DF11EE0DE28705A3DC00727F8
 
 ## version 2.0.3.1
-
 *Differences from 2.0.3.0*
 * Bug fix: Stopped double presses with NOTE messages.
 * Bug fix: Fixed saving resolution parameters.
@@ -554,7 +535,6 @@ File Hashes (2.0.3.1)
   * SHA-1: 34FD3835601CE33C263016E23A77494C902C95A8
 
 ## version 2.0.3
-
 From this release forward, do not delete all files in MIDI2LR.lrplugin directory when performing an update, as the *settings.bin* file will save your MIDI controller customizations for PITCH BEND controls and CC knobs. For convenience, use the new installer, which will take care of this for you (available with the newest release).
 
 * Major new feature: supports many more MIDI controllers than before. Now, controllers with PITCH BEND controls, CC knobs sending difference signals (2s complement, binary offset, or sign and magnitude) are supported by using the right-click menu in the app.
@@ -576,7 +556,6 @@ File Hashes (2.0.3.0)
   * SHA-1: 5C8061CE60FD74A1A8327C076B0A1DEDE3D37FDF
 
 ## version 1.7.0
-
 * Can now clear filter and preset selections, by clicking on the selection.
 * Simplify parameter change bezel message.
 * Show bezel (if enabled) on resets as well as parameter changes.
@@ -586,7 +565,6 @@ File Hashes (2.0.3.0)
 * Added NRPN setup for BCR2000 in Controller_Settings directory.
 
 ## version 1.6.1
-
 * Now can program MIDI buttons to change Library filters.
 * Save and load plugin settings to a text file. Useful for copying setup over to another computer. Note that Develop Presets may not be correct when the settings are used on another computer, as Lightroom assigns a GUID to each preset, and the GUIDs might differ for the same preset on different computers.
 * Changed shutdown code to improve reliability. Note: we need Mac testers to see whether this fixes the problems with the app hanging or leaking memory.
@@ -615,7 +593,6 @@ SHA-1: 8601C1CF220C6FF8D55B92A5D1D2A4F5059CA768
 
 
 ## version 1.5.0
-
 * User-contributed setting examples markedly expanded. See the *Controller_Settings* directory in the zip file for more information.
 * New menu items:
   * Transform → Upright Guided
@@ -649,11 +626,9 @@ Version 1.5.0.2 OSX/Mac OS executable:
 
 
 ## version 1.4.1
-
 Bugfix only: TouchOSC for iPads sets up devices in an odd manner. This fixes the "invalid device" issue that ensues.
 
 ## version 1.4.0
-
 * Allow multiple controls to be assigned to same parameter.
 * Change OSX shutdown to a forced shutdown.
 * Fix copy/paste and apply preset problems that were introduced in a prior release. For now, copy/paste and apply preset only apply to the current photo, not to all selected photos.
@@ -663,7 +638,6 @@ Bugfix only: TouchOSC for iPads sets up devices in an odd manner. This fixes the
 Note to OSX users: It appears that command-key shortcuts are still not working properly. I need volunteers to test out the code to debug it. Volunteers will need to install XCode, and do some minor coding, with my guidance. Without volunteers, I will be unable to fix the problem, as I do not have LR for OSX or a MIDI controller attached to my Mac.
 
 ## version 1.3.0
-
 * Refresh MIDI controller when it gets out of sync with Lightroom. This is particularly useful for controllers that change layers, as layers often don't update while hidden.
 * Sort commands on application. Sorting is changed by clicking on column heading. Default is by order of command in documentation. Also selectable is by MIDI signal number. After adding or changing commands, re-sort to see in proper order.
 * Sendkeys revision to increase reliability.
@@ -671,13 +645,11 @@ Note to OSX users: It appears that command-key shortcuts are still not working p
 * Update Juce framework to 4.2.3.
 
 ## version 1.2.0
-
 * NRPN message handling! See [the wiki section on MIDI controller setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#general-setup) for further instructions. This feature is useful *only* for those whose MIDI controllers can be programmed to send NRPN messages. Also, don't try applying this to faders unless you really know what you're doing. In the MIDI2LR.zip distribution, a sample setup for the BCF2000 is given in */Controller_Settings/BCF2000 RSJ NRPN/*.
 * You now can select an action that pastes or applies presets only to the current photo (which previous versions of MIDI2LR did), or pastes or applies to all selected photos. See [the list of MIDI2LR commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) for the new paste/apply commands.
 * Command key may now work in OS X shortcuts. Thanks to Christopher Herrmann for his assistance. In OS X, Lightroom has to be the foreground app for send keys to work. We hope to change this in a future release. Please post an issue if you are still having trouble with command-key shortcuts in OS X. This has been a difficult issue to solve.
 
 ## version 1.1.0
-
 Major changes to code that should result in better stability and more reliable shutdown on both Windows and OS X platforms. No new functionality, but major improvements to code.
 
 * Better handling of simultaneous MIDI messages; better response to multiple controls changed simultaneously.
@@ -691,20 +663,17 @@ Major changes to code that should result in better stability and more reliable s
 Still have problem with command key being ignored in OS X in keyboard shortcuts. Debugging assistance welcomed!
 
 ## version 1.0.1
-
 * Fixed non-responsive temperature and tint controls for jpg pictures by fixing limits code for uninitialized parameters.
 * Moving to standardized code format for app (using Google code naming conventions).
 * Fixed version display in update notification.
 * Fixed highlights paste selective bug.
 
 ## version 1.0.0
-
 * Moved away from Juce framework for key handling. All keystroke shortcuts work for Windows. Shortcut keys still not completely working for OS X. It appears that all work except those requiring the Command key. This appears to be a Lightroom bug (works in other OS X programs) so will be working on work-around.
 * Juce framework updated to 4.2
 * Removed predefined keystroke commands. These were confusing for many, and did not work well on non-English keyboards as Adobe uses different shortcuts depending upon keyboard language. These are replaced with custom keystroke commands.
 
 ## version 0.9.10
-
 * Added commands for custom keystrokes
 * Moved much code to C++11/14 standards; this may fix OSX crash on manual close (better resource management).
 * Now handles AltGr key for non-English keyboards.
@@ -716,7 +685,6 @@ Still have problem with command key being ignored in OS X in keyboard shortcuts.
 OS X keyboard support is still considered experimental.
 
 ## version 0.9.9
-
 Version 0.9.8, because of its major changes, was in beta for the whole cycle. This version, 0.9.9, has few changes from 0.9.8, but there is more assurance that the new functions work. Please note the information below (under 0.9.8) regarding OS X. If there are key strokes you'd like to see in the app, [please post an issue](https://github.com/rsjaffe/MIDI2LR/issues) with the request. Also, if you are using a keyboard other than US/UK and have issues with the keystroke buttons, [please post an issue](https://github.com/rsjaffe/MIDI2LR/issues) and list the commands that worked and those that didn't, along with your keyboard language and system language.
 
 Improvements include:
