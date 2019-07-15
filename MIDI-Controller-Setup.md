@@ -20,7 +20,7 @@ When Lightroom signals MIDI2LR plugin that a develop value has changed, MIDI2LR 
 
 # General Setup
 
-Never use CC numbers 98 or 99: Those are reserved for NRPN (Non-Registered Parameter Number) messages and will completely confuse MIDI2LR. Don't use CC numbers 100 or 101 either. Those are for RPN messages, which aren't used by MIDI2LR but might some day. Also, you may want to stay away from CC 120-127, as some MIDI control surfaces use those numbers for mode messages, which could interfere with your use.
+Never use CC numbers 98 or 99: Those are reserved for NRPN (Non-Registered Parameter Number) messages and will completely confuse MIDI2LR. Don't use CC numbers 100 or 101 either. Those are for RPN (Registered Parameter Number) messages, which aren't used by MIDI2LR but might some day. Also, you should not use CC 120-127, as some MIDI control surfaces use those numbers for mode messages, which could interfere with your use.
 
 Layers: most control surfaces do not track messages for hidden layers, so when you change layers, expect the controls to be out of sync with the program. MIDI2LR will attempt to refresh the control surface if it finds the controls to be out of sync. There is also a *Manual Update* command that can be assigned to a button that will refresh the control surface when pressed.
 
@@ -32,7 +32,7 @@ All buttons should be in the *toggle off* mode.
 
 ### When *not* using NRPN
 
-All CC numbers must be in the range 0-127, but do not use 98-101.
+All CC numbers must be in the range 0-119, but do not use 98-101.
 
 All continuous controls (faders and encoders) need to be set to absolute mode, range 0-127 unless you set up the application otherwise. (See [Controllers that send relative values or have unusual ranges](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges)).
 
