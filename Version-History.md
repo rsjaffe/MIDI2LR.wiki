@@ -1,4 +1,25 @@
-﻿# Version 3.2.3.0
+﻿# Version 3.3.0.2
+## Bug fixes
+  * Occasional crash could occur on MacOS when sending shortcut keys when application is not authorized to send keystrokes.
+  * Texture ignored in local adjustments presets.
+## Improvements
+  * Increased number of available Series of Actions to 16 from 9.
+  * Sped up NRPN control responsiveness. Lightroom should be much more snappy when responding to certain commands using NRPN (e.g., rotation) that required significant amount of calculations by Lightroom.
+  * Many translations now based on Microsoft Language Portal standard translations for applications.
+  * Lightroom help menu now has MIDI2LR help options under Help → Plug-in Extras.
+  * Graduated Filter, Radial Filter, and Spot Removal show actions now work better and open the associated panel for the tool (Lightroom 7.4 and later only).
+  * Trying to apply a develop-only action when another module is open is now applied after automatic switch to develop module.
+## New actions
+  * Increase/decrease star rating using a knob. Rotating knob clockwise to add stars, counterclockwise to subtract stars.
+  * Change star rating using a slider. Moving the slide assigns a star rating based on how high the slider is: lowest is 0, highest is 5. This works well for non-motorized sliders.
+  * Available number of profiles increased from 10 to 18.
+  * Close MIDI2LR app.
+## Other changes
+  * Change interprocess communication protocol handler.
+  * Updated Juce framework.
+  * Improved logging.
+  * Lots of behind-the-scenes stability improvements.
+# Version 3.2.3.0
 ## Bug fix
 * Poor responsiveness in version 3.2.2.0. Version 3.2.2.0 introduced a 10 commands/second "throttle" to accommodate slow computers. This cause more problems than it solved, so it was removed.
 * Random crashes in versions after 2.7 for users with complex setups. This was caused by a defect in a third-party library. That has been replaced with custom code.
