@@ -3,7 +3,6 @@
   * Occasional crash could occur on MacOS when sending shortcut keys when application is not authorized to send keystrokes.
   * Texture ignored in local adjustments presets.
 ## Improvements
-  * Increased number of available Series of Actions to 16 from 9.
   * Sped up NRPN control responsiveness. Lightroom should be much more snappy when responding to certain commands using NRPN (e.g., rotation) that required significant amount of calculations by Lightroom.
   * Many translations now based on Microsoft Language Portal standard translations for applications.
   * Lightroom help menu now has MIDI2LR help options under Help → Plug-in Extras.
@@ -13,6 +12,7 @@
   * Increase/decrease star rating using a knob. Rotating knob clockwise to add stars, counterclockwise to subtract stars.
   * Change star rating using a slider. Moving the slide assigns a star rating based on how high the slider is: lowest is 0, highest is 5. This works well for non-motorized sliders.
   * Available number of profiles increased from 10 to 18.
+  * Available number of series of commands increased from 9 to 16.
   * Close MIDI2LR app.
 ## Other changes
   * Change interprocess communication protocol handler.
