@@ -65,6 +65,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Series of commands 7 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries7. |
 | Series of commands 8 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries8. |
 | Series of commands 9 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries9. |
+| Series of commands 10 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries10. |
+| Series of commands 11 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries11. |
+| Series of commands 12 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries12. |
+| Series of commands 13 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries13. |
+| Series of commands 14 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries14. |
+| Series of commands 15 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries15. |
+| Series of commands 16 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: ActionSeries16. |
 
 | Library filter |  |
 | ---- | ---- |
@@ -106,13 +113,15 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Rating |  |
 | ---- | ---- |
 | 0 Stars |  *button* Abbreviation: SetRating0. |
-| 1 Star |  *button* Abbreviation: SetRating1. |
-| 2 Stars |  *button* Abbreviation: SetRating2. |
-| 3 Stars |  *button* Abbreviation: SetRating3. |
-| 4 Stars |  *button* Abbreviation: SetRating4. |
-| 5 Stars |  *button* Abbreviation: SetRating5. |
+| 1 star |  *button* Abbreviation: SetRating1. |
+| 2 stars |  *button* Abbreviation: SetRating2. |
+| 3 stars |  *button* Abbreviation: SetRating3. |
+| 4 stars |  *button* Abbreviation: SetRating4. |
+| 5 stars |  *button* Abbreviation: SetRating5. |
 | Increase Rating |  *button* Abbreviation: IncreaseRating. |
 | Decrease Rating |  *button* Abbreviation: DecreaseRating. |
+| Increase Rating — Decrease Rating | Turning knob clockwise increases the star rating, counterclockwise decreases it. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). *button* Abbreviation: IncreaseDecreaseRating. |
+| Set Rating | Unlike *Increase Rating — Decrease Rating*, this relies on the absolute position of the control to set the rating. Best suited for faders. Suggest using *Increase Rating — Decrease Rating* for rotary controls. Note that MIDI2LR does not synchronize the control with the current photo’s rating and does not use pickup mode for this control, so the rating will immediately change to the control value when the control is moved, even if the control rating is far from the photo’s current rating. Abbreviation: SetRating. |
 
 | Flagging |  |
 | ---- | ---- |
@@ -139,6 +148,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Previous Photo |  *button* Abbreviation: Prev. |
 | Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateLeft. |
 | Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: RotateRight. |
+| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: FullRefresh. |
+| Stop Server | Closes the MIDI2LR application. *button* Abbreviation: CloseApp. |
 
 | Quick develop |  |
 | ---- | ---- |
@@ -208,7 +219,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Shadows (Fill Light in PV 1 and PV 2) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV 1 and PV 2, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: Shadows. |
 | Whites (Brightness in PV 1 and PV 2) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: Whites. |
 | Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: Blacks. |
-| Texture (PV 3+)※ | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later, PV 3+. Abbreviation: Texture. |
+| Texture (PV 3+)※ | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later, Process Version 3+. Photos with Process Version 3 or 4 will be auto updated to current process version on changing Texture. Abbreviation: Texture. |
 | Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: Clarity. |
 | Dehaze Amount (PV 3+) | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. For PV 3+ only. Abbreviation: Dehaze. |
 | Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: Vibrance. |
@@ -599,10 +610,10 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Local Adjustments |  |
 | ---- | ---- |
-| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: GraduatedFilter. |
-| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RadialFilter. |
+| Graduated Filters | Activate Graduated Filter mode in Develop Module. Works best in Lightroom versions 7.4 and later. *button* Abbreviation: GraduatedFilter. |
+| Radial Filters | Activate Radial Filter View mode in Develop Module. Works best in Lightroom versions 7.4 and later. *button* Abbreviation: RadialFilter. |
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
-| Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
+| Spot Removal | Activate Spot Removal mode in Develop Module. Works best in Lightroom versions 7.4 and later. *button* Abbreviation: SpotRemoval. |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
 | Show Mask Overlay | Sends the keystroke <kbd>o</kbd> to Lightroom. Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
 | Local Adjustments Correction mask overlay show or hide | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Supported in LR versions 7.4 and later. Abbreviation: ToggleOverlay. |
@@ -724,6 +735,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Profile: 8 | Change to MIDI mapping profile 8. *button* Abbreviation: profile8. |
 | Profile: 9 | Change to MIDI mapping profile 9. *button* Abbreviation: profile9. |
 | Profile: 10 | Change to MIDI mapping profile 10. *button* Abbreviation: profile10. |
+| Profile: 11 | Change to MIDI mapping profile 11. *button* Abbreviation: profile11. |
+| Profile: 12 | Change to MIDI mapping profile 12. *button* Abbreviation: profile12. |
+| Profile: 13 | Change to MIDI mapping profile 13. *button* Abbreviation: profile13. |
+| Profile: 14 | Change to MIDI mapping profile 14. *button* Abbreviation: profile14. |
+| Profile: 15 | Change to MIDI mapping profile 15. *button* Abbreviation: profile15. |
+| Profile: 16 | Change to MIDI mapping profile 16. *button* Abbreviation: profile16. |
+| Profile: 17 | Change to MIDI mapping profile 17. *button* Abbreviation: profile17. |
+| Profile: 18 | Change to MIDI mapping profile 18. *button* Abbreviation: profile18. |
 | Previous Profile | Change to previous (by alpha order) MIDI mapping profile. *button* Abbreviation: PrevPro. |
 | Next Profile | Change to next (by alpha order) MIDI mapping profile. *button* Abbreviation: NextPro. |
-| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: FullRefresh. |
