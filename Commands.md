@@ -610,10 +610,10 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | Local Adjustments |  |
 | ---- | ---- |
-| Graduated Filters | Activate Graduated Filter mode in Develop Module. Works best in Lightroom versions 7.4 and later. *button* Abbreviation: GraduatedFilter. |
-| Radial Filters | Activate Radial Filter View mode in Develop Module. Works best in Lightroom versions 7.4 and later. *button* Abbreviation: RadialFilter. |
+| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: GraduatedFilter. |
+| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RadialFilter. |
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: RedEye. |
-| Spot Removal | Activate Spot Removal mode in Develop Module. Works best in Lightroom versions 7.4 and later. *button* Abbreviation: SpotRemoval. |
+| Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: SpotRemoval. |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: AdjustmentBrush. |
 | Show Mask Overlay | Sends the keystroke <kbd>o</kbd> to Lightroom. Show or hide the mask overlay. *button* Abbreviation: ShowMaskOverlay. |
 | Local Adjustments Correction mask overlay show or hide | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Supported in LR versions 7.4 and later. Abbreviation: ToggleOverlay. |
