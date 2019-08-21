@@ -1,4 +1,7 @@
-﻿# Version 3.3.0.2
+﻿# Version 3.3.1.0
+## Improvement
+  * Version 3.3.0.2 removed the toggle to loupe view in the *Show Graduated Filters*, *Show Radial Filters*, and *Show Spot Removal* actions. This has been restored.
+# Version 3.3.0.2
 ## Bug fixes
   * Occasional crash could occur on MacOS when sending shortcut keys when application is not authorized to send keystrokes.
   * Texture ignored in local adjustments presets.
