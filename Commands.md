@@ -38,6 +38,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 - [Profiles](#28)
 
 
+[back to top](#top)
+
 | <a id="1">Keyboard Shortcuts for User</a> |  |
 | ---- | ---- |
 | Key 1 | Key 1. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: `Key1`. |
@@ -86,6 +88,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Key 38 – Key 37 | Turning knob clockwise sends Key38 signals to Lightroom, counterclockwise Key37. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key38Key37`. |
 | Key 40 – Key 39 | Turning knob clockwise sends Key40 signals to Lightroom, counterclockwise Key39. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key40Key39`. |
 
+[back to top](#top)
+
 | <a id="2">Series of commands</a> |  |
 | ---- | ---- |
 | Series of commands 1 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: `ActionSeries1`. |
@@ -105,6 +109,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Series of commands 15 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: `ActionSeries15`. |
 | Series of commands 16 | Sends a series of button commands. See [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands) for more information. *button* Abbreviation: `ActionSeries16`. |
 
+[back to top](#top)
+
 | <a id="3">Library filter</a> |  |
 | ---- | ---- |
 | Library filter 1 | Library filter 1. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_1`. |
@@ -119,6 +125,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Library filter 10 | Library filter 10. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_10`. |
 | Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_11`. |
 | Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_12`. |
+
+[back to top](#top)
 
 | <a id="4">View</a> |  |
 | ---- | ---- |
@@ -142,6 +150,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Zoom Out Some |  *button* Abbreviation: `ZoomOutSmallStep`. |
 | Zoom Out |  *button* Abbreviation: `ZoomOutLargeStep`. |
 
+[back to top](#top)
+
 | <a id="5">Rating</a> |  |
 | ---- | ---- |
 | 0 Stars |  *button* Abbreviation: `SetRating0`. |
@@ -155,6 +165,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Increase Rating — Decrease Rating | Turning knob clockwise increases the star rating, counterclockwise decreases it. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). *button* Abbreviation: `IncreaseDecreaseRating`. |
 | Set Rating | Unlike *Increase Rating — Decrease Rating*, this relies on the absolute position of the control to set the rating. Best suited for faders. Suggest using *Increase Rating — Decrease Rating* for rotary controls. Note that MIDI2LR does not synchronize the control with the current photo’s rating and does not use pickup mode for this control, so the rating will immediately change to the control value when the control is moved, even if the control rating is far from the photo’s current rating. Abbreviation: `SetRating`. |
 
+[back to top](#top)
+
 | <a id="6">Flagging</a> |  |
 | ---- | ---- |
 | Set Pick Flag |  *button* Abbreviation: `Pick`. |
@@ -165,6 +177,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Label Red Enable/Disable |  *button* Abbreviation: `ToggleRed`. |
 | Label Purple Enable/Disable |  *button* Abbreviation: `TogglePurple`. |
 | Label Yellow Enable/Disable |  *button* Abbreviation: `ToggleYellow`. |
+
+[back to top](#top)
 
 | <a id="7">Photos</a> |  |
 | ---- | ---- |
@@ -182,6 +196,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: `RotateRight`. |
 | Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: `FullRefresh`. |
 | Stop Server | Closes the MIDI2LR application. *button* Abbreviation: `CloseApp`. |
+
+[back to top](#top)
 
 | <a id="8">Quick develop</a> |  |
 | ---- | ---- |
@@ -203,6 +219,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Quick develop Set crop aspect ratio 5 x 7 | Set crop ratio to 5 by 7. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: `QuickDevCropAspect5x7`. |
 | Quick develop Set crop aspect ratio 8.5 x 11 | Set crop ratio to 8.5 by 11. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: `QuickDevCropAspect85x11`. |
 | Quick develop Set crop aspect ratio 9 x 16 | Set crop ratio to 9 by 16. Using the Library’s quick develop mode, sets crop aspect for all selected photos. Works in Library and Develop modules. Supported in LR versions 7.4 and later. *button* Abbreviation: `QuickDevCropAspect9x16`. |
+
+[back to top](#top)
 
 | <a id="9">Develop</a> |  |
 | ---- | ---- |
@@ -229,6 +247,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Primary Display Reference View — Left/Right |  *button* Abbreviation: `ShoVwRefHoriz`. |
 | Primary Display Reference View — Top/Bottom |  *button* Abbreviation: `ShoVwRefVert`. |
 | Primary Display Loupe |  *button* Abbreviation: `ShoVwdevelop_loupe`. |
+
+[back to top](#top)
 
 | <a id="10">Basic Tone</a> |  |
 | ---- | ---- |
@@ -270,6 +290,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Vibrance | Reset to default. *button* Abbreviation: `ResetVibrance`. |
 | Reset Saturation | Reset to default. *button* Abbreviation: `ResetSaturation`. |
 
+[back to top](#top)
+
 | <a id="11">Tone Curve</a> |  |
 | ---- | ---- |
 | Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: `RevealPanelTone`. |
@@ -291,6 +313,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Tone Curve Linear | Linear Point Curve. *button* Abbreviation: `PointCurveLinear`. |
 | Tone Curve Medium Contrast | Medium Contrast Point Curve. *button* Abbreviation: `PointCurveMediumContrast`. |
 | Tone Curve Strong Contrast | Strong Contrast Point Curve. *button* Abbreviation: `PointCurveStrongContrast`. |
+
+[back to top](#top)
 
 | <a id="12">Color Adjustments</a> |  |
 | ---- | ---- |
@@ -332,6 +356,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Gray Mixer Purple | Purple contribution to luminance. Abbreviation: `GrayMixerPurple`. |
 | Gray Mixer Magenta | Magenta contribution to luminance. Abbreviation: `GrayMixerMagenta`. |
 
+[back to top](#top)
+
 | <a id="13">Reset Color Adjustments</a> |  |
 | ---- | ---- |
 | Reset Saturation Adjustment Red | Reset to default. *button* Abbreviation: `ResetSaturationAdjustmentRed`. |
@@ -368,6 +394,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Gray Mixer Purple | Reset to default. *button* Abbreviation: `ResetGrayMixerPurple`. |
 | Reset Gray Mixer Magenta | Reset to default. *button* Abbreviation: `ResetGrayMixerMagenta`. |
 
+[back to top](#top)
+
 | <a id="14">Split Toning</a> |  |
 | ---- | ---- |
 | Show Split Toning | Open Split Toning Panel in Develop Module. *button* Abbreviation: `RevealPanelSplit`. |
@@ -382,6 +410,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Highlight Hue | Reset to default. *button* Abbreviation: `ResetSplitToningHighlightHue`. |
 | Reset Highlight Saturation | Reset to default. *button* Abbreviation: `ResetSplitToningHighlightSaturation`. |
 | Reset Split Toning Balance | Reset to default. *button* Abbreviation: `ResetSplitToningBalance`. |
+
+[back to top](#top)
 
 | <a id="15">Detail</a> |  |
 | ---- | ---- |
@@ -407,6 +437,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Color Noise Reduction | Reset to default. *button* Abbreviation: `ResetColorNoiseReduction`. |
 | Reset Color Noise Reduction Detail | Reset to default. *button* Abbreviation: `ResetColorNoiseReductionDetail`. |
 | Reset Color Noise Reduction Smoothness | Reset to default. *button* Abbreviation: `ResetColorNoiseReductionSmoothness`. |
+
+[back to top](#top)
 
 | <a id="16">Lens Corrections</a> |  |
 | ---- | ---- |
@@ -440,6 +472,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Vignette Amount<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetVignetteAmount`. |
 | Reset Vignette Midpoint<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetVignetteMidpoint`. |
 
+[back to top](#top)
+
 | <a id="17">Transform</a> |  |
 | ---- | ---- |
 | Show Transform | Open Transform Panel in Develop Module. *button* Abbreviation: `RevealPanelTransform`. |
@@ -467,6 +501,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Perspective X<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetPerspectiveX`. |
 | Reset Perspective Y<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetPerspectiveY`. |
 
+[back to top](#top)
+
 | <a id="18">Effects</a> |  |
 | ---- | ---- |
 | Show Effects | Open Effects Panel in Develop Module. *button* Abbreviation: `RevealPanelEffects`. |
@@ -492,6 +528,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Grain Amount | Reset to default. *button* Abbreviation: `ResetGrainAmount`. |
 | Reset Grain Size | Reset to default. *button* Abbreviation: `ResetGrainSize`. |
 | Reset Grain Roughness | Reset to default. *button* Abbreviation: `ResetGrainFrequency`. |
+
+[back to top](#top)
 
 | <a id="19">Calibration</a> |  |
 | ---- | ---- |
@@ -537,6 +575,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Green Saturation Calibration | Reset to default. *button* Abbreviation: `ResetGreenSaturation`. |
 | Reset Blue Hue Calibration | Reset to default. *button* Abbreviation: `ResetBlueHue`. |
 | Reset Blue Saturation Calibration | Reset to default. *button* Abbreviation: `ResetBlueSaturation`. |
+
+[back to top](#top)
 
 | <a id="20">Develop Presets</a> |  |
 | ---- | ---- |
@@ -621,6 +661,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Develop Preset 79 | Apply preset 79 to active photo only. *button* Abbreviation: `Preset_79`. |
 | Develop Preset 80 | Apply preset 80 to active photo only. *button* Abbreviation: `Preset_80`. |
 
+[back to top](#top)
+
 | <a id="21">Keywords</a> |  |
 | ---- | ---- |
 | Keyword 1 | Apply keyword 1 to all selected photos. *button* Abbreviation: `Keyword1`. |
@@ -639,6 +681,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Keyword 14 | Apply keyword 14 to all selected photos. *button* Abbreviation: `Keyword14`. |
 | Keyword 15 | Apply keyword 15 to all selected photos. *button* Abbreviation: `Keyword15`. |
 | Keyword 16 | Apply keyword 16 to all selected photos. *button* Abbreviation: `Keyword16`. |
+
+[back to top](#top)
 
 | <a id="22">Local Adjustments</a> |  |
 | ---- | ---- |
@@ -679,6 +723,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Defringe (PV 3+) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Defringe`. |
 | Local Adjustments Luminance (PV 2) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningLuminance`. |
 
+[back to top](#top)
+
 | <a id="23">Reset Local Adjustments</a> |  |
 | ---- | ---- |
 | Reset Radial Filters | Delete radial filter. *button* Abbreviation: `ResetCircGrad`. |
@@ -704,6 +750,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Defringe (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Defringe`. |
 | Reset Local Adjustments Luminanz (PV 2) | Reset to default. *button* Abbreviation: `Resetlocal_ToningLuminance`. |
 
+[back to top](#top)
+
 | <a id="24">Local adjustments presets</a> |  |
 | ---- | ---- |
 | Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: `LocalPreset1`. |
@@ -723,6 +771,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local adjustments presets 15 | Use preset 15 for localized adjustments. *button* Abbreviation: `LocalPreset15`. |
 | Local adjustments presets 16 | Use preset 16 for localized adjustments. *button* Abbreviation: `LocalPreset16`. |
 
+[back to top](#top)
+
 | <a id="25">Crop</a> |  |
 | ---- | ---- |
 | Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: `straightenAngle`. |
@@ -735,6 +785,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Straighten Angle | Reset crop angle. *button* Abbreviation: `ResetstraightenAngle`. |
 | Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `CropOverlay`. |
 
+[back to top](#top)
+
 | <a id="26">Select Tools, Modules and Panels</a> |  |
 | ---- | ---- |
 | Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviation: `Loupe`. |
@@ -743,6 +795,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Slideshow | Switch to Slideshow module. *button* Abbreviation: `SwToMslideshow`. |
 | Show Print | Switch to Print module. *button* Abbreviation: `SwToMprint`. |
 | Show Web | Switch to Web module. *button* Abbreviation: `SwToMweb`. |
+
+[back to top](#top)
 
 | <a id="27">Secondary Display</a> |  |
 | ---- | ---- |
@@ -754,6 +808,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Secondary Display Survey | Shows Survey view on the secondary screen, or hides the secondary screen if Survey view was previously being shown. *button* Abbreviation: `ShoScndVwsurvey`. |
 | Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: `ShoScndVwslideshow`. |
 | Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: `ToggleScreenTwo`. |
+
+[back to top](#top)
 
 | <a id="28">Profiles</a> |  |
 | ---- | ---- |
