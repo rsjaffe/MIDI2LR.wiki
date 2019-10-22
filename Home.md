@@ -10,7 +10,7 @@
 Use the [MIDI2LR discussion forum](https://groups.google.com/forum/#!forum/midi2lr) for support. If MIDI2LR appears to be functioning incorrectly, include the contents of the *MIDI2LRinfo.txt* file and the log file (*MIDI2LR.log*) in your message. These files are found in %AppData%\MIDI2LR (for Windows users) or ~/Library/Logs/MIDI2LR (MacOS users).
 
 # Installation
-1. Download the installer and run it. The default directory chosen by the installer should work for most users.
+1. [Download the installer](/rsjaffe/MIDI2LR/releases/latest) and run it. The default directory chosen by the installer should work for most users.
 3. In Lightroom, add the MIDI2LR plugin by going to File⇢Plugin-Manager⇢Add and navigating to and selecting the MIDI2LR.lrplugin folder. If you need more details, <a href="http://regex.info/blog/lightroom-goodies/plugin-installation" target="_blank">Jeffrey Friedl has extensive generic plugin installation instructions</a>.
 4. The MIDI2LR application should automatically launch the next time you start Lightroom.
 5. Moving any controllers will populate the mapping table and allow you to set functions. You can also save/load mappings. See the [list of commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) for all the functions you can set and usage notes.
