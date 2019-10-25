@@ -1,4 +1,10 @@
-﻿# Version 3.3.1.0
+﻿# Version 3.3.2.0
+## Bug fix
+  * The MacOS Catalina build of 3.3.1.0 could not send keystrokes. This is fixed in this version.
+## Improvements
+  * Improved translations and error logging, updated libraries, MacOS signing improvements, and other internal improvements.
+
+# Version 3.3.1.0
 ## Improvement
   * Version 3.3.0.2 removed the toggle to loupe view in the *Show Graduated Filters*, *Show Radial Filters*, and *Show Spot Removal* actions. This has been restored.
 # Version 3.3.0.2
