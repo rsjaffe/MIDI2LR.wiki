@@ -82,6 +82,21 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Key 38 | Key 38. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: `Key38`. |
 | Key 39 | Key 39. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: `Key39`. |
 | Key 40 | Key 40. See [Keyboard Shortcuts](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts) for more information. *button* Abbreviation: `Key40`. |
+| Key 2 – Key 1 | Turning knob clockwise sends Key2 signals to Lightroom, counterclockwise Key1. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key2Key1`. |
+| Key 4 – Key 3 | Turning knob clockwise sends Key4 signals to Lightroom, counterclockwise Key3. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key4Key3`. |
+| Key 6 – Key 5 | Turning knob clockwise sends Key6 signals to Lightroom, counterclockwise Key5. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key6Key5`. |
+| Key 8 – Key 7 | Turning knob clockwise sends Key8 signals to Lightroom, counterclockwise Key7. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key8Key7`. |
+| Key 10 – Key 9 | Turning knob clockwise sends Key10 signals to Lightroom, counterclockwise Key9. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key10Key9`. |
+| Key 12 – Key 11 | Turning knob clockwise sends Key12 signals to Lightroom, counterclockwise Key11. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key12Key11`. |
+| Key 14 – Key 13 | Turning knob clockwise sends Key14 signals to Lightroom, counterclockwise Key13. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key14Key13`. |
+| Key 16 – Key 15 | Turning knob clockwise sends Key16 signals to Lightroom, counterclockwise Key15. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key16Key15`. |
+| Key 18 – Key 17 | Turning knob clockwise sends Key18 signals to Lightroom, counterclockwise Key17. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key18Key17`. |
+| Key 20 – Key 19 | Turning knob clockwise sends Key20 signals to Lightroom, counterclockwise Key19. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key20Key19`. |
+| Key 22 – Key 21 | Turning knob clockwise sends Key22 signals to Lightroom, counterclockwise Key21. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key22Key21`. |
+| Key 24 – Key 23 | Turning knob clockwise sends Key24 signals to Lightroom, counterclockwise Key23. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key24Key23`. |
+| Key 26 – Key 24 | Turning knob clockwise sends Key26 signals to Lightroom, counterclockwise Key25. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key26Key25`. |
+| Key 28 – Key 27 | Turning knob clockwise sends Key28 signals to Lightroom, counterclockwise Key27. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key28Key27`. |
+| Key 30 – Key 29 | Turning knob clockwise sends Key30 signals to Lightroom, counterclockwise Key29. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key30Key29`. |
 | Key 32 – Key 31 | Turning knob clockwise sends Key32 signals to Lightroom, counterclockwise Key31. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key32Key31`. |
 | Key 34 – Key 33 | Turning knob clockwise sends Key34 signals to Lightroom, counterclockwise Key33. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key34Key33`. |
 | Key 36 – Key 35 | Turning knob clockwise sends Key36 signals to Lightroom, counterclockwise Key35. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key36Key35`. |
@@ -177,6 +192,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Label Red Enable/Disable |  *button* Abbreviation: `ToggleRed`. |
 | Label Purple Enable/Disable |  *button* Abbreviation: `TogglePurple`. |
 | Label Yellow Enable/Disable |  *button* Abbreviation: `ToggleYellow`. |
+| Remove color label |  *button* Abbreviation: `ColorLabelNone`. |
 
 [back to top](#top)
 
@@ -781,6 +797,11 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Crop - Left<strong>※</strong> | Adjust left side of crop rectangle. Abbreviation: `CropLeft`. |
 | Crop - Right<strong>※</strong> | Adjust right side of crop rectangle. Abbreviation: `CropRight`. |
 | Crop - Top<strong>※</strong> | Adjust top of crop rectangle. Abbreviation: `CropTop`. |
+| Crop - Top - Left<strong>※</strong> | Adjust crop from top left corner, preserving the current crop ratio. Abbreviation: `CropTopLeft`. |
+| Crop - Top - Right<strong>※</strong> | Adjust crop from top right corner, preserving the current crop ratio. Abbreviation: `CropTopRight`. |
+| Crop - Bottom - Left<strong>※</strong> | Adjust crop from bottom left corner, preserving the current crop ratio. Abbreviation: `CropBottomLeft`. |
+| Crop - Bottom - Right<strong>※</strong> | Adjust crop from bottom right corner, preserving the current crop ratio. Abbreviation: `CropBottomRight`. |
+| Crop - All<strong>※</strong> | Adjust crop at all corners proportionately, preserving the current crop ratio. Abbreviation: `CropAll`. |
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* Abbreviation: `ResetCrop`. |
 | Reset Straighten Angle | Reset crop angle. *button* Abbreviation: `ResetstraightenAngle`. |
 | Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `CropOverlay`. |
@@ -831,5 +852,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Profile: 16 | Change to MIDI mapping profile 16. *button* Abbreviation: `profile16`. |
 | Profile: 17 | Change to MIDI mapping profile 17. *button* Abbreviation: `profile17`. |
 | Profile: 18 | Change to MIDI mapping profile 18. *button* Abbreviation: `profile18`. |
+| Profile: 19 | Change to MIDI mapping profile 19. *button* Abbreviation: `profile19`. |
+| Profile: 20 | Change to MIDI mapping profile 20. *button* Abbreviation: `profile20`. |
+| Profile: 21 | Change to MIDI mapping profile 21. *button* Abbreviation: `profile21`. |
+| Profile: 22 | Change to MIDI mapping profile 22. *button* Abbreviation: `profile22`. |
+| Profile: 23 | Change to MIDI mapping profile 23. *button* Abbreviation: `profile23`. |
+| Profile: 24 | Change to MIDI mapping profile 24. *button* Abbreviation: `profile24`. |
+| Profile: 25 | Change to MIDI mapping profile 25. *button* Abbreviation: `profile25`. |
+| Profile: 26 | Change to MIDI mapping profile 26. *button* Abbreviation: `profile26`. |
 | Previous Profile | Change to previous (by alpha order) MIDI mapping profile. *button* Abbreviation: `PrevPro`. |
 | Next Profile | Change to next (by alpha order) MIDI mapping profile. *button* Abbreviation: `NextPro`. |

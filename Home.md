@@ -27,6 +27,7 @@ The rest of this wiki has details about the various software features. [There ar
 5. Start Lightroom
 
 # FAQ/Known Issues
+1. **After update, application crashed on keyboard shortcut (MacOS only).** This appears to be some weird MacOS issue. To fix, open the Security & Privacy tab in System Preferences, and delete MIDI2LR. Then, next time running MIDI2LR, re-allow shortcuts as described above in the last step of Installation Instructions.
 1. **Lightroom returns to basic adjustments when making other develop adjustments.** This happens when you are editing a photo that is synced to Lightroom Mobile and you make the other adjustments before the tracking delay has expired. [Tracking delay is adjustable in the Options Dialog under *Other*](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay). In other situations, the only way to stop this is to turn off GPU acceleration in Lightroom. This is a Lightroom bug.
 1. **Horizontal perspective control switched with vertical for portrait photos.** This appears to be a Lightroom bug. See [issue #107 for details](https://github.com/rsjaffe/MIDI2LR/issues/107).
 1. **Lightroom sometimes responds very slowly to control changes.** This may happen after starting/stopping Lightroom several times. The only fix I know is to reboot the computer. This appears to be a Lightroom bug.
