@@ -1,9 +1,32 @@
-﻿# Version 3.3.2.0
+# Version 3.4.3.0
+## Bug fixes
+  * Note off messages were incorrectly marked as invalid.
+  * Microsoft Wave Synth could be triggered to play by certain notes in profile.
+  * Switched to crop tool with Quick Develop Crop, which was unexpected behavior.
+  * Version 3.4.2 didn't update saved value for relative controllers, causing problems when changing picture or otherwise changing develop value outside of MIDI2LR.
+## Improvements
+  * Some messages are reformatted. (Now using fmt library to improve formatting.)
+# Version 3.4.2.1﻿
+## Bug fixes
+  * Some people were having "missing dll" errors in windows.
+  * On first run, some options were not set in the Options dialog.
+  * Local preset labels were not aligned.
+  * On first run, profile directory not set after loading the first profile.
+  * Autotone would not automatically reveal the basic settings panel after use.
+  * Quick crop would not activate the crop tool after use.
+## Improvements
+  * Interface has changed. Application now shows full name of the action you've mapped to a particular control, translated into your language. This makes it easier to identify the results of your mapping, and is particularly useful for those who do not use the latin alphabet (Chinese, Japanese, Korean), for whom the abbreviations were meaningless.
+  * Start/stop server is now renamed to a clearer: start/stop application.
+  * Sped up critical areas in application.
+## New actions
+  * Now has 5 proportional crop controls: upper-left corner, upper-right corner, lower-left corner, lower-right corner, all corners equally. Manipulating the knob will move the crop boundaries but moves are calculated to retain the current aspect ratio.
+  * Added more profile choices on Options menu.
+  * Added more repeating key commands.
+# Version 3.3.2.0
 ## Bug fix
   * The MacOS Catalina build of 3.3.1.0 could not send keystrokes. This is fixed in this version.
 ## Improvements
   * Improved translations and error logging, updated libraries, MacOS signing improvements, and other internal improvements.
-
 # Version 3.3.1.0
 ## Improvement
   * Version 3.3.0.2 removed the toggle to loupe view in the *Show Graduated Filters*, *Show Radial Filters*, and *Show Spot Removal* actions. This has been restored.
