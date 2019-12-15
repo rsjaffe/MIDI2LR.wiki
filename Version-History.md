@@ -1,3 +1,7 @@
+# Version 3.4.5.0
+## Bug fixes
+  * Crash on start for some users of MacOS.
+  * Crash on sending keystroke shortcut MacOS. Note that some users may still experience issues, work to address this is ongoing.
 # Version 3.4.3.0
 ## Bug fixes
   * Note off messages were incorrectly marked as invalid.
