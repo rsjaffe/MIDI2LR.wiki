@@ -1,3 +1,6 @@
+# Version 3.4.8.0
+## Bug fix
+  * Crash on sending keystroke shortcut MacOS. Final fix.
 # Version 3.4.5.0
 ## Bug fixes
   * Crash on start for some users of MacOS.
