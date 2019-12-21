@@ -68,11 +68,9 @@ On the BCR2000/BCF2000, the resolution represents how much the value changes for
 
 # Controllers that send relative values or have unusual ranges
 
-Before version 2.0, MIDI2LR only supported control surfaces that sent values between 0 and 127 for CC messages (0 and 16383 for NRPN controls). With version 2.0, the program now supports CC relative value messages, PITCH BEND messages, and controls (either PITCH BEND or CC) that have limited ranges.
-
 MIDI2LR assumes that any CC control sends absolute values and is full range and any PITCH BEND control sends full range, unless you configure the program otherwise. Setting limited ranges for controls is simple: just follow the configuration instructions below, adjusting the **minimum** and **maximum** values appropriately. Before customizing for relative value controls however, read the following so that you understand the type of relative value control you are working with.
 
-There are three types of relative value controls supported, *two's complement*, *sign and magnitude*, and *binary offset*. These differ in how they calculate relative values. Your control surface's documentation may identify the type you are dealing with. If not, slowly rotate the control to the right and to the left, watching the values displayed on the application just above the **Clear ALL rows** button. 
+There are three types of relative value controls supported, *two's complement*, *sign and magnitude*, and *binary offset*. These differ in how they calculate relative values. Your control surface's documentation may identify the type you are dealing with. If not, slowly rotate the control to the right and to the left, watching the values displayed on the application just above the **Rescan MIDI devices** button. 
 
 You will see a readout showing the channel, control type, control number and control value. For example, if you see **1: CC87 [1]**, that means channel 1, CC control, control number 87, value 1. *Two's complement* controls send numbers mostly near 1 and 127. *Sign and magnitude* controls send numbers near 1 and 65. *Binary offset* controls send numbers near 63 and 65. Use that to identify the type of control you have, and follow the configuration instructions below.
 
@@ -80,11 +78,11 @@ If you have NRPN relative value controls, *two's complement* controls send numbe
 
 ### Configuration instructions
 
-To configure the program for any given control, right-click on the LR Command button on the application for that control. This will pop up a dialog. For example, in the illustration below, if you wanted to customize the application for channel 1, CC 87, you'd right-click on the button labeled **Clarity**.
+To configure the program for any given control, right-click on the LR Command button on the application for that control. This will pop up a dialog. For example, in the illustration below, if you wanted to customize the application for channel 1, CC 43, you'd right-click on the button labeled **Basic Tone : Clarity**.
 
 ![](http://rsjaffe.github.io/MIDI2LR/images/app.png)
 
-A popup would appear over the application like the one below.
+A popup would appear over the application like the one below. In this case, I right-clicked on a button for Channel 1 CC 87.
 
 ![](http://rsjaffe.github.io/MIDI2LR/images/ccdialog.png)
 

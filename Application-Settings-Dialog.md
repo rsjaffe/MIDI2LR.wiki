@@ -1,4 +1,4 @@
-There are two options menus for MIDI2LR. One is for the Lightroom plugin component, which is explained at https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog. The other is for the application, explained on this page. To reach the application settings dialog, click on the **Settings** button, outlined in red in the picture below.
+There are two options menus for MIDI2LR. One is for the Lightroom plugin component, which is explained at https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog. The other is for the application, explained on this page. To reach the application settings dialog, click on the **Settings** button (located near the top right of the application window).
 
 ![Application main window](http://rsjaffe.github.io/MIDI2LR/images/app.png)
 
