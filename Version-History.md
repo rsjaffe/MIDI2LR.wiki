@@ -1,3 +1,6 @@
+# Version 3.4.9.1
+## Bug fix
+  * Some Mac users unable to send keystrokes.
 # Version 3.4.8.0
 ## Bug fix
   * Crash on sending keystroke shortcut MacOS. Final fix.
