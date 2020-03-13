@@ -1,3 +1,6 @@
+# Version 3.4.10.0
+## Bug fix
+  * A few Mac users were still unable to send keystrokes. This bug fix addresses those issues. However, MacOS has a bug, so if this fix does not work, do the following: open the Security & Privacy tab in System Preferences, and delete MIDI2LR from the accessibility section. Then, next time running MIDI2LR, re-allow shortcuts as described above in the last step of Installation Instructions.
 # Version 3.4.9.1
 ## Bug fix
   * Some Mac users unable to send keystrokes.
