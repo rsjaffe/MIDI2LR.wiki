@@ -94,7 +94,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Key 20 – Key 19 | Turning knob clockwise sends Key20 signals to Lightroom, counterclockwise Key19. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key20Key19`. |
 | Key 22 – Key 21 | Turning knob clockwise sends Key22 signals to Lightroom, counterclockwise Key21. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key22Key21`. |
 | Key 24 – Key 23 | Turning knob clockwise sends Key24 signals to Lightroom, counterclockwise Key23. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key24Key23`. |
-| Key 26 – Key 24 | Turning knob clockwise sends Key26 signals to Lightroom, counterclockwise Key25. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key26Key25`. |
+| Key 26 – Key 25 | Turning knob clockwise sends Key26 signals to Lightroom, counterclockwise Key25. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key26Key25`. |
 | Key 28 – Key 27 | Turning knob clockwise sends Key28 signals to Lightroom, counterclockwise Key27. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key28Key27`. |
 | Key 30 – Key 29 | Turning knob clockwise sends Key30 signals to Lightroom, counterclockwise Key29. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key30Key29`. |
 | Key 32 – Key 31 | Turning knob clockwise sends Key32 signals to Lightroom, counterclockwise Key31. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `Key32Key31`. |
@@ -210,7 +210,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Previous Photo |  *button* Abbreviation: `Prev`. |
 | Rotate left | Rotates all selected photos left. Supported in LR versions 7.4 and later. *button* Abbreviation: `RotateLeft`. |
 | Rotate right | Rotates all selected photos right. Supported in LR versions 7.4 and later. *button* Abbreviation: `RotateRight`. |
-| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up-to-date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: `FullRefresh`. |
+| Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up to date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: `FullRefresh`. |
 | Stop Server | Closes the MIDI2LR application. *button* Abbreviation: `CloseApp`. |
 
 [back to top](#top)
@@ -249,7 +249,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | More – Less Last Modified | Increments or decrements the last parameter that was adjusted by an encoder or fader. Turning knob clockwise sends Increment signals to Lightroom, counterclockwise Decrement. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ChangeLastDevelopParameter`. |
 | Increase Last Modified | Increments the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: `IncrementLastDevelopParameter`. |
 | Decrease Last Modified | Decrements the last parameter that was adjusted by an encoder or fader. *button* Abbreviation: `DecrementLastDevelopParameter`. |
-| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment (<kbd>🡒 Cursor Right</kbd>) key strokes to Lightroom, counterclockwise Decrement (<kbd>🡐 Cursor Left</kbd>). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ChangeCurrentSlider`. |
+| More – Less | Adjusts selected develop slider up or down. Turning knob clockwise sends Increment (<kbd>🡒 Cursor Right</kbd>) keystrokes to Lightroom, counterclockwise Decrement (<kbd>🡐 Cursor Left</kbd>). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ChangeCurrentSlider`. |
 | More | Sends the keystroke <kbd>🡒 Cursor Right</kbd> to Lightroom. Increases the selected develop slider. *button* Abbreviation: `SliderIncrease`. |
 | Less | Sends the keystroke <kbd>🡐 Cursor Left</kbd> to Lightroom. Decreases the selected develop slider. *button* Abbreviation: `SliderDecrease`. |
 | Redo – Undo | Turning knob clockwise sends Redo keystrokes (<kbd>⌃ Control</kbd>+<kbd>y</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>⇧ Shift</kbd>+<kbd>z</kbd> (OSX)) to Lightroom, counterclockwise Undo (<kbd>⌃ Control</kbd>+<kbd>z</kbd> (Windows) or <kbd>⌘ Command</kbd>+<kbd>z</kbd> (OSX)). Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `RedoUndo`. |
@@ -287,7 +287,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Shadows (Fill Light in PV 1 and PV 2) | Adjusts dark image areas. Drag to the left to darken shadows while minimizing clipping. Drag to the right to brighten shadows and recover shadow details.<br /><br />In PV 1 and PV 2, controls Fill Light, and lightens shadow to reveal more detail while maintaining blacks. Take care not to over apply the setting and reveal image noise. Abbreviation: `Shadows`. |
 | Whites (Brightness in PV 1 and PV 2) | Adjusts white clipping. Drag to the left to reduce clipping in highlights. Drag to the right to increase highlight clipping. Abbreviation: `Whites`. |
 | Blacks | Specifies which image values map to black. Moving the slider to the right increases the areas that become black, sometimes creating the impression of increased image contrast. The greatest effect is in the shadows, with much less change in the midtones and highlights. Abbreviation: `Blacks`. |
-| Texture (PV 3+)<strong>※</strong> | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later, Process Version 3+. Photos with Process Version 3 or 4 will be auto updated to current process version on changing Texture. Abbreviation: `Texture`. |
+| Texture (PV 3+) | Adjust the Texture slider negatively to smooth skin and retain fine pore details to ensure natural-looking skin. Increase the Texture amount to accentuate details such as bark or hair without affecting less detailed areas, like the out of focus areas in a photograph. For Lightroom version 8.3 and later, Process Version 3+. Photos with Process Version 3 or 4 will be auto updated to current process version on changing Texture. Abbreviation: `Texture`. |
 | Clarity | Adds depth to an image by increasing local contrast. When using this setting, it is best to zoom in to 100% or greater. Abbreviation: `Clarity`. |
 | Dehaze Amount (PV 3+) | Controls the amount of haze in a photograph. Drag to the right to remove haze; drag to the left to add haze. For PV 3+ only. Abbreviation: `Dehaze`. |
 | Vibrance | Adjusts the saturation so that clipping is minimized as colors approach full saturation, changing the saturation of all lower-saturated colors with less effect on the higher-saturated colors. Vibrance also prevents skin tones from becoming over saturated. Abbreviation: `Vibrance`. |
@@ -300,7 +300,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Shadows | Reset to default. *button* Abbreviation: `ResetShadows`. |
 | Reset Whites | Reset to default. *button* Abbreviation: `ResetWhites`. |
 | Reset Blacks | Reset to default. *button* Abbreviation: `ResetBlacks`. |
-| ResetTexture<strong>※</strong> | Reset to default. For Lightroom version 8.3 and later. *button* Abbreviation: `ResetTexture`. |
+| Reset Texture<strong>※</strong> | Reset to default. For Lightroom version 8.3 and later. *button* Abbreviation: `ResetTexture`. |
 | Reset Clarity | Reset to default. *button* Abbreviation: `ResetClarity`. |
 | Reset Dehaze Amount | Reset to default. *button* Abbreviation: `ResetDehaze`. |
 | Reset Vibrance | Reset to default. *button* Abbreviation: `ResetVibrance`. |
@@ -493,7 +493,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | <a id="17">Transform</a> |  |
 | ---- | ---- |
 | Show Transform | Open Transform Panel in Develop Module. *button* Abbreviation: `RevealPanelTransform`. |
-| Enable Transform<strong>※</strong> | Enable or disable all tranforms. *button* Abbreviation: `EnableTransform`. |
+| Enable Transform<strong>※</strong> | Enable or disable all transforms. *button* Abbreviation: `EnableTransform`. |
 | Perspective Correction Off | Upright mode off. *button* Abbreviation: `UprightOff`. |
 | Perspective Correction Auto | Balanced level, aspect ratio, and perspective corrections. *button* Abbreviation: `UprightAuto`. |
 | Perspective Correction Level | Perspective corrections are weighted toward horizontal details. *button* Abbreviation: `UprightLevel`. |
@@ -729,12 +729,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Shadows (PV 3+) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Shadows`. |
 | Local Adjustments Whites (PV 3+)<strong>※</strong> | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Whites2012`. |
 | Local Adjustments Blacks (PV 3+)<strong>※</strong> | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Blacks2012`. |
-| Local Adjustments Texture<strong>※</strong> | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. For Lightroom version 8.3 and later. Abbreviation: `local_Texture`. |
+| Local Adjustments Texture | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. For Lightroom version 8.3 and later. Abbreviation: `local_Texture`. |
 | Local Adjustments Clarity (PV 2 and PV 3+) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Clarity`. |
-| Local Adjustments Dehaze (PV 3+)<strong>※</strong> | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Dehaze`. |
+| Local Adjustments Dehaze (PV 3+) | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Dehaze`. |
+| Local Adjustments Hue (PV 5+) | Adjust Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. For Lightroom version 9.3 and later. Abbreviation: `local_Hue`. |
 | Local Adjustments Saturation (PV 2 and PV 3+) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Saturation`. |
 | Local Adjustments Sharpness (PV 2 and PV 3+) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Sharpness`. |
-| Local Adjustments Luminence Noise Reduction (PV 3+) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_LuminanceNoise`. |
+| Local Adjustments Luminance Noise Reduction (PV 3+) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_LuminanceNoise`. |
 | Local Adjustments Moire (PV 3+) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Moire`. |
 | Local Adjustments Defringe (PV 3+) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Defringe`. |
 | Local Adjustments Luminance (PV 2) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningLuminance`. |
@@ -759,12 +760,13 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Texture<strong>※</strong> | Reset to default. For Lightroom version 8.3 and later. *button* Abbreviation: `Resetlocal_Texture`. |
 | Reset Local Adjustments Clarity (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Clarity`. |
 | Reset Local Adjustments Dehaze (PV 3+)<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Dehaze`. |
+| Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
 | Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Saturation`. |
 | Reset Local Adjustments Sharpness (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Sharpness`. |
 | Reset Local Adjustments Luminence Noise Reduction (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_LuminanceNoise`. |
 | Reset Local Adjustments Moire (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Moire`. |
 | Reset Local Adjustments Defringe (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Defringe`. |
-| Reset Local Adjustments Luminanz (PV 2) | Reset to default. *button* Abbreviation: `Resetlocal_ToningLuminance`. |
+| Reset Local Adjustments Luminance (PV 2) | Reset to default. *button* Abbreviation: `Resetlocal_ToningLuminance`. |
 
 [back to top](#top)
 
@@ -821,14 +823,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | <a id="27">Secondary Display</a> |  |
 | ---- | ---- |
-| Secondary Display Loupe | Shows Loupe view on the secondary screen, or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwloupe`. |
-| Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen, or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwlive_loupe`. |
-| Secondary Display Locked Loupe | Shows Locked Loupe view on the secondary screen, or hides the secondary screen if Locked Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwlocked_loupe`. |
-| Secondary Display Grid | Shows Grid view on the secondary screen, or hides the secondary screen if Grid view was previously being shown. *button* Abbreviation: `ShoScndVwgrid`. |
-| Secondary Display Compare | Shows Compare view on the secondary screen, or hides the secondary screen if Compare view was previously being shown. *button* Abbreviation: `ShoScndVwcompare`. |
-| Secondary Display Survey | Shows Survey view on the secondary screen, or hides the secondary screen if Survey view was previously being shown. *button* Abbreviation: `ShoScndVwsurvey`. |
-| Secondary Display Slideshow | Shows Slideshow view on the secondary screen, or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: `ShoScndVwslideshow`. |
-| Secondary Display Show | Toggles the the secondary window on/off. *button* Abbreviation: `ToggleScreenTwo`. |
+| Secondary Display Loupe | Shows Loupe view on the secondary screen or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwloupe`. |
+| Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwlive_loupe`. |
+| Secondary Display Locked Loupe | Shows Locked Loupe view on the secondary screen or hides the secondary screen if Locked Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwlocked_loupe`. |
+| Secondary Display Grid | Shows Grid view on the secondary screen or hides the secondary screen if Grid view was previously being shown. *button* Abbreviation: `ShoScndVwgrid`. |
+| Secondary Display Compare | Shows Compare view on the secondary screen or hides the secondary screen if Compare view was previously being shown. *button* Abbreviation: `ShoScndVwcompare`. |
+| Secondary Display Survey | Shows Survey view on the secondary screen or hides the secondary screen if Survey view was previously being shown. *button* Abbreviation: `ShoScndVwsurvey`. |
+| Secondary Display Slideshow | Shows Slideshow view on the secondary screen or hides the secondary screen if Slideshow view was previously being shown. *button* Abbreviation: `ShoScndVwslideshow`. |
+| Secondary Display Show | Toggles the secondary window on/off. *button* Abbreviation: `ToggleScreenTwo`. |
 
 [back to top](#top)
 
