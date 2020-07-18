@@ -83,6 +83,8 @@ Be aware that the program also detects the shift keys used to put the character 
 
 Function keys are entered in the box as **f** plus the number of the function, such as **f3**. Special keys are entered in the box as follows (don't enter the text in parentheses; it just indicates what the resulting key is named in OS X):
 
+`apostrophe`
+`backslash`
 `backspace (OSX delete)`
 `cursor down`
 `cursor left`
