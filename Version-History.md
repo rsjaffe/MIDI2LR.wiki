@@ -1,7 +1,8 @@
-# Version 3.5.0.2
+# Version 3.5.0.3
 ## Bug fixes
   * Identification of Lightroom language in Windows machines now working (was broken by recent Lightroom update changes). Only affects users that were using one language setting for Windows and another language setting for Lightroom.
   * Error in Korean app translation configuration fixed.
+  * Version 3.5.0.2 does not notify user when a new version is available.
 ## Improvements
   * Now supports Thai and Russian languages. LIghtroom has increased language support to include those two, so MIDI2LR has as well.
   * Installer now translated into all supported languages.
