@@ -1,4 +1,27 @@
+# Version 4.0.0.0
+Lightroom 10 introduces a feature (Color Grading) that is incompatible with a previous feature (split toning). As a result, **MIDI2LR version 4 and later only supports version 10 and later of Lightroom Classic**. **Users of earlier versions of Lightroom Classic should use [MIDI2LR version 3.5.0.3](https://github.com/rsjaffe/MIDI2LR/releases/tag/v3.5.0.3)**. Additionally, Lightroom Classic 10 supports only MacOS versions 10.14+ and Windows version 10 (plus Windows Server 2016 or later), so MIDI2LR 4 drops support of previous versions of those operating systems.
+## New features
+  * Selective deactivation of MIDI controllers. Note that this is rarely needed. If you do need to deactivate a MIDI controller because you want MIDI2LR to ignore it, see [Disabling selected controllers](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#disabling-selected-controllers) for details.
+  * The app now has a button (bottom row, left side) that allows you to erase unassigned rows in the profile, making cleanup easier.
+  * Now supports color grading (Lightroom 10). See new actions for more. Details are on [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *color grading*.
+  * Color grading is now an available option when [assigning Profiles](https://github.com/rsjaffe/MIDI2LR/wiki/Profiles).
+  * Instead of starting with the first profile in alphabetical order, MIDI2LR will now start with the profile last in use from the previous time MIDI2LR was opened.
+## Improvements
+  * More translation improvements. If you can help with translations, click on https://poeditor.com/join/project?hash=v6U0MvufAn for more information.
+## New actions
+  * See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *color grading* for full listing of color grading commands.
+  * Camera calibration: custom camera profiles. See [Custom camera profiles](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#custom-camera-profiles) for more information.
+  * Camera calibration look amount. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *calibration* for information about the limitations of this particular control.
+  * Update process version to 1
+  * Update process version to 2
+  * Update process version to 3
+  * Update process version to 4
+## Bug fixes
+  * *Unassigned* now translated in menus.
+  * Send keystrokes now working in MacOS prerelease versions.
+  * *Hue* now included in local adjustment presets.
 # Version 3.5.0.3
+This version is the last one supporting Lightroom versions 9 and earlier.
 ## Bug fixes
   * Identification of Lightroom language in Windows machines now working (was broken by recent Lightroom update changes). Only affects users that were using one language setting for Windows and another language setting for Lightroom.
   * Error in Korean app translation configuration fixed.

@@ -1,6 +1,6 @@
-The MIDI2LR application uses profiles to map MIDI commands to LR commands. At the top of the application, the two buttons labeled *Load* and *Save* are how you manually load and save these mapping profiles. Near the bottom of the application, just above the *Remove selected row* button, is the name of the currently-loaded profile. Once you have a control mapping you like, save it to a profile file so that you can use it the next time you run MIDI2LR. Each different profile file can represent a different profile you would load for a specific purpose.
+The MIDI2LR application uses profiles to map MIDI commands to LR commands. At the top of the application, the two buttons labeled *Load* and *Save* are how you manually load and save these mapping profiles. Near the bottom of the application, just above the *Clear all rows* button, is the name of the currently-loaded profile. Once you have a control mapping you like, save it to a profile file so that you can use it the next time you run MIDI2LR. Each different profile file can represent a different profile you would load for a specific purpose.
 
-Note that when starting MIDI2LR, it loads the first one in alphabetical order in the directory, so be sure to make your default profile lowest in order (like _a.xml_).
+Starting with version 4, MIDI2LR loads the last profile used when it starts. Earlier versions load the first one in alphabetical order in the directory.
 
 <img src="http://rsjaffe.github.io/MIDI2LR/images/app.png" /> 
 
@@ -24,15 +24,16 @@ All profiles must be in the same directory. Ideally, this would be a directory t
 
 MIDI2LR understand the following situations in Lightroom, and you can assign a profile to one or more of these.
 
-| Change to Module | Change to Develop Tool | Change to Develop Panel |
+| Change to Module | Change to Develop *Tool* | Change to Develop *Panel* |
 | --------  | ----------------  | -----------------  |
 | Book      | Brush Adjustments | Basic Adjustments  |
 | Library   | Dust              | Color Adjustments  |
-| Map       | Graduated Filter  | Detail             |
-| Print     | Loupe             | Effects            |
-| Slideshow | Radial Filter     | Lens Corrections   |
-| Web       | Red-Eye           | Split Toning       |
+| Map       | Graduated Filter  | Color Grading      |
+| Print     | Loupe             | Detail             |
+| Slideshow | Radial Filter     | Effects            |
+| Web       | Red-Eye           | Lens Corrections   |
 |           |                   | Tone Curve         |
 
 You can also assign a profile to a button press by assigning it to Profiles 1 through 26 in the Options dialog then assigning that profile action to a button on your MIDI controller.
+![Profiles Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogProfiles.png)
 

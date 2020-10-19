@@ -3,6 +3,7 @@
 1. [General Setup](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#general-setup)
 1. [Controllers that send relative values or have unusual ranges](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges)
 1. [Problems with control surfaces that have "layers"](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#problems-with-control-surfaces-that-have-layers)
+1. [Disabling selected controllers](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#disabling-selected-controllers)
 
 The setup of the MIDI control surface is just as important as the setup of MIDI2LR. Because users have many different control surfaces, the advice here can't cover every situation. If you learn something new, **please** [post a message](https://groups.google.com/forum/#!forum/midi2lr) and describe what you've learnt, so that can be added to this wiki. Right now, we're just starting. Contributions of information for this wiki are welcome!
 
@@ -117,3 +118,27 @@ And it assumes that, when it sends an updated value to the MIDI control surface,
 #### How this becomes a problem
 
 Some MIDI control surfaces (e.g., X-Touch Mini) ignores updates to hidden controls. So, when you switch from A to B then B to A, the old settings for the A knobs are used, not the most recent values. This means that the knob is out of sync with MIDI2LR, and won't work until you turn it past the current photo's settings ("[pickup mode](https://github.com/rsjaffe/MIDI2LR/wiki/Application-Settings-Dialog)")--this is so that you won't have massive unexpected changes caused by the knob being out of sync. MIDI2LR tries to detect when a controller is out of sync with Lightroom, and will update the controller if it sees that.
+
+# Disabling selected controllers
+
+Some people have setups where they don't want MIDI2LR to respond to all their MIDI controllers. For example, a second MIDI controller may be dedicated to a non-Lightroom purpose. MIDI2LR (version 3.6 and above) has a way of selectively disabling controllers. This is an advanced option, and required editing a small text file.
+
+After MIDI2LR runs, it leaves a file *DisabledControllers.xml* in the MIDI2LR configuration directory. That directory is *%appdata%\\MIDI2LR* on Windows machines and *~/Library/Application Support/MIDI2LR* on MacOS machines. The file will look like this:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<table_data>
+  <heading>
+    <column width="200" label="device name" name="devicename" columnId="1"/>
+    <column width="200" label="system id" name="systemid" columnId="2"/>
+    <column width="50" label="input/output" name="inputoutput" columnId="3"/>
+    <column width="50" label="active" name="active" columnId="9"/>
+  </heading>
+  <data>
+    <item active="1" inputoutput="input" systemid="\\?\usb#vid_fc02&pid_0101&mi_00#8&e32fa1e&0&0000#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\global" devicename="USB MIDI Interface"/>
+    <item active="1" inputoutput="output" systemid="\\?\usb#vid_fc02&pid_0101&mi_00#8&e32fa1e&0&0000#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\global" devicename="USB MIDI Interface"/>
+  </data>
+</table_data>
+```
+Each controller will have a unique systemid, and, if different types of controllers, will have different names as well. Identify the controllers you want to disable, and change the *1* in **active=1** to *0*. Note that there are usually two entries per controller, one for input to MIDI2LR, and one for output from MIDI2LR. You normally want to inactivate both.
+
+If you make a mess of things, just delete the *DisabledControllers.xml* file, and MIDI2LR will construct a fresh one after it its next run.

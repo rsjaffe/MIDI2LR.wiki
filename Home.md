@@ -2,9 +2,9 @@
 [Prerequisites](#prerequisites) | [Support](#support) | [Installation](#installation) | [Instructions](#instructions) | [Updating from a Previous Version](#updating-from-a-previous-version) | [Faq/Known Issues](#faqknown-issues)
 
 # Prerequisites
-1. Lightroom 6+ or Lightroom CC Classic
+1. Lightroom 6+ or Lightroom CC Classic. **Versions 4 and above require Lightroom 10+ Classic**.
 2. Any compatible USB MIDI controller (e.g. Korg nanoKONTROL, behringer BCF2000). See https://goo.gl/Ev6S8R for a list of known compatible and incompatible controllers.
-3. Windows 7+ or MacOS 10.12+
+3. Windows 7+ or MacOS 10.12+. Versions 4 and above require Windows 10 or MacOS 10.14+.
 
 # Support
 Use the [MIDI2LR discussion forum](https://groups.google.com/forum/#!forum/midi2lr) for support. If MIDI2LR appears to be functioning incorrectly, include the contents of the *MIDI2LRinfo.txt* file and the log file (*MIDI2LR.log*) in your message. These files are found in %AppData%\MIDI2LR (for Windows users) or ~/Library/Logs/MIDI2LR (MacOS users).
@@ -19,7 +19,7 @@ Use the [MIDI2LR discussion forum](https://groups.google.com/forum/#!forum/midi2
 
 
 # Instructions
-The rest of this wiki has details about the various software features. [There are many instructional Youtube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). And [the MIDI2LR group is a great place for support](https://groups.google.com/forum/#!forum/midi2lr).
+The rest of this wiki has details about the various software features. [There are many instructional YouTube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). And [the MIDI2LR group is a great place for support](https://groups.google.com/forum/#!forum/midi2lr).
 
 # Updating From a Previous Version
 1. Exit Lightroom (it hangs on to the old plugin if it's still running).

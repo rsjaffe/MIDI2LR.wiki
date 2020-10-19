@@ -1,4 +1,4 @@
-﻿The **General options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ General options**. There are five main tabs: [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles), [**Library filter**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter), [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings), [**Series of commands**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands), and [**Local adjustment presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#local-adjustment-presets). Changes made in this dialog will be discarded if you press the **cancel** button.
+﻿The **General options** dialog is in Lightroom under **File ⇢ Plug-in Extras ⇢ MIDI2LR ⇢ General options**. There are six main tabs: [**Profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#profiles), [**Library filter**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter), [**Other settings**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#other-settings), [**Series of commands**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands), [**Local adjustment presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#local-adjustment-presets) and [**Custom camera profiles**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#custom-camera-profiles). Changes made in this dialog will be discarded if you press the **cancel** button.
 
 Note that [**develop presets**](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Develop-Presets-Dialog) have been moved to their own, separate, dialog. This saves time opening dialogs and reduces overall dialog box size, which was an issue with small screens.
 
@@ -129,6 +129,13 @@ Note that only commands that are for buttons are supported. Look for *button* on
 
 ![Local adjustment presets dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogLocalPreset.png)
 
-In this dialog you can assign local adjustment presets to be applied with one button press. in the app, these are localted under the Local Adjustments tab of the command assignment dialog, as *Local Adjustments Preset* 1 through 16.
+In this dialog you can assign local adjustment presets to be applied with one button press. in the app, these are located under the Local adjustments presets tab of the command assignment dialog, as *Local adjustments presets* 1 through 16.
 
-In the slot number you want to use for this preset, select the preest from the dropdown list. After saving your assignments by pressing *OK* in the options dialog, go to the app and assign the corresponding *Local Adjustments Preset* to a button. For example, if you use slot 1 in the dialog, assign *Local adjustment presets 1* to a button.
+In the slot number you want to use for this preset, select the preset from the dropdown list. After saving your assignments by pressing *OK* in the options dialog, go to the app and assign the corresponding *Local adjustments presets* to a button. For example, if you use slot 1 in the dialog, assign *Local adjustment presets 1* to a button.
+## Custom camera profiles
+
+![Custom camera profiles dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogCamProf.png)
+
+In this dialog you can assign custom camera profiles to be applied with one button press. In the app, these are located under the Calibration tab of the command assignment dialog, as *Custom camera profile* 1 through 20.
+
+In the slot number you want to use for this profile, type in the name of the desired profile. Make sure the spelling and capitalization are correct. After saving your assignments by pressing *OK* in the options dialog, go to the app and assign the corresponding *Custom camera profile* to a button. For example, if you use slot 1 in the dialog, assign *Custom camera profile 1* to a button.
