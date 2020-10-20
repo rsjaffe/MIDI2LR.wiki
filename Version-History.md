@@ -1,4 +1,4 @@
-# Version 4.0.0.0
+# Version 4.0.1.0
 Lightroom 10 introduces a feature (Color Grading) that is incompatible with a previous feature (split toning). As a result, **MIDI2LR version 4 and later only supports version 10 and later of Lightroom Classic**. **Users of earlier versions of Lightroom Classic should use [MIDI2LR version 3.5.0.3](https://github.com/rsjaffe/MIDI2LR/releases/tag/v3.5.0.3)**. Additionally, Lightroom Classic 10 supports only MacOS versions 10.14+ and Windows version 10 (plus Windows Server 2016 or later), so MIDI2LR 4 drops support of previous versions of those operating systems.
 ## New features
   * Selective deactivation of MIDI controllers. Note that this is rarely needed. If you do need to deactivate a MIDI controller because you want MIDI2LR to ignore it, see [Disabling selected controllers](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#disabling-selected-controllers) for details.
@@ -20,7 +20,10 @@ Lightroom 10 introduces a feature (Color Grading) that is incompatible with a pr
   * *Unassigned* now translated in menus.
   * Send keystrokes now working in MacOS prerelease versions.
   * *Hue* now included in local adjustment presets.
+  * Versions 3.5.0.3 and 4.0.0.0 have errors in the update notification code causing crashes.
 # Version 3.5.0.3
+**Note** 3.5.0.3 crashes when a new version of MIDI2LR is available. This will be fixed in a future 3.5 release and is also fixed in the 4.0.1.0 release. In the meantime, use 3.5.0.2. New version notifications have been suspended for a while.
+
 This version is the last one supporting Lightroom versions 9 and earlier.
 ## Bug fixes
   * Identification of Lightroom language in Windows machines now working (was broken by recent Lightroom update changes). Only affects users that were using one language setting for Windows and another language setting for Lightroom.
