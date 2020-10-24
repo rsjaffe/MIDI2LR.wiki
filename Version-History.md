@@ -1,3 +1,6 @@
+4.0.3.0
+## Bug fix
+  * Some chinese, japanese, korean or thai language users were seeing incorrect symbols instead of letters in the interface. This update embeds fonts so that font substitutions are now more reliable. Those who were not having this issue need not update from 4.0.2.1.
 # Version 4.0.2.1
 Lightroom 10 introduces a feature (Color Grading) that is incompatible with a previous feature (split toning). As a result, **MIDI2LR version 4 and later only supports version 10 and later of Lightroom Classic**. **Users of earlier versions of Lightroom Classic should use [MIDI2LR version 3.5.0.3](https://github.com/rsjaffe/MIDI2LR/releases/tag/v3.5.0.3)**. Additionally, Lightroom Classic 10 supports only MacOS versions 10.14+ and Windows version 10 (plus Windows Server 2016 or later), so MIDI2LR 4 drops support of previous versions of those operating systems.
 ## New features
