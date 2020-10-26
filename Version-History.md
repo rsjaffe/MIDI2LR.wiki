@@ -1,4 +1,4 @@
-4.0.3.0
+# Version 4.0.3.0
 ## Bug fix
   * Some chinese, japanese, korean or thai language users were seeing incorrect symbols instead of letters in the interface. This update embeds fonts so that font substitutions are now more reliable. Those who were not having this issue need not update from 4.0.2.1.
 # Version 4.0.2.1
