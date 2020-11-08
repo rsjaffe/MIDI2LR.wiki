@@ -1,3 +1,9 @@
+# Version 4.0.4.0
+## Bug fixes
+  * Commands for increasing and decreasing the selected develop slider (`More` `Less` and `More – Less`) were sending the wrong keystrokes to Lightroom and were moving to the next or previous photo instead of increasing or decreasing the selected develop slider. Also, the shortcut key to use varies in different languages. This update uses the correct key for each user's selected language.
+  * Some russian language menus had some text cut off.
+## Improvements
+  * Font loading improved, and regular text has thinner lines (changed from Medium weight to Regular weight). Appearance of bold text in European and Thai languages improved.
 # Version 4.0.3.0
 ## Bug fix
   * Some chinese, japanese, korean or thai language users were seeing incorrect symbols instead of letters in the interface. This update embeds fonts so that font substitutions are now more reliable. Those who were not having this issue need not update from 4.0.2.1.
