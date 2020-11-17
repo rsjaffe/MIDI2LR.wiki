@@ -1,3 +1,11 @@
+# Version 4.1.0.0
+## New features
+  * macOS app now has both a native Apple silicon version for best performance on Apple silicon-based Mac computers and a native Intel-based app for Intel-based computers.
+## Bug fixes
+  * Lightroom changed how it indicates which language is in use, which caused problems with missing chinese characters for some chinese language users.
+## Improvements
+  * Action series now checks for empty sets of actions, to avoid confusing error messages when the user hasn't specified an action series.
+  * Profile amount now has smoother and more responsive performance.
 # Version 4.0.4.0
 ## Bug fixes
   * Commands for increasing and decreasing the selected develop slider (`More` `Less` and `More – Less`) were sending the wrong keystrokes to Lightroom and were moving to the next or previous photo instead of increasing or decreasing the selected develop slider. Also, the shortcut key to use varies in different languages. This update uses the correct key for each user's selected language.
