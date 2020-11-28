@@ -1,3 +1,6 @@
+# Version 4.1.1.0
+## Bug fix
+  * Applying a custom camera profile no longer works, as Lightroom has changed its internal format and has not documented how to use it. Applying a custom camera profile removed until it is documented by Adobe (or can be reverse-engineered).
 # Version 4.1.0.0
 ## New features
   * macOS app now has both a native Apple silicon version for best performance on Apple silicon-based Mac computers and a native Intel-based app for Intel-based computers.
