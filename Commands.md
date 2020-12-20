@@ -389,7 +389,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Saturation Adjustment Blue | Reset to default. *button* Abbreviation: `ResetSaturationAdjustmentBlue`. |
 | Reset Saturation Adjustment Purple | Reset to default. *button* Abbreviation: `ResetSaturationAdjustmentPurple`. |
 | Reset Saturation Adjustment Magenta | Reset to default. *button* Abbreviation: `ResetSaturationAdjustmentMagenta`. |
-| Reset Saturation — Change all | Reset to default. *button* Abbreviation: `ResetAllSaturationAdjustment`. |
+| Reset Saturation Adjustments | Reset to default. *button* Abbreviation: `ResetAllSaturationAdjustment`. |
 | Reset Hue Adjustment Red | Reset to default. *button* Abbreviation: `ResetHueAdjustmentRed`. |
 | Reset Hue Adjustment Orange | Reset to default. *button* Abbreviation: `ResetHueAdjustmentOrange`. |
 | Reset Hue Adjustment Yellow | Reset to default. *button* Abbreviation: `ResetHueAdjustmentYellow`. |
@@ -398,6 +398,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Hue Adjustment Blue | Reset to default. *button* Abbreviation: `ResetHueAdjustmentBlue`. |
 | Reset Hue Adjustment Purple | Reset to default. *button* Abbreviation: `ResetHueAdjustmentPurple`. |
 | Reset Hue Adjustment Magenta | Reset to default. *button* Abbreviation: `ResetHueAdjustmentMagenta`. |
+| Reset Hue Adjustments | Reset to default. *button* Abbreviation: `ResetAllHueAdjustment`. |
 | Reset Luminance Adjustment Red | Reset to default. *button* Abbreviation: `ResetLuminanceAdjustmentRed`. |
 | Reset Luminance Adjustment Orange | Reset to default. *button* Abbreviation: `ResetLuminanceAdjustmentOrange`. |
 | Reset Luminance Adjustment Yellow | Reset to default. *button* Abbreviation: `ResetLuminanceAdjustmentYellow`. |
@@ -406,6 +407,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Luminance Adjustment Blue | Reset to default. *button* Abbreviation: `ResetLuminanceAdjustmentBlue`. |
 | Reset Luminance Adjustment Purple | Reset to default. *button* Abbreviation: `ResetLuminanceAdjustmentPurple`. |
 | Reset Luminance Adjustment Magenta | Reset to default. *button* Abbreviation: `ResetLuminanceAdjustmentMagenta`. |
+| Reset Luminance Adjustments | Reset to default. *button* Abbreviation: `ResetAllLuminanceAdjustment`. |
 | Reset Gray Mixer Red | Reset to default. *button* Abbreviation: `ResetGrayMixerRed`. |
 | Reset Gray Mixer Orange | Reset to default. *button* Abbreviation: `ResetGrayMixerOrange`. |
 | Reset Gray Mixer Yellow | Reset to default. *button* Abbreviation: `ResetGrayMixerYellow`. |
@@ -414,6 +416,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Gray Mixer Blue | Reset to default. *button* Abbreviation: `ResetGrayMixerBlue`. |
 | Reset Gray Mixer Purple | Reset to default. *button* Abbreviation: `ResetGrayMixerPurple`. |
 | Reset Gray Mixer Magenta | Reset to default. *button* Abbreviation: `ResetGrayMixerMagenta`. |
+| Reset Gray Mixer | Reset to default. *button* Abbreviation: `ResetAllGrayMixer`. |
 
 [back to top](#top)
 
@@ -423,16 +426,16 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Color grading enable/disable | Enable or disable color grading. *button* Abbreviation: `EnableColorGrading`. |
 | Color Blending | Color grading blending changes the transition between each range: highlight, midtone, shadow. More blending gives a broader transition. The legacy Split Toning panel used a blending value of 100. Abbreviation: `ColorGradeBlending`. |
 | Color Grading Balance | Set the Balance slider to balance the effect between the Highlight and Shadow sliders. Positive values moves more of the image into the highlight slider range; negative values moves more of the image into the shadows slider range. Midtones are shifted as well. Abbreviation: `SplitToningBalance`. |
-| Global Hue | Adjust color grading global hue. Abbreviation: `ColorGradeGlobalHue`. |
+| Global Hue | Adjust color grading global hue. Users with [controllers that send relative values](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) can rotate continuously around the color wheel without ever having to reverse the control movement. Abbreviation: `ColorGradeGlobalHue`. |
 | Global Luminance | Adjust color grading global luminance. Abbreviation: `ColorGradeGlobalLum`. |
 | Global Saturation | Adjust color grading global saturation. Abbreviation: `ColorGradeGlobalSat`. |
-| Highlight Hue | Adjust color grading highlight hue. Abbreviation: `SplitToningHighlightHue`. |
+| Highlight Hue | Adjust color grading highlight hue. Users with [controllers that send relative values](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) can rotate continuously around the color wheel without ever having to reverse the control movement. Abbreviation: `SplitToningHighlightHue`. |
 | Highlight Luminance | Adjust color grading highlight luminance. Abbreviation: `ColorGradeHighlightLum`. |
 | Highlight Saturation | Adjust color grading highlight saturation. Abbreviation: `SplitToningHighlightSaturation`. |
-| Midtone Hue | Adjust color grading midtone hue. Abbreviation: `ColorGradeMidtoneHue`. |
+| Midtone Hue | Adjust color grading midtone hue. Users with [controllers that send relative values](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) can rotate continuously around the color wheel without ever having to reverse the control movement. Abbreviation: `ColorGradeMidtoneHue`. |
 | Midtone Luminance | Adjust color grading midtone luminance. Abbreviation: `ColorGradeMidtoneLum`. |
 | Midtone Saturation | Adjust color grading midtone saturation. Abbreviation: `ColorGradeMidtoneSat`. |
-| Shadow Hue | Adjust color grading shadow hue. Abbreviation: `SplitToningShadowHue`. |
+| Shadow Hue | Adjust color grading shadow hue. Users with [controllers that send relative values](https://github.com/rsjaffe/MIDI2LR/wiki/MIDI-Controller-Setup#controllers-that-send-relative-values-or-have-unusual-ranges) can rotate continuously around the color wheel without ever having to reverse the control movement. Abbreviation: `SplitToningShadowHue`. |
 | Shadow Luminance | Adjust color grading shadow luminance. Abbreviation: `ColorGradeShadowLum`. |
 | Shadow Saturation | Adjust color grading shadow saturation. Abbreviation: `SplitToningShadowSaturation`. |
 | Copy channel settings | Copy settings from currently displayed channel. *button* Abbreviation: `ColorGradeCopy`. |
@@ -716,7 +719,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `SpotRemoval`. |
 | Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `AdjustmentBrush`. |
 | Show Mask Overlay | Sends the keystroke <kbd>o</kbd> to Lightroom. Show or hide the mask overlay. *button* Abbreviation: `ShowMaskOverlay`. |
-| Local Adjustments Correction mask overlay show or hide | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Abbreviation: `ToggleOverlay`. |
+| Local Adjustments Show/hide Correction mask overlay | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Abbreviation: `ToggleOverlay`. |
 | Overlay Color | Sends the keystroke <kbd>⇧ Shift</kbd>+<kbd>o</kbd> to Lightroom. Change Mask Overlay Color. *button* Abbreviation: `CycleMaskOverlayColor`. |
 | Radial filter enable/disable | Enable or disable radial filter. *button* Abbreviation: `EnableCircularGradientBasedCorrections`. |
 | Graduated filter enable/disable | Enable or disable graduated filter. *button* Abbreviation: `EnableGradientBasedCorrections`. |
@@ -812,6 +815,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Crop - Bottom - Left<strong>※</strong> | Adjust crop from bottom left corner, preserving the current crop ratio. Abbreviation: `CropBottomLeft`. |
 | Crop - Bottom - Right<strong>※</strong> | Adjust crop from bottom right corner, preserving the current crop ratio. Abbreviation: `CropBottomRight`. |
 | Crop - All<strong>※</strong> | Adjust crop at all corners proportionately, preserving the current crop ratio. Abbreviation: `CropAll`. |
+| Crop - move vertically<strong>※</strong> | Move crop rectangle up or down, preserving the current crop ratio. Abbreviation: `CropMoveVertical`. |
+| Crop - move horizontally<strong>※</strong> | Move crop rectangle right or left, preserving the current crop ratio. Abbreviation: `CropMoveHorizontal`. |
 | Reset Crop | Reset the crop angle and frame for the current photo. *button* Abbreviation: `ResetCrop`. |
 | Reset Straighten Angle | Reset crop angle. *button* Abbreviation: `ResetstraightenAngle`. |
 | Show Crop | Select Crop Overlay mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `CropOverlay`. |

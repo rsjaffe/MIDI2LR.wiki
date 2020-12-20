@@ -1,3 +1,10 @@
+# Version 4.2.0.0
+## New features
+  * *Reset all* function now available for hue, luminance and black/white mix in the Color Adjustments panel.
+## Improvements
+  * Color grading hue wheels: Users with controllers that send relative values can rotate continuously around the color wheel without reversing control movement. For example, rotating past 360 degrees will continue on rather than stopping.
+  * Better floating point performance on Apple silicon computers.
+  * Improved translations.
 # Version 4.1.1.0
 ## Bug fix
   * Applying a custom camera profile no longer works, as Lightroom has changed its internal format and has not documented how to use it. Applying a custom camera profile removed until it is documented by Adobe (or can be reverse-engineered).
