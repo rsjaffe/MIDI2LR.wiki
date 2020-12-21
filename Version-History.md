@@ -1,4 +1,4 @@
-# Version 4.2.0.0
+# Version 4.2.1.0
 ## New features
   * *Reset all* function now available for hue, luminance and black/white mix in the Color Adjustments panel.
 ## Improvements
