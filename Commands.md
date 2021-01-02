@@ -140,6 +140,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Library filter 10 | Library filter 10. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_10`. |
 | Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_11`. |
 | Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_12`. |
+| Filters off | Library filters off. *button* Abbreviation: `FilterNone`. |
 
 [back to top](#top)
 
@@ -158,11 +159,11 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Cycle to next screen mode | Changes to the next screen mode. *button* Abbreviation: `NextScreenMode`. |
 | Loupe view activate/inactivate | Toggle loupe view while in Library. *button* Abbreviation: `ToggleLoupe`. |
 | Enable/Disable Zoom |  *button* Abbreviation: `ToggleZoomOffOn`. |
-| Zoom In Some Zoom Out Some | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ZoomInOut`. |
-| Zoom Out Some Zoom In Some | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ZoomOutIn`. |
+| Zoom In Less Zoom Out Less | Turning knob clockwise zooms in, counterclockwise zooms out. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ZoomInOut`. |
+| Zoom Out Less Zoom In Less | Turning knob clockwise zooms out, counterclockwise zooms in. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ZoomOutIn`. |
 | Zoom In |  *button* Abbreviation: `ZoomInLargeStep`. |
-| Zoom In Some |  *button* Abbreviation: `ZoomInSmallStep`. |
-| Zoom Out Some |  *button* Abbreviation: `ZoomOutSmallStep`. |
+| Zoom In Less |  *button* Abbreviation: `ZoomInSmallStep`. |
+| Zoom Out Less |  *button* Abbreviation: `ZoomOutSmallStep`. |
 | Zoom Out |  *button* Abbreviation: `ZoomOutLargeStep`. |
 | Zoom to 100%<strong>※</strong> |  *button* Abbreviation: `ZoomTo100`. |
 
@@ -187,6 +188,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Set Pick Flag |  *button* Abbreviation: `Pick`. |
 | Set Rejected Flag |  *button* Abbreviation: `Reject`. |
+| Toggle Flag |  *button* Abbreviation: `ToggleFlag`. |
 | Unflagged |  *button* Abbreviation: `RemoveFlag`. |
 | Label Blue Enable/Disable |  *button* Abbreviation: `ToggleBlue`. |
 | Label Green Enable/Disable |  *button* Abbreviation: `ToggleGreen`. |
@@ -499,11 +501,11 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Toggle Profile Corrections | Enable or disable lens profile correction. *button* Abbreviation: `LensProfileEnable`. |
 | Remove Chromatic Aberration | Toggle Remove Chromatic Aberration. *button* Abbreviation: `AutoLateralCA`. |
 | Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviation: `LensProfileDistortionScale`. |
-| Lens Profile Chromatic Aberration Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: `LensProfileChromaticAberrationScale`. |
+| chromatic Aberration — Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: `LensProfileChromaticAberrationScale`. |
 | Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviation: `LensProfileVignettingScale`. |
 | Constrain to Warp | Enable or disable Constrain Crop. *button* Abbreviation: `CropConstrainToWarp`. |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviation: `ResetLensProfileDistortionScale`. |
-| Reset Lens Profile Chromatic Aberration Scale | Reset to default. *button* Abbreviation: `ResetLensProfileChromaticAberrationScale`. |
+| Reset chromatic Aberration — Scale | Reset to default. *button* Abbreviation: `ResetLensProfileChromaticAberrationScale`. |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: `ResetLensProfileVignettingScale`. |
 | Defringe Purple Amount | You can adjust the affected purple or green hue range using the Purple Hue and the Green Hue sliders. Drag either end-point control to expand or decrease the range of affected colors. Drag between the end point controls to move the hue range. The minimum space between end points is ten units. Abbreviation: `DefringePurpleAmount`. |
 | Defringe Purple Hue - Low | See ‘Defringe Purple Amount’ description for details. Abbreviation: `DefringePurpleHueLo`. |
@@ -708,6 +710,22 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Keyword 14 | Apply keyword 14 to all selected photos. *button* Abbreviation: `Keyword14`. |
 | Keyword 15 | Apply keyword 15 to all selected photos. *button* Abbreviation: `Keyword15`. |
 | Keyword 16 | Apply keyword 16 to all selected photos. *button* Abbreviation: `Keyword16`. |
+| Toggle Keyword 1 | Toggle keyword 1 in each of the selected photos. *button* Abbreviation: `Keyword1Toggle`. |
+| Toggle Keyword 2 | Toggle keyword 2 in each of the selected photos. *button* Abbreviation: `Keyword2Toggle`. |
+| Toggle Keyword 3 | Toggle keyword 3 in each of the selected photos. *button* Abbreviation: `Keyword3Toggle`. |
+| Toggle Keyword 4 | Toggle keyword 4 in each of the selected photos. *button* Abbreviation: `Keyword4Toggle`. |
+| Toggle Keyword 5 | Toggle keyword 5 in each of the selected photos. *button* Abbreviation: `Keyword5Toggle`. |
+| Toggle Keyword 6 | Toggle keyword 6 in each of the selected photos. *button* Abbreviation: `Keyword6Toggle`. |
+| Toggle Keyword 7 | Toggle keyword 7 in each of the selected photos. *button* Abbreviation: `Keyword7Toggle`. |
+| Toggle Keyword 8 | Toggle keyword 8 in each of the selected photos. *button* Abbreviation: `Keyword8Toggle`. |
+| Toggle Keyword 9 | Toggle keyword 9 in each of the selected photos. *button* Abbreviation: `Keyword9Toggle`. |
+| Toggle Keyword 10 | Toggle keyword 10 in each of the selected photos. *button* Abbreviation: `Keyword10Toggle`. |
+| Toggle Keyword 11 | Toggle keyword 11 in each of the selected photos. *button* Abbreviation: `Keyword11Toggle`. |
+| Toggle Keyword 12 | Toggle keyword 12 in each of the selected photos. *button* Abbreviation: `Keyword12Toggle`. |
+| Toggle Keyword 13 | Toggle keyword 13 in each of the selected photos. *button* Abbreviation: `Keyword13Toggle`. |
+| Toggle Keyword 14 | Toggle keyword 14 in each of the selected photos. *button* Abbreviation: `Keyword14Toggle`. |
+| Toggle Keyword 15 | Toggle keyword 15 in each of the selected photos. *button* Abbreviation: `Keyword15Toggle`. |
+| Toggle Keyword 16 | Toggle keyword 16 in each of the selected photos. *button* Abbreviation: `Keyword16Toggle`. |
 
 [back to top](#top)
 

@@ -1,3 +1,11 @@
+# Version 4.3.0.0
+## New features
+  * In flags group, new command *Toggle flag*.
+  * In keywords group, new set of commands to toggle keyword on selected photos.
+  * In library filters group, new command *Filters off*.
+## Bug fixes
+  * Error in Reset Color Adjustments *Reset Saturation Adjustments* fixed.
+  * Potential crash on closing when using MacOS M1 silicon.
 # Version 4.2.1.0
 ## New features
   * *Reset all* function now available for hue, luminance and black/white mix in the Color Adjustments panel.
