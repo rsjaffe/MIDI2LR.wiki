@@ -1,3 +1,7 @@
+# Version 4.3.1.11
+## Bug fixes
+  * When opening Lightroom on fast computers, a quick transition from the Library to Develop module could throw a Lightroom error.
+  * On shutdown, MIDI2LR could crash, particularly on ARM64 MacOS computers. This did not affect functionality. This release should fix most of these crashes.
 # Version 4.3.0.0
 ## New features
   * In flags group, new command *Toggle flag*.
