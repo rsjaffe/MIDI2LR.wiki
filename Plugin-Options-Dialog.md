@@ -123,8 +123,7 @@ In this dialog, you can set up a series of commands to execute with one button p
 
 To set this up, first identify the command abbreviations you want to use. These are documented in the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page. Then, in the dialog, in the slot number you want to use for this set, type in the list of commands, each separated by a space or comma. Extra spaces are ignored, so format this as you wish. Then, in the app, assign the same number to a button. For example, if you use slot 1 in the dialog, assign *Series of commands 1* to a button.
 
-Note that only commands that are for buttons are supported. Look for *button* on the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page.
-
+Note that only commands that are for buttons are supported. Look for *button* on the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page. One additional command is available: **Pause**. Use this command to insert a brief pause between other commands if needed in order to allow Lightroom time to respond to the previous command. Multiple pauses can be used for a longer delay. Each pause is 0.02 seconds.
 ## Local adjustment presets
 
 ![Local adjustment presets dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogLocalPreset.png)
