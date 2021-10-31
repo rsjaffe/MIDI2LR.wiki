@@ -6,7 +6,7 @@
   * **Keywords**: can now assign 64 different keywords to commands (up from 16).
   * **Local presets**: can now assign 50 different local presets to commands (up from 16).
 ## Bug fixes
-  * **MacOS Russion and Thai keyboard users** can now use a-z (Latin alphabet) letters in keyboard shortcuts.
+  * **MacOS Russian and Thai keyboard users** can now use a-z (Latin alphabet) letters in keyboard shortcuts.
 # Version 4.3.1.11
 ## Bug fixes
   * When opening Lightroom on fast computers, a quick transition from the Library to Develop module could throw a Lightroom error.
