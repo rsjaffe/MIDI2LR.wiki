@@ -128,6 +128,6 @@ Note that only commands that are for buttons are supported. Look for *button* on
 
 ![Local adjustment presets dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogLocalPreset.png)
 
-In this dialog you can assign local adjustment presets to be applied with one button press. in the app, these are located under the Local adjustments presets tab of the command assignment dialog, as *Local adjustments presets* 1 through 16.
+In this dialog you can assign local adjustment presets to be applied with one button press. in the app, these are located under the Local adjustments presets tab of the command assignment dialog, as *Local adjustments presets* 1 through 50.
 
 In the slot number you want to use for this preset, select the preset from the dropdown list. After saving your assignments by pressing *OK* in the options dialog, go to the app and assign the corresponding *Local adjustments presets* to a button. For example, if you use slot 1 in the dialog, assign *Local adjustment presets 1* to a button.

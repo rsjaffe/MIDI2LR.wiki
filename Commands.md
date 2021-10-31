@@ -29,13 +29,15 @@ The tables below list all commands currently available in MIDI2LR for all submen
 - [Calibration](#19)
 - [Develop Presets](#20)
 - [Keywords](#21)
-- [Local Adjustments](#22)
-- [Reset Local Adjustments](#23)
-- [Local adjustments presets](#24)
-- [Crop](#25)
-- [Select Tools, Modules and Panels](#26)
-- [Secondary Display](#27)
-- [Profiles](#28)
+- [Toggle Keyword](#22)
+- [Masking](#23)
+- [Local Adjustments](#24)
+- [Reset Local Adjustments](#25)
+- [Local adjustments presets](#26)
+- [Crop](#27)
+- [Select Tools, Modules and Panels](#28)
+- [Secondary Display](#29)
+- [Profiles](#30)
 
 
 [back to top](#top)
@@ -710,6 +712,59 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Keyword 14 | Apply keyword 14 to all selected photos. *button* Abbreviation: `Keyword14`. |
 | Keyword 15 | Apply keyword 15 to all selected photos. *button* Abbreviation: `Keyword15`. |
 | Keyword 16 | Apply keyword 16 to all selected photos. *button* Abbreviation: `Keyword16`. |
+| Keyword 17 | Apply keyword 17 to all selected photos. *button* Abbreviation: `Keyword17`. |
+| Keyword 18 | Apply keyword 18 to all selected photos. *button* Abbreviation: `Keyword18`. |
+| Keyword 19 | Apply keyword 19 to all selected photos. *button* Abbreviation: `Keyword19`. |
+| Keyword 20 | Apply keyword 20 to all selected photos. *button* Abbreviation: `Keyword20`. |
+| Keyword 21 | Apply keyword 21 to all selected photos. *button* Abbreviation: `Keyword21`. |
+| Keyword 22 | Apply keyword 22 to all selected photos. *button* Abbreviation: `Keyword22`. |
+| Keyword 23 | Apply keyword 23 to all selected photos. *button* Abbreviation: `Keyword23`. |
+| Keyword 24 | Apply keyword 24 to all selected photos. *button* Abbreviation: `Keyword24`. |
+| Keyword 25 | Apply keyword 25 to all selected photos. *button* Abbreviation: `Keyword25`. |
+| Keyword 26 | Apply keyword 26 to all selected photos. *button* Abbreviation: `Keyword26`. |
+| Keyword 27 | Apply keyword 27 to all selected photos. *button* Abbreviation: `Keyword27`. |
+| Keyword 28 | Apply keyword 28 to all selected photos. *button* Abbreviation: `Keyword28`. |
+| Keyword 29 | Apply keyword 29 to all selected photos. *button* Abbreviation: `Keyword29`. |
+| Keyword 30 | Apply keyword 30 to all selected photos. *button* Abbreviation: `Keyword30`. |
+| Keyword 31 | Apply keyword 31 to all selected photos. *button* Abbreviation: `Keyword31`. |
+| Keyword 32 | Apply keyword 32 to all selected photos. *button* Abbreviation: `Keyword32`. |
+| Keyword 33 | Apply keyword 33 to all selected photos. *button* Abbreviation: `Keyword33`. |
+| Keyword 34 | Apply keyword 34 to all selected photos. *button* Abbreviation: `Keyword34`. |
+| Keyword 35 | Apply keyword 35 to all selected photos. *button* Abbreviation: `Keyword35`. |
+| Keyword 36 | Apply keyword 36 to all selected photos. *button* Abbreviation: `Keyword36`. |
+| Keyword 37 | Apply keyword 37 to all selected photos. *button* Abbreviation: `Keyword37`. |
+| Keyword 38 | Apply keyword 38 to all selected photos. *button* Abbreviation: `Keyword38`. |
+| Keyword 39 | Apply keyword 39 to all selected photos. *button* Abbreviation: `Keyword39`. |
+| Keyword 40 | Apply keyword 40 to all selected photos. *button* Abbreviation: `Keyword40`. |
+| Keyword 41 | Apply keyword 41 to all selected photos. *button* Abbreviation: `Keyword41`. |
+| Keyword 42 | Apply keyword 42 to all selected photos. *button* Abbreviation: `Keyword42`. |
+| Keyword 43 | Apply keyword 43 to all selected photos. *button* Abbreviation: `Keyword43`. |
+| Keyword 44 | Apply keyword 44 to all selected photos. *button* Abbreviation: `Keyword44`. |
+| Keyword 45 | Apply keyword 45 to all selected photos. *button* Abbreviation: `Keyword45`. |
+| Keyword 46 | Apply keyword 46 to all selected photos. *button* Abbreviation: `Keyword46`. |
+| Keyword 47 | Apply keyword 47 to all selected photos. *button* Abbreviation: `Keyword47`. |
+| Keyword 48 | Apply keyword 48 to all selected photos. *button* Abbreviation: `Keyword48`. |
+| Keyword 49 | Apply keyword 49 to all selected photos. *button* Abbreviation: `Keyword49`. |
+| Keyword 50 | Apply keyword 50 to all selected photos. *button* Abbreviation: `Keyword50`. |
+| Keyword 51 | Apply keyword 51 to all selected photos. *button* Abbreviation: `Keyword51`. |
+| Keyword 52 | Apply keyword 52 to all selected photos. *button* Abbreviation: `Keyword52`. |
+| Keyword 53 | Apply keyword 53 to all selected photos. *button* Abbreviation: `Keyword53`. |
+| Keyword 54 | Apply keyword 54 to all selected photos. *button* Abbreviation: `Keyword54`. |
+| Keyword 55 | Apply keyword 55 to all selected photos. *button* Abbreviation: `Keyword55`. |
+| Keyword 56 | Apply keyword 56 to all selected photos. *button* Abbreviation: `Keyword56`. |
+| Keyword 57 | Apply keyword 57 to all selected photos. *button* Abbreviation: `Keyword57`. |
+| Keyword 58 | Apply keyword 58 to all selected photos. *button* Abbreviation: `Keyword58`. |
+| Keyword 59 | Apply keyword 59 to all selected photos. *button* Abbreviation: `Keyword59`. |
+| Keyword 60 | Apply keyword 60 to all selected photos. *button* Abbreviation: `Keyword60`. |
+| Keyword 61 | Apply keyword 61 to all selected photos. *button* Abbreviation: `Keyword61`. |
+| Keyword 62 | Apply keyword 62 to all selected photos. *button* Abbreviation: `Keyword62`. |
+| Keyword 63 | Apply keyword 63 to all selected photos. *button* Abbreviation: `Keyword63`. |
+| Keyword 64 | Apply keyword 64 to all selected photos. *button* Abbreviation: `Keyword64`. |
+
+[back to top](#top)
+
+| <a id="22">Toggle Keyword</a> |  |
+| ---- | ---- |
 | Toggle Keyword 1 | Toggle keyword 1 in each of the selected photos. *button* Abbreviation: `Keyword1Toggle`. |
 | Toggle Keyword 2 | Toggle keyword 2 in each of the selected photos. *button* Abbreviation: `Keyword2Toggle`. |
 | Toggle Keyword 3 | Toggle keyword 3 in each of the selected photos. *button* Abbreviation: `Keyword3Toggle`. |
@@ -726,22 +781,112 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Toggle Keyword 14 | Toggle keyword 14 in each of the selected photos. *button* Abbreviation: `Keyword14Toggle`. |
 | Toggle Keyword 15 | Toggle keyword 15 in each of the selected photos. *button* Abbreviation: `Keyword15Toggle`. |
 | Toggle Keyword 16 | Toggle keyword 16 in each of the selected photos. *button* Abbreviation: `Keyword16Toggle`. |
+| Toggle Keyword 17 | Toggle keyword 17 in each of the selected photos. *button* Abbreviation: `Keyword17Toggle`. |
+| Toggle Keyword 18 | Toggle keyword 18 in each of the selected photos. *button* Abbreviation: `Keyword18Toggle`. |
+| Toggle Keyword 19 | Toggle keyword 19 in each of the selected photos. *button* Abbreviation: `Keyword19Toggle`. |
+| Toggle Keyword 20 | Toggle keyword 20 in each of the selected photos. *button* Abbreviation: `Keyword20Toggle`. |
+| Toggle Keyword 21 | Toggle keyword 21 in each of the selected photos. *button* Abbreviation: `Keyword21Toggle`. |
+| Toggle Keyword 22 | Toggle keyword 22 in each of the selected photos. *button* Abbreviation: `Keyword22Toggle`. |
+| Toggle Keyword 23 | Toggle keyword 23 in each of the selected photos. *button* Abbreviation: `Keyword23Toggle`. |
+| Toggle Keyword 24 | Toggle keyword 24 in each of the selected photos. *button* Abbreviation: `Keyword24Toggle`. |
+| Toggle Keyword 25 | Toggle keyword 25 in each of the selected photos. *button* Abbreviation: `Keyword25Toggle`. |
+| Toggle Keyword 26 | Toggle keyword 26 in each of the selected photos. *button* Abbreviation: `Keyword26Toggle`. |
+| Toggle Keyword 27 | Toggle keyword 27 in each of the selected photos. *button* Abbreviation: `Keyword27Toggle`. |
+| Toggle Keyword 28 | Toggle keyword 28 in each of the selected photos. *button* Abbreviation: `Keyword28Toggle`. |
+| Toggle Keyword 29 | Toggle keyword 29 in each of the selected photos. *button* Abbreviation: `Keyword29Toggle`. |
+| Toggle Keyword 30 | Toggle keyword 30 in each of the selected photos. *button* Abbreviation: `Keyword30Toggle`. |
+| Toggle Keyword 31 | Toggle keyword 31 in each of the selected photos. *button* Abbreviation: `Keyword31Toggle`. |
+| Toggle Keyword 32 | Toggle keyword 32 in each of the selected photos. *button* Abbreviation: `Keyword32Toggle`. |
+| Toggle Keyword 33 | Toggle keyword 33 in each of the selected photos. *button* Abbreviation: `Keyword33Toggle`. |
+| Toggle Keyword 34 | Toggle keyword 34 in each of the selected photos. *button* Abbreviation: `Keyword34Toggle`. |
+| Toggle Keyword 35 | Toggle keyword 35 in each of the selected photos. *button* Abbreviation: `Keyword35Toggle`. |
+| Toggle Keyword 36 | Toggle keyword 36 in each of the selected photos. *button* Abbreviation: `Keyword36Toggle`. |
+| Toggle Keyword 37 | Toggle keyword 37 in each of the selected photos. *button* Abbreviation: `Keyword37Toggle`. |
+| Toggle Keyword 38 | Toggle keyword 38 in each of the selected photos. *button* Abbreviation: `Keyword38Toggle`. |
+| Toggle Keyword 39 | Toggle keyword 39 in each of the selected photos. *button* Abbreviation: `Keyword39Toggle`. |
+| Toggle Keyword 40 | Toggle keyword 40 in each of the selected photos. *button* Abbreviation: `Keyword40Toggle`. |
+| Toggle Keyword 41 | Toggle keyword 41 in each of the selected photos. *button* Abbreviation: `Keyword41Toggle`. |
+| Toggle Keyword 42 | Toggle keyword 42 in each of the selected photos. *button* Abbreviation: `Keyword42Toggle`. |
+| Toggle Keyword 43 | Toggle keyword 43 in each of the selected photos. *button* Abbreviation: `Keyword43Toggle`. |
+| Toggle Keyword 44 | Toggle keyword 44 in each of the selected photos. *button* Abbreviation: `Keyword44Toggle`. |
+| Toggle Keyword 45 | Toggle keyword 45 in each of the selected photos. *button* Abbreviation: `Keyword45Toggle`. |
+| Toggle Keyword 46 | Toggle keyword 46 in each of the selected photos. *button* Abbreviation: `Keyword46Toggle`. |
+| Toggle Keyword 47 | Toggle keyword 47 in each of the selected photos. *button* Abbreviation: `Keyword47Toggle`. |
+| Toggle Keyword 48 | Toggle keyword 48 in each of the selected photos. *button* Abbreviation: `Keyword48Toggle`. |
+| Toggle Keyword 49 | Toggle keyword 49 in each of the selected photos. *button* Abbreviation: `Keyword49Toggle`. |
+| Toggle Keyword 50 | Toggle keyword 50 in each of the selected photos. *button* Abbreviation: `Keyword50Toggle`. |
+| Toggle Keyword 51 | Toggle keyword 51 in each of the selected photos. *button* Abbreviation: `Keyword51Toggle`. |
+| Toggle Keyword 52 | Toggle keyword 52 in each of the selected photos. *button* Abbreviation: `Keyword52Toggle`. |
+| Toggle Keyword 53 | Toggle keyword 53 in each of the selected photos. *button* Abbreviation: `Keyword53Toggle`. |
+| Toggle Keyword 54 | Toggle keyword 54 in each of the selected photos. *button* Abbreviation: `Keyword54Toggle`. |
+| Toggle Keyword 55 | Toggle keyword 55 in each of the selected photos. *button* Abbreviation: `Keyword55Toggle`. |
+| Toggle Keyword 56 | Toggle keyword 56 in each of the selected photos. *button* Abbreviation: `Keyword56Toggle`. |
+| Toggle Keyword 57 | Toggle keyword 57 in each of the selected photos. *button* Abbreviation: `Keyword57Toggle`. |
+| Toggle Keyword 58 | Toggle keyword 58 in each of the selected photos. *button* Abbreviation: `Keyword58Toggle`. |
+| Toggle Keyword 59 | Toggle keyword 59 in each of the selected photos. *button* Abbreviation: `Keyword59Toggle`. |
+| Toggle Keyword 60 | Toggle keyword 60 in each of the selected photos. *button* Abbreviation: `Keyword60Toggle`. |
+| Toggle Keyword 61 | Toggle keyword 61 in each of the selected photos. *button* Abbreviation: `Keyword61Toggle`. |
+| Toggle Keyword 62 | Toggle keyword 62 in each of the selected photos. *button* Abbreviation: `Keyword62Toggle`. |
+| Toggle Keyword 63 | Toggle keyword 63 in each of the selected photos. *button* Abbreviation: `Keyword63Toggle`. |
+| Toggle Keyword 64 | Toggle keyword 64 in each of the selected photos. *button* Abbreviation: `Keyword64Toggle`. |
 
 [back to top](#top)
 
-| <a id="22">Local Adjustments</a> |  |
+| <a id="23">Masking</a> |  |
 | ---- | ---- |
-| Show Graduated Filters | Select Graduated Filter mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `GraduatedFilter`. |
-| Show Radial Filters | Select Radial Filter View mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `RadialFilter`. |
+| Show Masking | Select Mask mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `Mask`. |
+| Toggle Mask | Enable or disable mask-based corrections. *button* Abbreviation: `MaskEnable`. |
+| Delete all masks |  *button* Abbreviation: `MaskReset`. |
+| Previous mask group | Select previous mask group. *button* Abbreviation: `MaskPrevious`. |
+| Next mask group | Select next mask group. *button* Abbreviation: `MaskNext`. |
+| Previous mask tool | Select next mask tool within a mask group. *button* Abbreviation: `MaskPreviousTool`. |
+| Next mask tool | Select previous mask tool within a mask group. *button* Abbreviation: `MaskNextTool`. |
+| Delete mask group | Delete the selected mask group. *button* Abbreviation: `MaskDelete`. |
+| Delete mask tool | Delete the selected individual mask tool within the current group. *button* Abbreviation: `MaskDeleteTool`. |
+| Toggle invert for selected tool |  *button* Abbreviation: `MaskInvertTool`. |
+| Toggle visibility of the mask group | Show/hide the effect of selected mask group. *button* Abbreviation: `MaskHide`. |
+| Toggle mask tool visibility | Show/hide the effect of selected individual mask tool within the current group. *button* Abbreviation: `MaskHideTool`. |
+| New brush |  *button* Abbreviation: `MaskNewBrush`. |
+| New gradient |  *button* Abbreviation: `MaskNewGrad`. |
+| New radial gradient |  *button* Abbreviation: `MaskNewRad`. |
+| New color range |  *button* Abbreviation: `MaskNewColor`. |
+| New luminance range |  *button* Abbreviation: `MaskNewLum`. |
+| New depth range |  *button* Abbreviation: `MaskNewDepth`. |
+| New subject |  *button* Abbreviation: `MaskNewSubject`. |
+| New sky |  *button* Abbreviation: `MaskNewSky`. |
+| Add brush to the mask |  *button* Abbreviation: `MaskAddBrush`. |
+| Add gradient to the mask |  *button* Abbreviation: `MaskAddGrad`. |
+| Add radial gradient to the mask |  *button* Abbreviation: `MaskAddRad`. |
+| Add color range to the mask |  *button* Abbreviation: `MaskAddColor`. |
+| Add luminance range to the mask |  *button* Abbreviation: `MaskAddLum`. |
+| Add depth range to the mask |  *button* Abbreviation: `MaskAddDepth`. |
+| Add subject to the mask |  *button* Abbreviation: `MaskAddSubject`. |
+| Add sky to the mask |  *button* Abbreviation: `MaskAddSky`. |
+| Subtract from mask... brush |  *button* Abbreviation: `MaskSubBrush`. |
+| Subtract from mask... gradient |  *button* Abbreviation: `MaskSubGrad`. |
+| Subtract from mask... radial gradient |  *button* Abbreviation: `MaskSubRad`. |
+| Subtract from mask... color range |  *button* Abbreviation: `MaskSubColor`. |
+| Subtract from mask... luminance range |  *button* Abbreviation: `MaskSubLum`. |
+| Subtract from mask... depth range |  *button* Abbreviation: `MaskSubDepth`. |
+| Subtract from mask... subject |  *button* Abbreviation: `MaskSubSubject`. |
+| Subtract from mask... sky |  *button* Abbreviation: `MaskSubSky`. |
+| Intersect with mask... brush |  *button* Abbreviation: `MaskIntBrush`. |
+| Intersect with mask... gradient |  *button* Abbreviation: `MaskIntGrad`. |
+| Intersect with mask... radial gradient |  *button* Abbreviation: `MaskIntRad`. |
+| Intersect with mask... color range |  *button* Abbreviation: `MaskIntColor`. |
+| Intersect with mask... luminance range |  *button* Abbreviation: `MaskIntLum`. |
+| Intersect with mask... depth range |  *button* Abbreviation: `MaskIntDepth`. |
+| Intersect with mask... subject |  *button* Abbreviation: `MaskIntSubject`. |
+| Intersect with mask... sky |  *button* Abbreviation: `MaskIntSky`. |
+
+[back to top](#top)
+
+| <a id="24">Local Adjustments</a> |  |
+| ---- | ---- |
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `RedEye`. |
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `SpotRemoval`. |
-| Show Brush Adjustments | Select Adjustment Brush mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `AdjustmentBrush`. |
-| Show Mask Overlay | Sends the keystroke <kbd>o</kbd> to Lightroom. Show or hide the mask overlay. *button* Abbreviation: `ShowMaskOverlay`. |
-| Local Adjustments Show/hide Correction mask overlay | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Abbreviation: `ToggleOverlay`. |
+| Toggle Mask Overlay | Toggles the localized adjustments mask overlay. Use only when any of the local adjustments filter is active. Abbreviation: `ToggleOverlay`. |
 | Overlay Color | Sends the keystroke <kbd>⇧ Shift</kbd>+<kbd>o</kbd> to Lightroom. Change Mask Overlay Color. *button* Abbreviation: `CycleMaskOverlayColor`. |
-| Radial filter enable/disable | Enable or disable radial filter. *button* Abbreviation: `EnableCircularGradientBasedCorrections`. |
-| Graduated filter enable/disable | Enable or disable graduated filter. *button* Abbreviation: `EnableGradientBasedCorrections`. |
-| Brush adjustments enable/disable | Enable or disable brush adjustments. *button* Abbreviation: `EnablePaintBasedCorrections`. |
 | Red-Eye enable/disable | Enable or disable red eye correction. *button* Abbreviation: `EnableRedEye`. |
 | Spot removal enable/disable | Enable or disable spot removal. *button* Abbreviation: `EnableRetouch`. |
 | Brush — Size | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Change adjustment brush size. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ChangeBrushSize`. |
@@ -771,11 +916,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="23">Reset Local Adjustments</a> |  |
+| <a id="25">Reset Local Adjustments</a> |  |
 | ---- | ---- |
-| Reset Radial Filters | Delete radial filter. *button* Abbreviation: `ResetCircGrad`. |
-| Reset Graduated Filters | Delete graduated filter. *button* Abbreviation: `ResetGradient`. |
-| Reset Brush Corrections | Delete brush adjustments. *button* Abbreviation: `ResetBrushing`. |
 | Reset Red-Eye | Delete red eye correction. *button* Abbreviation: `ResetRedeye`. |
 | Reset Spot Removal | Delete spot removal. *button* Abbreviation: `ResetSpotRem`. |
 | Reset Local Adjustments Temp. (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Temperature`. |
@@ -792,14 +934,14 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
 | Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Saturation`. |
 | Reset Local Adjustments Sharpness (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Sharpness`. |
-| Reset Local Adjustments Luminence Noise Reduction (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_LuminanceNoise`. |
+| Reset Local Adjustments Luminance Noise Reduction (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_LuminanceNoise`. |
 | Reset Local Adjustments Moire (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Moire`. |
 | Reset Local Adjustments Defringe (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Defringe`. |
 | Reset Local Adjustments Luminance (PV 2) | Reset to default. *button* Abbreviation: `Resetlocal_ToningLuminance`. |
 
 [back to top](#top)
 
-| <a id="24">Local adjustments presets</a> |  |
+| <a id="26">Local adjustments presets</a> |  |
 | ---- | ---- |
 | Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: `LocalPreset1`. |
 | Local adjustments presets 2 | Use preset 2 for localized adjustments. *button* Abbreviation: `LocalPreset2`. |
@@ -817,10 +959,44 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local adjustments presets 14 | Use preset 14 for localized adjustments. *button* Abbreviation: `LocalPreset14`. |
 | Local adjustments presets 15 | Use preset 15 for localized adjustments. *button* Abbreviation: `LocalPreset15`. |
 | Local adjustments presets 16 | Use preset 16 for localized adjustments. *button* Abbreviation: `LocalPreset16`. |
+| Local adjustments presets 17 | Use preset 17 for localized adjustments. *button* Abbreviation: `LocalPreset17`. |
+| Local adjustments presets 18 | Use preset 18 for localized adjustments. *button* Abbreviation: `LocalPreset18`. |
+| Local adjustments presets 19 | Use preset 19 for localized adjustments. *button* Abbreviation: `LocalPreset19`. |
+| Local adjustments presets 20 | Use preset 20 for localized adjustments. *button* Abbreviation: `LocalPreset20`. |
+| Local adjustments presets 21 | Use preset 21 for localized adjustments. *button* Abbreviation: `LocalPreset21`. |
+| Local adjustments presets 22 | Use preset 22 for localized adjustments. *button* Abbreviation: `LocalPreset22`. |
+| Local adjustments presets 23 | Use preset 23 for localized adjustments. *button* Abbreviation: `LocalPreset23`. |
+| Local adjustments presets 24 | Use preset 24 for localized adjustments. *button* Abbreviation: `LocalPreset24`. |
+| Local adjustments presets 25 | Use preset 25 for localized adjustments. *button* Abbreviation: `LocalPreset25`. |
+| Local adjustments presets 26 | Use preset 26 for localized adjustments. *button* Abbreviation: `LocalPreset26`. |
+| Local adjustments presets 27 | Use preset 27 for localized adjustments. *button* Abbreviation: `LocalPreset27`. |
+| Local adjustments presets 28 | Use preset 28 for localized adjustments. *button* Abbreviation: `LocalPreset28`. |
+| Local adjustments presets 29 | Use preset 29 for localized adjustments. *button* Abbreviation: `LocalPreset29`. |
+| Local adjustments presets 30 | Use preset 30 for localized adjustments. *button* Abbreviation: `LocalPreset30`. |
+| Local adjustments presets 31 | Use preset 31 for localized adjustments. *button* Abbreviation: `LocalPreset31`. |
+| Local adjustments presets 32 | Use preset 32 for localized adjustments. *button* Abbreviation: `LocalPreset32`. |
+| Local adjustments presets 33 | Use preset 33 for localized adjustments. *button* Abbreviation: `LocalPreset33`. |
+| Local adjustments presets 34 | Use preset 34 for localized adjustments. *button* Abbreviation: `LocalPreset34`. |
+| Local adjustments presets 35 | Use preset 35 for localized adjustments. *button* Abbreviation: `LocalPreset35`. |
+| Local adjustments presets 36 | Use preset 36 for localized adjustments. *button* Abbreviation: `LocalPreset36`. |
+| Local adjustments presets 37 | Use preset 37 for localized adjustments. *button* Abbreviation: `LocalPreset37`. |
+| Local adjustments presets 38 | Use preset 38 for localized adjustments. *button* Abbreviation: `LocalPreset38`. |
+| Local adjustments presets 39 | Use preset 39 for localized adjustments. *button* Abbreviation: `LocalPreset39`. |
+| Local adjustments presets 40 | Use preset 40 for localized adjustments. *button* Abbreviation: `LocalPreset40`. |
+| Local adjustments presets 41 | Use preset 41 for localized adjustments. *button* Abbreviation: `LocalPreset41`. |
+| Local adjustments presets 42 | Use preset 42 for localized adjustments. *button* Abbreviation: `LocalPreset42`. |
+| Local adjustments presets 43 | Use preset 43 for localized adjustments. *button* Abbreviation: `LocalPreset43`. |
+| Local adjustments presets 44 | Use preset 44 for localized adjustments. *button* Abbreviation: `LocalPreset44`. |
+| Local adjustments presets 45 | Use preset 45 for localized adjustments. *button* Abbreviation: `LocalPreset45`. |
+| Local adjustments presets 46 | Use preset 46 for localized adjustments. *button* Abbreviation: `LocalPreset46`. |
+| Local adjustments presets 47 | Use preset 47 for localized adjustments. *button* Abbreviation: `LocalPreset47`. |
+| Local adjustments presets 48 | Use preset 48 for localized adjustments. *button* Abbreviation: `LocalPreset48`. |
+| Local adjustments presets 49 | Use preset 49 for localized adjustments. *button* Abbreviation: `LocalPreset49`. |
+| Local adjustments presets 50 | Use preset 50 for localized adjustments. *button* Abbreviation: `LocalPreset50`. |
 
 [back to top](#top)
 
-| <a id="25">Crop</a> |  |
+| <a id="27">Crop</a> |  |
 | ---- | ---- |
 | Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: `straightenAngle`. |
 | Crop Angle<strong>※</strong> | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. Abbreviation: `CropAngle`. |
@@ -841,7 +1017,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="26">Select Tools, Modules and Panels</a> |  |
+| <a id="28">Select Tools, Modules and Panels</a> |  |
 | ---- | ---- |
 | Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviation: `Loupe`. |
 | Show Map | Switch to Map module. *button* Abbreviation: `SwToMmap`. |
@@ -852,7 +1028,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="27">Secondary Display</a> |  |
+| <a id="29">Secondary Display</a> |  |
 | ---- | ---- |
 | Secondary Display Loupe | Shows Loupe view on the secondary screen or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwloupe`. |
 | Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwlive_loupe`. |
@@ -865,7 +1041,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="28">Profiles</a> |  |
+| <a id="30">Profiles</a> |  |
 | ---- | ---- |
 | Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: `profile1`. |
 | Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: `profile2`. |

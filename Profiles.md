@@ -26,13 +26,15 @@ MIDI2LR understand the following situations in Lightroom, and you can assign a p
 
 | Change to Module | Change to Develop *Tool* | Change to Develop *Panel* |
 | --------  | ----------------  | -----------------  |
-| Book      | Brush Adjustments | Basic Adjustments  |
-| Library   | Dust              | Color Adjustments  |
-| Map       | Graduated Filter  | Color Grading      |
-| Print     | Loupe             | Detail             |
-| Slideshow | Radial Filter     | Effects            |
-| Web       | Red-Eye           | Lens Corrections   |
-|           |                   | Tone Curve         |
+| Library   | Loupe             | Basic Adjustments  |
+| Develop   | Crop              | Tone Curve         |
+| Map       | Spot Removal      | Color Adjustments  |
+| Book      | Red-Eye Correction| Color Grading      |
+| Slideshow | Masking           | Details            |
+| Print     |                   | Lens Corrections   |
+| Web       |                   | Transform          |
+|           |                   | Effects            |
+|           |                   | Camera Calibration |
 
 You can also assign a profile to a button press by assigning it to Profiles 1 through 26 in the Options dialog then assigning that profile action to a button on your MIDI controller.
 ![Profiles Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogProfiles.png)
