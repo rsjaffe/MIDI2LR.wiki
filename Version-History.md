@@ -7,6 +7,7 @@
   * **Local presets**: can now assign 50 different local presets to commands (up from 16).
 ## Bug fixes
   * **MacOS Russian and Thai keyboard users** can now use a-z (Latin alphabet) letters in keyboard shortcuts.
+  * **Local presets** stopped functioning after upgrading to Lightroom version 11.
 ## Removed commands
   * The following are no longer available as they are no longer relevant with the new masking features in Lightroom 11:
     * GraduatedFilter, RadialFilter, AdjustmentBrush, ShowMaskOverlay, EnableCircularGradientBasedCorrections, EnableGradientBasedCorrections, EnablePaintBasedCorrections, ResetCircGrad, ResetGradient, ResetBrushing
