@@ -1,4 +1,5 @@
-# Version 5.0.0.1
+# Version 5.0.0.2
+Build 2 fixes a potential macOS Monterey installer issue in build 1 of version 5. Users who successfully installed version 5.0.0.1 do not need to update.
 ## New features
   * Masking commands for Lightroom Classic Version 11. **Note: Versions 5 and later do not work properly with Lightroom Classic Versions 10 or earlier, as the changes Adobe made are not compatible with earlier versions.** Details are on [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Masking*.
   * **Profiles**: removal of *Brush Adjustments*, *Graduated Filter* and *Radial Filter* profiles, as those tools no longer exist as separate items in Lightroom Version 11. *Masking* profile added.
@@ -6,7 +7,7 @@
   * **Keywords**: can now assign 64 different keywords to commands (up from 16).
   * **Local presets**: can now assign 50 different local presets to commands (up from 16).
 ## Bug fixes
-  * **MacOS Russian and Thai keyboard users** can now use a-z (Latin alphabet) letters in keyboard shortcuts.
+  * **macOS Russian and Thai keyboard users** can now use a-z (Latin alphabet) letters in keyboard shortcuts.
   * **Local presets** stopped functioning after upgrading to Lightroom version 11, fixed in this release.
 ## Removed commands
   * The following are no longer available as they are no longer relevant with the new masking features in Lightroom 11:
