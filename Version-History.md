@@ -7,6 +7,10 @@
   * **Local presets**: can now assign 50 different local presets to commands (up from 16).
 ## Bug fixes
   * **MacOS Russian and Thai keyboard users** can now use a-z (Latin alphabet) letters in keyboard shortcuts.
+## Removed commands
+  * The following are no longer available as they are no longer relevant with the new masking features in Lightroom 11:
+    * GraduatedFilter, RadialFilter, AdjustmentBrush, ShowMaskOverlay, EnableCircularGradientBasedCorrections, EnableGradientBasedCorrections, EnablePaintBasedCorrections, ResetCircGrad, ResetGradient, ResetBrushing
+  * See the commands in *Masking* at the [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) for their replacements.
 # Version 4.3.1.11
 ## Bug fixes
   * When opening Lightroom on fast computers, a quick transition from the Library to Develop module could throw a Lightroom error.
