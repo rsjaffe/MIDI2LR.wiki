@@ -19,7 +19,7 @@ Use the [MIDI2LR discussion forum](https://github.com/rsjaffe/MIDI2LR/discussion
 
 
 # Instructions
-The rest of this wiki has details about the various software features. [There are many instructional YouTube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). And [the MIDI2LR group is a great place for support](https://groups.google.com/forum/#!forum/midi2lr).
+The rest of this wiki has details about the various software features. [There are many instructional YouTube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). And [the MIDI2LR group is a great place for support](https://github.com/rsjaffe/MIDI2LR/discussions).
 
 # Updating From a Previous Version
 1. Exit Lightroom (it hangs on to the old plugin if it's still running).
