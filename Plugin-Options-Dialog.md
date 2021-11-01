@@ -32,7 +32,7 @@ Just like with presets, clicking on a *Selected filter* box will clear that filt
 
 ![Other Dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogOther.png)
 
-The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), [reveal adjusted controls](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#reveal-adjusted-controls) checkbox, [tracking delay](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay) control, and [shortcut key assignments](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts). Note that the *Stop Server* option in the screenshot has been removed in version 2.1.0.0.
+The **Other settings** tab, surprisingly enough, accesses other settings. Currently, there are settings for limits, a checkbox for [show status and activity](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#show-status-and-activity), [reveal adjusted controls](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#reveal-adjusted-controls) checkbox, [tracking delay](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay) control, and [shortcut key assignments](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#keyboard-shortcuts).
 
 ### Limits
 
