@@ -11,7 +11,7 @@
 
 Under Lightroom’s **Help → Plug-in Extras** menu, MIDI2LR has several options:
 * **Online help**: opens the [MIDI2LR wiki](https://github.com/rsjaffe/MIDI2LR/wiki) in your browser.
-* **Support**: opens the [MIDI2LR discussion group](https://github.com/rsjaffe/MIDI2LR/releases) in your browser.
+* **Support**: opens the [MIDI2LR discussion group](https://github.com/rsjaffe/MIDI2LR/discussions) in your browser.
 * **View latest release**: opens the [latest MIDI2LR downloads page](https://github.com/rsjaffe/MIDI2LR/releases) in your browser.
 * **Donate to support project development**: opens a [PayPal page to send money to support development](https://www.paypal.me/MIDI2LR) in your browser.
 * **About**: shows a brief introductory message.
