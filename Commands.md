@@ -222,6 +222,42 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | <a id="8">Quick develop</a> |  |
 | ---- | ---- |
+| Quick develop Increase exposure 1 stop | Using the Library’s quick develop mode, adjusts Exposure by 1 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevExpLarge`. |
+| Quick develop Decrease exposure 1 stop | Using the Library’s quick develop mode, adjusts Exposure by -1 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevExpLargeDec`. |
+| Quick develop Increase exposure 1/3 stop | Using the Library’s quick develop mode, adjusts Exposure by 0.33 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevExpSmall`. |
+| Quick develop Decrease exposure 1/3 stop | Using the Library’s quick develop mode, adjusts Exposure by -0.33 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevExpSmallDec`. |
+| Quick develop Increase contrast 20 | Using the Library’s quick develop mode, adjusts Contrast by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevContrastLarge`. |
+| Quick develop Decrease contrast -20 | Using the Library’s quick develop mode, adjusts Contrast by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevContrastLargeDec`. |
+| Quick develop Increase contrast 5 | Using the Library’s quick develop mode, adjusts Contrast by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevContrastSmall`. |
+| Quick develop Decrease contrast -5 | Using the Library’s quick develop mode, adjusts Contrast by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevContrastSmallDec`. |
+| Quick develop Increase highlights 20 | Using the Library’s quick develop mode, adjusts Highlights by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevHighlightsLarge`. |
+| Quick develop Decrease highlights -20 | Using the Library’s quick develop mode, adjusts Highlights by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevHighlightsLargeDec`. |
+| Quick develop Increase highlights 5 | Using the Library’s quick develop mode, adjusts Highlights by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevHighlightsSmall`. |
+| Quick develop Decrease highlights -5 | Using the Library’s quick develop mode, adjusts Highlights by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevHighlightsSmallDec`. |
+| Quick develop Decrease shadows 20 | Using the Library’s quick develop mode, adjusts Shadows by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevShadowsLarge`. |
+| Quick develop Increase shadows -20 | Using the Library’s quick develop mode, adjusts Shadows by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevShadowsLargeDec`. |
+| Quick develop Decrease shadows 5 | Using the Library’s quick develop mode, adjusts Shadows by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevShadowsSmall`. |
+| Quick develop Increase shadows -5 | Using the Library’s quick develop mode, adjusts Shadows by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevShadowsSmallDec`. |
+| Quick develop Increase white clipping 20 | Using the Library’s quick develop mode, adjusts Whites by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWhitesLarge`. |
+| Quick develop Decrease white clipping -20 | Using the Library’s quick develop mode, adjusts Whites by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWhitesLargeDec`. |
+| Quick develop Increase white clipping 5 | Using the Library’s quick develop mode, adjusts Whites by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWhitesSmall`. |
+| Quick develop Decrease white clipping -5 | Using the Library’s quick develop mode, adjusts Whites by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWhitesSmallDec`. |
+| Quick develop Decrease black clipping 20 | Using the Library’s quick develop mode, adjusts Blacks by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevBlacksLarge`. |
+| Quick develop Increase black clipping -20 | Using the Library’s quick develop mode, adjusts Blacks by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevBlacksLargeDec`. |
+| Quick develop Decrease black clipping 5 | Using the Library’s quick develop mode, adjusts Blacks by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevBlacksSmall`. |
+| Quick develop Increase black clipping -5 | Using the Library’s quick develop mode, adjusts Blacks by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevBlacksSmallDec`. |
+| Quick develop Increase clarity 20 | Using the Library’s quick develop mode, adjusts Clarity by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevClarityLarge`. |
+| Quick develop Decrease clarity -20 | Using the Library’s quick develop mode, adjusts Clarity by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevClarityLargeDec`. |
+| Quick develop Increase clarity 5 | Using the Library’s quick develop mode, adjusts Clarity by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevClaritySmall`. |
+| Quick develop Decrease clarity -5 | Using the Library’s quick develop mode, adjusts Clarity by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevClaritySmallDec`. |
+| Quick develop Increase vibrance 20 | Using the Library’s quick develop mode, adjusts Vibrance by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevVibranceLarge`. |
+| Quick develop Decrease vibrance -20 | Using the Library’s quick develop mode, adjusts Vibrance by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevVibranceLargeDec`. |
+| Quick develop Increase vibrance 5 | Using the Library’s quick develop mode, adjusts Vibrance by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevVibranceSmall`. |
+| Quick develop Decrease vibrance -5 | Using the Library’s quick develop mode, adjusts Vibrance by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevVibranceSmallDec`. |
+| Quick develop Increase Saturation: 20 | Using the Library’s quick develop mode, adjusts Saturation by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevSatLarge`. |
+| Quick develop Decrease Saturation: -20 | Using the Library’s quick develop mode, adjusts Saturation by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevSatLargeDec`. |
+| Quick develop Increase Saturation: 5 | Using the Library’s quick develop mode, adjusts Saturation by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevSatSmall`. |
+| Quick develop Decrease Saturation: -5 | Using the Library’s quick develop mode, adjusts Saturation by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevSatSmallDec`. |
 | Quick develop White Balance Auto | Using the Library’s quick develop mode, sets auto white balance for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWBAuto`. |
 | Quick develop White Balance Daylight | Using the Library’s quick develop mode, sets daylight white balance for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWBDaylight`. |
 | Quick develop White Balance Cloudy | Using the Library’s quick develop mode, sets cloudy white balance for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevWBCloudy`. |
@@ -842,10 +878,10 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Previous mask tool | Select next mask tool within a mask group. *button* Abbreviation: `MaskPreviousTool`. |
 | Next mask tool | Select previous mask tool within a mask group. *button* Abbreviation: `MaskNextTool`. |
 | Delete mask group | Delete the selected mask group. *button* Abbreviation: `MaskDelete`. |
-| Delete mask tool | Delete the selected individual mask tool within the current group. *button* Abbreviation: `MaskDeleteTool`. |
+| Delete tool | Delete the selected individual mask tool within the current group. *button* Abbreviation: `MaskDeleteTool`. |
 | Toggle invert for selected tool |  *button* Abbreviation: `MaskInvertTool`. |
-| Toggle visibility of the mask group | Show/hide the effect of selected mask group. *button* Abbreviation: `MaskHide`. |
-| Toggle mask tool visibility | Show/hide the effect of selected individual mask tool within the current group. *button* Abbreviation: `MaskHideTool`. |
+| Show/hide mask group | Show/hide the effect of selected mask group. *button* Abbreviation: `MaskHide`. |
+| Show/hide tool | Show/hide the effect of selected individual mask tool within the current group. *button* Abbreviation: `MaskHideTool`. |
 | New brush |  *button* Abbreviation: `MaskNewBrush`. |
 | New gradient |  *button* Abbreviation: `MaskNewGrad`. |
 | New radial gradient |  *button* Abbreviation: `MaskNewRad`. |
