@@ -4,7 +4,7 @@
 # Prerequisites
 1. Lightroom 6+ or Lightroom CC Classic. **Version 4 requires Lightroom 10 Classic, version 5 Lightroom 11 Classic: use version 3 for earlier versions of Lightroom**.
 2. Any compatible USB MIDI controller (e.g. Korg nanoKONTROL, behringer BCF2000). See https://goo.gl/Ev6S8R for a list of known compatible and incompatible controllers.
-3. Windows 7+ or MacOS 10.12+. Versions 4 and above require Windows 10, Windows Server 2016 or later, or MacOS 10.14+.
+3. Windows or MacOS.
 
 # Support
 Use the [MIDI2LR discussion forum](https://github.com/rsjaffe/MIDI2LR/discussions) for support. If MIDI2LR appears to be functioning incorrectly, include the contents of the log file (*MIDI2LR.log*) in your message. This file is found in %AppData%\MIDI2LR (for Windows users) or ~/Library/Logs/MIDI2LR (MacOS users).
