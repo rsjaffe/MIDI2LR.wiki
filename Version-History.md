@@ -1,7 +1,7 @@
 # Version 5.2.0.0
 ## New features
   * Quick develop button commands for Temperature and Tint. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details.
-  * Quick develop knob controls to increase/decrease any quick develop parameters. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details.
+  * Quick develop knob controls to increase/decrease quick develop parameters. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details.
 ## Improvements
   * Updated CJK fonts have minor improvements.
 # Version 5.1.1.0
