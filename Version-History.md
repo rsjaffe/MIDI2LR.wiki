@@ -1,3 +1,9 @@
+# Version 5.2.0.0
+## New features
+  * Quick develop button commands for Temperature and Tint. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details.
+  * Quick develop knob controls to increase/decrease any quick develop parameters. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details.
+## Improvements
+  * Updated CJK fonts have minor improvements.
 # Version 5.1.1.0
 ## New features
   * Quick develop button commands for Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Clarity, Vibrance and Saturation. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details. Dehaze and Texture quick develop actions are *not* currently possible with Lightroom as Adobe seems to have overlooked them. A bug report has been filed.
