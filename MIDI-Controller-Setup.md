@@ -123,7 +123,7 @@ Some MIDI control surfaces (e.g., X-Touch Mini) ignores updates to hidden contro
 
 Some people have setups where they don't want MIDI2LR to respond to all their MIDI controllers. For example, a second MIDI controller may be dedicated to a non-Lightroom purpose. MIDI2LR (version 3.6 and above) has a way of selectively disabling controllers. This is an advanced option and requires editing a small text file.
 
-After MIDI2LR runs, it leaves a file *DisabledControllers.xml* in the MIDI2LR configuration directory. That directory is *%appdata%\\MIDI2LR* on Windows machines and *~/Library/Application Support/MIDI2LR* on MacOS machines. The file will look like this:
+After MIDI2LR runs, it leaves a file *Controllers.xml* in the MIDI2LR configuration directory. That directory is *%appdata%\\MIDI2LR* on Windows machines and *~/Library/Application Support/MIDI2LR* on MacOS machines. The file will look like this:
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <table_data>
@@ -141,4 +141,4 @@ After MIDI2LR runs, it leaves a file *DisabledControllers.xml* in the MIDI2LR co
 ```
 Each controller will have a unique systemid, and, if different types of controllers, will have different names as well. Identify the controllers you want to disable, and change the *1* in **active=1** to *0*. Note that there are usually two entries per controller, one for input to MIDI2LR, and one for output from MIDI2LR. You normally want to inactivate both.
 
-If you make a mess of things, just delete the *DisabledControllers.xml* file, and MIDI2LR will construct a fresh one after it its next run.
+If you make a mess of things, just delete the *Controllers.xml* file, and MIDI2LR will construct a fresh one after it its next run.
