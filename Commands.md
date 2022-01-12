@@ -560,7 +560,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Lens Profile Distortion Scale | The default value 100 applies 100% of the distortion correction in the profile. Values over 100 apply greater correction to the distortion; values under 100 apply less correction to the distortion. Abbreviation: `LensProfileDistortionScale`. |
 | chromatic Aberration — Scale | The default value 100 applies 100% of the chromatic aberration correction in the profile. Values over 100 apply greater correction to color fringing; values under 100 apply less correction to color fringing. Abbreviation: `LensProfileChromaticAberrationScale`. |
 | Lens Profile Vignetting Scale | The default value 100 applies 100% of the vignetting correction in the profile. Values over 100 apply greater correction to vignetting; values under 100 apply less correction to vignetting. Abbreviation: `LensProfileVignettingScale`. |
-| Constrain to Warp | Enable or disable Constrain Crop. *button* Abbreviation: `CropConstrainToWarp`. |
 | Reset Lens Profile Distortion Scale | Reset to default. *button* Abbreviation: `ResetLensProfileDistortionScale`. |
 | Reset chromatic Aberration — Scale | Reset to default. *button* Abbreviation: `ResetLensProfileChromaticAberrationScale`. |
 | Reset Lens Profile Vignetting Scale | Reset to default. *button* Abbreviation: `ResetLensProfileVignettingScale`. |
@@ -595,6 +594,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Perspective Correction Vertical | Perspective corrections are weighted toward vertical details. *button* Abbreviation: `UprightVertical`. |
 | Perspective Correction Guided | Perspective corrections guide by drawing lines. *button* Abbreviation: `UprightGuided`. |
 | Perspective Correction Full | Combination of full Level, Vertical, and Auto perspective corrections. *button* Abbreviation: `UprightFull`. |
+| Constrain to Warp | Enable or disable Constrain Crop. Takes effect in both Transforms panel and Crop panel. *button* Abbreviation: `CropConstrainToWarp`. |
 | Reset Upright Settings | Reset to default. *button* Abbreviation: `ResetPerspectiveUpright`. |
 | Perspective Vertical | Corrects perspective caused by tilting the camera up or down. Makes vertical lines appear parallel. Abbreviation: `PerspectiveVertical`. |
 | Perspective Horizontal | Corrects perspective caused by angling the camera left or right. Makes horizontal lines parallel. Abbreviation: `PerspectiveHorizontal`. |
@@ -666,6 +666,9 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | <a id="20">Develop Presets</a> |  |
 | ---- | ---- |
+| Previous preset | Apply previous preset (in numerical order) to active photo only. *button* Abbreviation: `PresetPrevious`. |
+| Next preset | Apply next preset (in numerical order) to active photo only. *button* Abbreviation: `PresetNext`. |
+| Previous preset—Next preset | Turning knob clockwise applies next preset, counterclockwise, previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `PresetPreviousNext`. |
 | Develop Preset 1 | Apply preset 1 to active photo only. *button* Abbreviation: `Preset_1`. |
 | Develop Preset 2 | Apply preset 2 to active photo only. *button* Abbreviation: `Preset_2`. |
 | Develop Preset 3 | Apply preset 3 to active photo only. *button* Abbreviation: `Preset_3`. |

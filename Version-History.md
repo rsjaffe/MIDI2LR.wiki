@@ -1,3 +1,14 @@
+# Version 5.3.0.0
+## New features
+  * Next/Previous preset knob control added. Rotate knob to run through all the develop presets that have assignments in MIDI2LR.
+  * New Help menu item **Help → Plug-in Extras → MIDI2LR Generate diagnostic report** to save diagnostic log. 
+## Improvements
+  * DisabledControllers.xml file name was confusing. Now called Controllers.xml, as it lists all controllers, not just disabled ones.
+  * Log files easier to read.
+## Bug fixes
+  * **Lightroom error on startup or profile change** occurred sporadically for some users. Should be fixed with this release. Please post at https://github.com/rsjaffe/MIDI2LR/discussions if you are still having trouble.
+  * **Constrain to warp** command moved to Transforms group (was in Lens Corrections group). 
+  * **Crop move horizontally** was malfunctioning when crop was angled. Fixed.
 # Version 5.2.0.0
 ## New features
   * Quick develop button commands for Temperature and Tint. See [Commands Page](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) under *Quick develop* for details.
