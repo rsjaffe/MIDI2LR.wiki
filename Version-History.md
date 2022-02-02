@@ -1,4 +1,4 @@
-# Version 5.3.0.0
+# Version 5.3.0.2
 ## New features
   * Next/Previous preset knob control added. Rotate knob to run through all the develop presets that have assignments in MIDI2LR.
   * New Help menu item **Help → Plug-in Extras → MIDI2LR Generate diagnostic report** to save diagnostic log. 
