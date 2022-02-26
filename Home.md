@@ -7,7 +7,7 @@
 3. Windows or MacOS.
 
 # Support
-Use the [MIDI2LR discussion forum](https://github.com/rsjaffe/MIDI2LR/discussions) for support. If MIDI2LR appears to be functioning incorrectly, include the contents of the log file (*MIDI2LR.log*) in your message. This file is found in %AppData%\MIDI2LR (for Windows users) or ~/Library/Logs/MIDI2LR (MacOS users).
+Use the [MIDI2LR discussion forum](https://github.com/rsjaffe/MIDI2LR/discussions) for support. If MIDI2LR appears to be functioning incorrectly, include the contents of the log file (*MIDI2LR.log*) in your message. This file is found by using the Lightroom menus: _Help → Plug-in Extras MIDI2LR → Generate diagnostic report_.
 
 # Installation
 1. [Download the installer](/rsjaffe/MIDI2LR/releases/latest) and run it. The default directory chosen by the installer should work for most users.
