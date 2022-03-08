@@ -3,7 +3,7 @@
 
 # Prerequisites
 1. Lightroom 6+ or Lightroom CC Classic. **Version 4 requires Lightroom 10 Classic, version 5 Lightroom 11 Classic: use version 3 for earlier versions of Lightroom**.
-2. Any compatible USB MIDI controller (e.g. Korg nanoKONTROL, behringer BCF2000). See https://goo.gl/Ev6S8R for a list of known compatible and incompatible controllers.
+2. A USB MIDI controller.
 3. Windows or MacOS.
 
 # Support
