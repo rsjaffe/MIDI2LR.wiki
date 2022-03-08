@@ -7,7 +7,7 @@
 
 The setup of the MIDI control surface is just as important as the setup of MIDI2LR. Because users have many different control surfaces, the advice here can't cover every situation. If you learn something new, **please** [post a message](https://groups.google.com/forum/#!forum/midi2lr) and describe what you've learnt, so that can be added to this wiki. Right now, we're just starting. Contributions of information for this wiki are welcome!
 
-A list of known compatible/incompatible control surfaces is at https://goo.gl/Ev6S8R. Feel free to contribute to the list.
+Most USB MIDI controllers should be compatible with MIDI2LR, as MIDI2LR is very configurable. For more on MIDI2LR configuration, read https://github.com/rsjaffe/MIDI2LR/wiki/Application-Settings-Dialog.
 
 # How MIDI2LR Works with control surfaces
 
