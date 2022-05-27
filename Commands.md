@@ -364,7 +364,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Shadows | Reset to default. *button* Abbreviation: `ResetShadows`. |
 | Reset Whites | Reset to default. *button* Abbreviation: `ResetWhites`. |
 | Reset Blacks | Reset to default. *button* Abbreviation: `ResetBlacks`. |
-| Reset Texture<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetTexture`. |
+| Reset Texture | Reset to default. *button* Abbreviation: `ResetTexture`. |
 | Reset Clarity | Reset to default. *button* Abbreviation: `ResetClarity`. |
 | Reset Dehaze Amount | Reset to default. *button* Abbreviation: `ResetDehaze`. |
 | Reset Vibrance | Reset to default. *button* Abbreviation: `ResetVibrance`. |
@@ -601,16 +601,16 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Perspective Rotate | Corrects for camera tilt. Uses the center of the original, uncropped photo as the axis of rotation. Abbreviation: `PerspectiveRotate`. |
 | Perspective Scale | Adjusts the image scale up or down. Helps to remove empty areas caused by perspective corrections and distortions. Displays areas of the image that extend beyond the crop boundary. Abbreviation: `PerspectiveScale`. |
 | Perspective Aspect | Adjusts the amount the image is stretched horizontally or vertically. Abbreviation: `PerspectiveAspect`. |
-| Perspective X<strong>※</strong> | Moves the center of the image laterally. Abbreviation: `PerspectiveX`. |
-| Perspective Y<strong>※</strong> | Moves the center of the image vertically. Abbreviation: `PerspectiveY`. |
+| Perspective X | Moves the center of the image laterally. Abbreviation: `PerspectiveX`. |
+| Perspective Y | Moves the center of the image vertically. Abbreviation: `PerspectiveY`. |
 | Reset all transforms | Clears all transforms from the current photo. Must be called while the Develop module is active. *button* Abbreviation: `ResetTransforms`. |
 | Reset Perspective Vertical | Reset to default. *button* Abbreviation: `ResetPerspectiveVertical`. |
 | Reset Perspective Horizontal | Reset to default. *button* Abbreviation: `ResetPerspectiveHorizontal`. |
 | Reset Perspective Rotate | Reset to default. *button* Abbreviation: `ResetPerspectiveRotate`. |
 | Reset Perspective Scale | Reset to default. *button* Abbreviation: `ResetPerspectiveScale`. |
 | Reset Perspective Aspect | Reset to default. *button* Abbreviation: `ResetPerspectiveAspect`. |
-| Reset Perspective X<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetPerspectiveX`. |
-| Reset Perspective Y<strong>※</strong> | Reset to default. *button* Abbreviation: `ResetPerspectiveY`. |
+| Reset Perspective X | Reset to default. *button* Abbreviation: `ResetPerspectiveX`. |
+| Reset Perspective Y | Reset to default. *button* Abbreviation: `ResetPerspectiveY`. |
 
 [back to top](#top)
 
@@ -622,7 +622,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Post Crop Vignette Midpoint | Lower values apply the Amount adjustment to a larger area away from the corners. Higher values restrict the adjustment to an area closer to the corners. Abbreviation: `PostCropVignetteMidpoint`. |
 | Post Crop Vignette Feather | Lower values reduce softening between the vignette and the vignette’s surrounding pixels. Higher values increase the softening. Abbreviation: `PostCropVignetteFeather`. |
 | Post Crop Vignette Roundness | Lower values make the vignette effect more oval. Higher values make the vignette effect more circular. Abbreviation: `PostCropVignetteRoundness`. |
-| Post Crop Vignette Style<strong>※</strong> | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviation: `PostCropVignetteStyle`. |
+| Post Crop Vignette Style | Cycles through: **Highlight Priority** Enables highlight recovery but can lead to color shifts in darkened areas of a photo. Suitable for photos with bright image areas such as clipped specular highlights. **Color Priority** Minimizes color shifts in darkened areas of a photo but cannot perform highlight recovery. **Paint Overlay** Mixes the cropped image values with black or white pixels. Can result in a flat appearance. Abbreviation: `PostCropVignetteStyle`. |
 | Highlight Priority | Post Crop Vignette Style: Highlight Priority. *button* Abbreviation: `PostCropVignetteStyleHighlightPriority`. |
 | Color Priority<strong>※</strong> | Post Crop Vignette Style: Color Priority. *button* Abbreviation: `PostCropVignetteStyleColorPriority`. |
 | Paint Overlay<strong>※</strong> | Post Crop Vignette Style: Paint Overlay. *button* Abbreviation: `PostCropVignetteStylePaintOverlay`. |
@@ -646,7 +646,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: `RevealPanelCalibrate`. |
 | Calibration enable/disable | Enable or disable custom camera calibration. *button* Abbreviation: `EnableCalibration`. |
-| Profile amount<strong>※</strong> | Varies amount of custom calibration applied. **Note**: The MIDI controller does not get updated when the value is changed directly in Lightroom, either by using a mouse or when changing images. Pickup mode does not affect behavior of this adjustment. Also, Lightroom may complain of being unable to update the value if too many changes occur in a short period of time. Just dismiss those warnings and continue. Abbreviation: `ProfileAmount`. |
+| Profile amount | Varies amount of custom calibration applied. **Note**: The MIDI controller does not get updated when the value is changed directly in Lightroom, either by using a mouse or when changing images. Pickup mode does not affect behavior of this adjustment. Also, Lightroom may complain of being unable to update the value if too many changes occur in a short period of time. Just dismiss those warnings and continue. Abbreviation: `ProfileAmount`. |
 | Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviation: `ShadowTint`. |
 | Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: `RedHue`. |
 | Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: `RedSaturation`. |
@@ -669,6 +669,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Previous preset | Apply previous preset (in numerical order) to active photo only. *button* Abbreviation: `PresetPrevious`. |
 | Next preset | Apply next preset (in numerical order) to active photo only. *button* Abbreviation: `PresetNext`. |
 | Previous preset—Next preset | Turning knob clockwise applies next preset, counterclockwise, previous. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `PresetPreviousNext`. |
+| Amount | Vary amount of preset applied. Only works when preset amount slider is present. Abbreviation: `PresetAmount`. |
 | Develop Preset 1 | Apply preset 1 to active photo only. *button* Abbreviation: `Preset_1`. |
 | Develop Preset 2 | Apply preset 2 to active photo only. *button* Abbreviation: `Preset_2`. |
 | Develop Preset 3 | Apply preset 3 to active photo only. *button* Abbreviation: `Preset_3`. |
@@ -897,6 +898,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Delete all masks |  *button* Abbreviation: `MaskReset`. |
 | Previous mask group | Select previous mask group. *button* Abbreviation: `MaskPrevious`. |
 | Next mask group | Select next mask group. *button* Abbreviation: `MaskNext`. |
+| Invert mask group | Invert mask group. *button* Abbreviation: `MaskInvert`. |
+| Duplicate and invert mask group | Duplicate mask group, then invert the duplicate. *button* Abbreviation: `MaskInvertDup`. |
 | Previous mask tool | Select next mask tool within a mask group. *button* Abbreviation: `MaskPreviousTool`. |
 | Next mask tool | Select previous mask tool within a mask group. *button* Abbreviation: `MaskNextTool`. |
 | Delete mask group | Delete the selected mask group. *button* Abbreviation: `MaskDelete`. |
@@ -953,6 +956,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Brush — Feather | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Change adjustment brush feather size.  This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. Turning knob clockwise sends Increase Size signals to Lightroom, counterclockwise Decrease Size. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `ChangeFeatherSize`. |
 | Brush — Feather — smaller | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: `BrushFeatherSmaller`. |
 | Brush — Feather — larger | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: `BrushFeatherLarger`. |
+| Local Adjustments amount | Adjust amount of application of local presets Abbreviation: `local_Amount`. |
 | Local Adjustments Temp. (PV 3+) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Temperature`. |
 | Local Adjustments Tint (PV 3+) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Tint`. |
 | Local Adjustments Exposure (PV 2 and PV 3+) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Exposure`. |
@@ -986,9 +990,9 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Shadows (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Shadows`. |
 | Reset Local Adjustments Whites (PV 3+)<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Whites2012`. |
 | Reset Local Adjustments Blacks (PV 3+)<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Blacks2012`. |
-| Reset Local Adjustments Texture<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Texture`. |
+| Reset Local Adjustments Texture | Reset to default. *button* Abbreviation: `Resetlocal_Texture`. |
 | Reset Local Adjustments Clarity (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Clarity`. |
-| Reset Local Adjustments Dehaze (PV 3+)<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Dehaze`. |
+| Reset Local Adjustments Dehaze (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Dehaze`. |
 | Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
 | Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Saturation`. |
 | Reset Local Adjustments Sharpness (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Sharpness`. |
@@ -1057,7 +1061,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | <a id="27">Crop</a> |  |
 | ---- | ---- |
 | Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: `straightenAngle`. |
-| Crop Angle<strong>※</strong> | Use *Straighten Angle* (above) instead. This control remains listed as a legacy item. Rotate crop rectangle. This control is constrained to picture boundaries even when “constrain to image” is not selected. It also causes the aspect ratio of the crop to change. Abbreviation: `CropAngle`. |
 | Crop - Bottom<strong>※</strong> | Adjust bottom of crop rectangle. Abbreviation: `CropBottom`. |
 | Crop - Left<strong>※</strong> | Adjust left side of crop rectangle. Abbreviation: `CropLeft`. |
 | Crop - Right<strong>※</strong> | Adjust right side of crop rectangle. Abbreviation: `CropRight`. |
