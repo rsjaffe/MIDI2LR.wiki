@@ -11,6 +11,8 @@
   * Better shutdown behavior. May reduce shutdown hangs that are occurring with MacOS ARM processors.
   * Adobe has improved its documentation of the API. As a result, some reverse-engineered items in MIDI2LR that used to be marked "experimental" are no longer experimental. See [list of commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) for details.
   * **CropAngle** command has been deprecated for quite some time and doesn't work as reliably as **straightenAngle**. Now, all uses of CropAngle in a profile will silently be corrected to straightenAngle and CropAngle is removed from the command list.
+## Bug fixes
+  * Windows installer now works on Windows 11.
 # Version 5.3.0.2
 ## New features
   * Next/Previous preset knob control added. Rotate knob to run through all the develop presets that have assignments in MIDI2LR.
