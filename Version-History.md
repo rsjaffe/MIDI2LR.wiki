@@ -4,7 +4,7 @@
   * Local correction (mask) amount.
   * Preset amount (when preset amount slider is enabled).
   * New languages: हिन्दी, norsk (Bokmål) and polski.
-  * Note for हिन्दी: इंस्टॉलर हिंदी का समर्थन नहीं करता है। हालांकि, आवेदन करता है। MIDI2LR इंस्टॉलर के लिए उपयोग की जाने वाली भाषा की परवाह किए बिना सभी भाषाओं का समर्थन करता है।
+  * Note for हिन्दी:- इंस्टॉलर हिंदी का समर्थन नहीं करता है। हालांकि, आवेदन करता है। MIDI2LR इंस्टॉलर के लिए उपयोग की जाने वाली भाषा की परवाह किए बिना सभी भाषाओं का समर्थन करता है।
 ## Improvements
   * Installer now has a native ARM version (included in app bundle for MacOS).
   * Reduced load on Lightroom when refreshing MIDI controller data.
