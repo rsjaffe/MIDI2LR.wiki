@@ -6,7 +6,6 @@
   * New languages: हिन्दी, norsk (Bokmål) and polski.
   * Note for हिन्दी:- इंस्टॉलर हिंदी का समर्थन नहीं करता है। हालांकि, आवेदन करता है। MIDI2LR इंस्टॉलर के लिए उपयोग की जाने वाली भाषा की परवाह किए बिना सभी भाषाओं का समर्थन करता है।
 ## Improvements
-  * Installer now has a native ARM version (included in app bundle for MacOS).
   * Reduced load on Lightroom when refreshing MIDI controller data.
   * Better shutdown behavior. May reduce shutdown hangs that are occurring with MacOS ARM processors.
   * Adobe has improved its documentation of the API. As a result, some reverse-engineered items in MIDI2LR that used to be marked "experimental" are no longer experimental. See [list of commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) for details.
