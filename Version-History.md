@@ -1,3 +1,27 @@
+# Version 6.0.1.0
+## New features
+  * **AltOption** added to basic tone group. This will make any parameter adjustments act as if the alt or option key were held down. Adobe Lightroom shows special displays in this situation for some adjustments, such as showing clipping.
+  * New commands:
+    * CurveRefineSaturation
+    * Point curve blacks or highlights
+    * Mask new: subject, sky, background, object, people
+    * Mask add: subject, sky, background, object, people
+    * Mask subtract: subject, sky, background, object, people
+    * Mask interset: subject, sky, background, object, people
+## Improvements
+  * Experimental **local_Whites2012** and **local_Blacks2012** now supported officially by Lightroom as **local_Whites** and **local_Blacks**. Profiles with older version of names will still work as they are automatically updated when loaded. Recommend resaving any such profiles after they've been loaded to save with new names.
+  * Supports Process Version 6.
+  * Slider increase/decrease now works for library view as well as develop.
+  * Limits can only be set in Develop module and did not show in other modules when options dialog opened. Now a message informs the user of the reason.
+  * Display when pickup fails (controller and Lightroom are out of sync) now explains why you are seeing two values.
+## Bug fixes
+  * Improved app stability.
+  * Fixed error when closing Lightroom while app has profile to save.
+  * More resilient to unannounced changes in parameter handling in Lightroom.
+  * Masking toggle fixed.
+  * Error when profile assigned to masking fixed.
+  * Translations updated. MIDI2LR uses Adobe strings for many of the translations and Adobe sometimes changes the key for finding the string, breaking the translation in MIDI2LR.
+  * Pressing the Alt (Option) now will change the display while moving a slider in MIDI2LR. The Alt (Option) key is used with several different sliders to show an optional display that highlights what is being changed. This was fixed by Adobe, who addressed the Lightroom bug causing it to previously ignore the key while using MIDI2LR.
 # Version 5.4.0.0
 ## New features
   * New masking commands: Invert group, Duplicate and invert group.

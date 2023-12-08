@@ -7,7 +7,6 @@
 * **Import configuration**: replaces currently-set options for the plugin with the options as set in the selected file. Note that Develop Presets and Library Filters are identified by Lightroom-assigned IDs. Custom-made presets and filters may not have the same IDs on different machines, so make sure to review presets and filters assignments if moving an options file from one computer to another.
 * **Export configuration**: exports all the plugin settings to a text file. This is useful for copying settings to another computer. Note that the plugin normally stores its settings inside Lightroom, not in a separate file, so this file is not needed for normal MIDI2LR use.
 * **Online help**: opens the [MIDI2LR wiki](https://github.com/rsjaffe/MIDI2LR/wiki) in your browser.
-* **Build files (development use only)**: only use this option if you are instructed to do so. This regenerates some files for the plugin.
 
 Under Lightroom’s **Help → Plug-in Extras** menu, MIDI2LR has several options:
 * **Online help**: opens the [MIDI2LR wiki](https://github.com/rsjaffe/MIDI2LR/wiki) in your browser.

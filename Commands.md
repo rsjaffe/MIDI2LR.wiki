@@ -319,7 +319,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Update process version to 2 | Sets the Process Version of all selected photos to PV 2. *button* Abbreviation: `PV2`. |
 | Update process version to 3 | Sets the Process Version of all selected photos to PV 3. *button* Abbreviation: `PV3`. |
 | Update process version to 4 | Sets the Process Version of all selected photos to PV 4. *button* Abbreviation: `PV4`. |
-| Update to current process version | Sets the Process Version of all selected photos to the latest (currently PV 5). This Process Version command is recommended if you want the latest version instead of one specific version. *button* Abbreviation: `PVLatest`. |
+| Update process version to 5 | Sets the Process Version of all selected photos to PV 5. *button* Abbreviation: `PV5`. |
+| Update to current process version | Sets the Process Version of all selected photos to the latest (currently PV 6). This Process Version command is recommended if you want the latest version instead of one specific version. *button* Abbreviation: `PVLatest`. |
 | Show clipping | Toggles clipping indicators on/off. Must be called while the Develop module is active. *button* Abbreviation: `ShowClipping`. |
 | Primary Display Before/After Left/Right |  *button* Abbreviation: `ShoVwdevelop_before_after_horiz`. |
 | Primary Display Before/After Top/Bottom |  *button* Abbreviation: `ShoVwdevelop_before_after_vert`. |
@@ -333,6 +334,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | <a id="10">Basic Tone</a> |  |
 | ---- | ---- |
 | Show Basic Tone | Open Basic Adjustments Panel in Develop Module. *button* Abbreviation: `RevealPanelAdjust`. |
+| Alt press and hold Activate/Deactivate | Toggles Alt/Option *pressed* state for adjustments that have alternative display when that key is held (e.g., displaying clipping). MIDI2LR always starts with this *not pressed*. *button* Abbreviation: `HoldAltOpt`. |
 | White Balance As Shot<strong>※</strong> | Use Temperature and Tint as determined by camera. *button* Abbreviation: `WhiteBalanceAs_Shot`. |
 | White Balance Auto | Have Lightroom determine Temperature and Tint. *button* Abbreviation: `WhiteBalanceAuto`. |
 | White Balance Daylight<strong>※</strong> | Use daylight white balance. *button* Abbreviation: `WhiteBalanceDaylight`. |
@@ -383,6 +385,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Shadow Split | Move division between shadows and darks. Abbreviation: `ParametricShadowSplit`. |
 | Midtone Split | Move division between darks and lights. Abbreviation: `ParametricMidtoneSplit`. |
 | Highlight Split | Move division between lights and highlights. Abbreviation: `ParametricHighlightSplit`. |
+| Refine Saturation | Reduces saturation caused by tone curve (0 is original saturation). Abbreviation: `CurveRefineSaturation`. |
 | Reset Dark Tones | Reset to default. *button* Abbreviation: `ResetParametricDarks`. |
 | Reset Light Tones | Reset to default. *button* Abbreviation: `ResetParametricLights`. |
 | Reset Shadow Tones | Reset to default. *button* Abbreviation: `ResetParametricShadows`. |
@@ -390,9 +393,12 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Shadow Split | Reset to default. *button* Abbreviation: `ResetParametricShadowSplit`. |
 | Reset Midtone Split | Reset to default. *button* Abbreviation: `ResetParametricMidtoneSplit`. |
 | Reset Highlight Split | Reset to default. *button* Abbreviation: `ResetParametricHighlightSplit`. |
+| Reset Refine Saturation | Reset to default. *button* Abbreviation: `ResetCurveRefineSaturation`. |
 | Tone Curve Linear | Linear Point Curve. *button* Abbreviation: `PointCurveLinear`. |
 | Tone Curve Medium Contrast | Medium Contrast Point Curve. *button* Abbreviation: `PointCurveMediumContrast`. |
 | Tone Curve Strong Contrast | Strong Contrast Point Curve. *button* Abbreviation: `PointCurveStrongContrast`. |
+| Gradation Curve Blacks | Turning knob moves the tone curve points for blacks and shadows up and down. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `PointCurveBlacksUpDown`. |
+| Gradation Curve Highlights | Turning knob moves the tone curve points for highlights and whites up and down. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `PointCurveHighlightsUpDown`. |
 
 [back to top](#top)
 
@@ -646,7 +652,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | ---- | ---- |
 | Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: `RevealPanelCalibrate`. |
 | Calibration enable/disable | Enable or disable custom camera calibration. *button* Abbreviation: `EnableCalibration`. |
-| Profile amount | Varies amount of custom calibration applied. **Note**: The MIDI controller does not get updated when the value is changed directly in Lightroom, either by using a mouse or when changing images. Pickup mode does not affect behavior of this adjustment. Also, Lightroom may complain of being unable to update the value if too many changes occur in a short period of time. Just dismiss those warnings and continue. Abbreviation: `ProfileAmount`. |
 | Shadow Tint Calibration | Corrects for any green or magenta tint in the shadow areas of the photo. Abbreviation: `ShadowTint`. |
 | Red Hue Calibration | For the red primary. Moving the Hue slider to the left (negative value) is similar to a counterclockwise move on the color wheel; moving it to the right (positive value) is similar to a clockwise move. Abbreviation: `RedHue`. |
 | Red Saturation Calibration | For the red primary. Moving the Saturation slider to the left (negative value) desaturates the color; moving it to the right (positive value) increases saturation. Abbreviation: `RedSaturation`. |
@@ -907,38 +912,50 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Toggle invert for selected tool |  *button* Abbreviation: `MaskInvertTool`. |
 | Show/hide mask group | Show/hide the effect of selected mask group. *button* Abbreviation: `MaskHide`. |
 | Show/hide tool | Show/hide the effect of selected individual mask tool within the current group. *button* Abbreviation: `MaskHideTool`. |
+| New subject |  *button* Abbreviation: `MaskNewSubject`. |
+| New sky |  *button* Abbreviation: `MaskNewSky`. |
+| New background |  *button* Abbreviation: `MaskNewBack`. |
+| New object |  *button* Abbreviation: `MaskNewObj`. |
 | New brush |  *button* Abbreviation: `MaskNewBrush`. |
 | New gradient |  *button* Abbreviation: `MaskNewGrad`. |
 | New radial gradient |  *button* Abbreviation: `MaskNewRad`. |
 | New color range |  *button* Abbreviation: `MaskNewColor`. |
 | New luminance range |  *button* Abbreviation: `MaskNewLum`. |
 | New depth range |  *button* Abbreviation: `MaskNewDepth`. |
-| New subject |  *button* Abbreviation: `MaskNewSubject`. |
-| New sky |  *button* Abbreviation: `MaskNewSky`. |
+| New persons |  *button* Abbreviation: `MaskNewPeople`. |
+| Add subject to the mask |  *button* Abbreviation: `MaskAddSubject`. |
+| Add sky to the mask |  *button* Abbreviation: `MaskAddSky`. |
+| Add background |  *button* Abbreviation: `MaskAddBack`. |
+| Add object |  *button* Abbreviation: `MaskAddObj`. |
 | Add brush to the mask |  *button* Abbreviation: `MaskAddBrush`. |
 | Add gradient to the mask |  *button* Abbreviation: `MaskAddGrad`. |
 | Add radial gradient to the mask |  *button* Abbreviation: `MaskAddRad`. |
 | Add color range to the mask |  *button* Abbreviation: `MaskAddColor`. |
 | Add luminance range to the mask |  *button* Abbreviation: `MaskAddLum`. |
 | Add depth range to the mask |  *button* Abbreviation: `MaskAddDepth`. |
-| Add subject to the mask |  *button* Abbreviation: `MaskAddSubject`. |
-| Add sky to the mask |  *button* Abbreviation: `MaskAddSky`. |
+| Add persons |  *button* Abbreviation: `MaskAddPeople`. |
+| Subtract from mask... subject |  *button* Abbreviation: `MaskSubSubject`. |
+| Subtract from mask... sky |  *button* Abbreviation: `MaskSubSky`. |
+| Subtract from mask... background |  *button* Abbreviation: `MaskSubBack`. |
+| Subtract from mask... object |  *button* Abbreviation: `MaskSubObj`. |
 | Subtract from mask... brush |  *button* Abbreviation: `MaskSubBrush`. |
 | Subtract from mask... gradient |  *button* Abbreviation: `MaskSubGrad`. |
 | Subtract from mask... radial gradient |  *button* Abbreviation: `MaskSubRad`. |
 | Subtract from mask... color range |  *button* Abbreviation: `MaskSubColor`. |
 | Subtract from mask... luminance range |  *button* Abbreviation: `MaskSubLum`. |
 | Subtract from mask... depth range |  *button* Abbreviation: `MaskSubDepth`. |
-| Subtract from mask... subject |  *button* Abbreviation: `MaskSubSubject`. |
-| Subtract from mask... sky |  *button* Abbreviation: `MaskSubSky`. |
+| Subtract from mask... persons |  *button* Abbreviation: `MaskSubPeople`. |
+| Intersect with mask... subject |  *button* Abbreviation: `MaskIntSubject`. |
+| Intersect with mask... sky |  *button* Abbreviation: `MaskIntSky`. |
 | Intersect with mask... brush |  *button* Abbreviation: `MaskIntBrush`. |
 | Intersect with mask... gradient |  *button* Abbreviation: `MaskIntGrad`. |
 | Intersect with mask... radial gradient |  *button* Abbreviation: `MaskIntRad`. |
 | Intersect with mask... color range |  *button* Abbreviation: `MaskIntColor`. |
 | Intersect with mask... luminance range |  *button* Abbreviation: `MaskIntLum`. |
 | Intersect with mask... depth range |  *button* Abbreviation: `MaskIntDepth`. |
-| Intersect with mask... subject |  *button* Abbreviation: `MaskIntSubject`. |
-| Intersect with mask... sky |  *button* Abbreviation: `MaskIntSky`. |
+| Intersect with mask... background |  *button* Abbreviation: `MaskIntBack`. |
+| Intersect with mask... object |  *button* Abbreviation: `MaskIntObj`. |
+| Intersect with mask... persons |  *button* Abbreviation: `MaskIntPeople`. |
 
 [back to top](#top)
 
@@ -963,9 +980,9 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Contrast (PV 2 and PV 3+) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Contrast`. |
 | Local Adjustments Highlights (PV 3+) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Highlights`. |
 | Local Adjustments Shadows (PV 3+) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Shadows`. |
-| Local Adjustments Whites (PV 3+)<strong>※</strong> | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Whites2012`. |
-| Local Adjustments Blacks (PV 3+)<strong>※</strong> | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Blacks2012`. |
-| Local Adjustments Texture | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Texture`. |
+| Local Adjustments Whites (PV 3+) | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Whites`. |
+| Local Adjustments Blacks (PV 3+) | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Blacks`. |
+| Local Adjustments Texture (PV 5+) | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Texture`. |
 | Local Adjustments Clarity (PV 2 and PV 3+) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Clarity`. |
 | Local Adjustments Dehaze (PV 3+) | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Dehaze`. |
 | Local Adjustments Hue (PV 5+) | Adjust Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Hue`. |
@@ -988,9 +1005,9 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Contrast (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Contrast`. |
 | Reset Local Adjustments Highlights (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Highlights`. |
 | Reset Local Adjustments Shadows (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Shadows`. |
-| Reset Local Adjustments Whites (PV 3+)<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Whites2012`. |
-| Reset Local Adjustments Blacks (PV 3+)<strong>※</strong> | Reset to default. *button* Abbreviation: `Resetlocal_Blacks2012`. |
-| Reset Local Adjustments Texture | Reset to default. *button* Abbreviation: `Resetlocal_Texture`. |
+| Reset Local Adjustments Whites (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Whites`. |
+| Reset Local Adjustments Blacks (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Blacks`. |
+| Reset Local Adjustments Texture (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Texture`. |
 | Reset Local Adjustments Clarity (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Clarity`. |
 | Reset Local Adjustments Dehaze (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Dehaze`. |
 | Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
