@@ -7,7 +7,7 @@
     * Mask new: subject, sky, background, object, people
     * Mask add: subject, sky, background, object, people
     * Mask subtract: subject, sky, background, object, people
-    * Mask interset: subject, sky, background, object, people
+    * Mask intersect: subject, sky, background, object, people
 ## Improvements
   * Experimental **local_Whites2012** and **local_Blacks2012** now supported officially by Lightroom as **local_Whites** and **local_Blacks**. Profiles with older version of names will still work as they are automatically updated when loaded. Recommend resaving any such profiles after they've been loaded to save with new names.
   * Supports Process Version 6.
