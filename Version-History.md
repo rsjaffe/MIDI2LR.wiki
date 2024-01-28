@@ -1,3 +1,6 @@
+# Version 6.0.2.0
+## Bug fix
+  * Fix problem with knob values restore at profile switch and when entering Develop module. Parameter source priority fixed.
 # Version 6.0.1.0
 ## New features
   * **AltOption** added to basic tone group. This will make any parameter adjustments act as if the alt or option key were held down. Adobe Lightroom shows special displays in this situation for some adjustments, such as showing clipping.
