@@ -2,7 +2,7 @@
 [Prerequisites](#prerequisites) | [Support](#support) | [Installation](#installation) | [Instructions](#instructions) | [Updating from a Previous Version](#updating-from-a-previous-version) | [Faq/Known Issues](#faqknown-issues)
 
 # Prerequisites
-1. Lightroom 6+ or Lightroom CC Classic. **Version 4 requires Lightroom 10 Classic, version 5 Lightroom 11 Classic: use version 3 for earlier versions of Lightroom**.
+1. Lightroom Classic. **Version 4 requires Lightroom 10 Classic, version 5 Lightroom 11 Classic: use version 3 for earlier versions of Lightroom** (6+ only).
 2. A USB MIDI controller.
 3. Windows or MacOS.
 
@@ -19,7 +19,7 @@ Use the [MIDI2LR discussion forum](https://github.com/rsjaffe/MIDI2LR/discussion
 
 
 # Instructions
-The rest of this wiki has details about the various software features. [There are many instructional YouTube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). And [the MIDI2LR group is a great place for support](https://github.com/rsjaffe/MIDI2LR/discussions).
+The rest of this wiki has details about the various software features. [There are many instructional YouTube videos uploaded by users](https://www.youtube.com/results?search_query=MIDI2LR). And [the MIDI2LR discussion group is a great place for support](https://github.com/rsjaffe/MIDI2LR/discussions).
 
 # Updating From a Previous Version
 1. Exit Lightroom (it hangs on to the old plugin if it's still running).
@@ -27,12 +27,12 @@ The rest of this wiki has details about the various software features. [There ar
 5. Start Lightroom
 
 # FAQ/Known Issues
-1. **After installation or update MIDI2LR doesn't work at all**. The most common cause is installing MIDI2LR version 4 or 5 on an older version of Lightroom. Version 4 only works with Lightroom 10; version 5 with Lightroom 11. For earlier versions of Lightroom, use version 3 of MIDI2LR.
+1. **After installation or update MIDI2LR doesn't work at all**. Version 4 only works with Lightroom 10; version 5 with Lightroom 11. For earlier versions of Lightroom, use version 3 of MIDI2LR. Also, MIDI2LR only works with Lightroom Classic, not Lightroom Creative Cloud. If you are using the correct version of Lightroom, check the log file for errors.
 1. **After update, keyboard shortcuts don't work or crash application (MacOS only).** This appears to be some weird MacOS issue. To fix, open the Security & Privacy tab in System Preferences, and delete MIDI2LR from the accessibility section. Then, next time running MIDI2LR, re-allow shortcuts as described above in the last step of Installation Instructions.
 1. **Lightroom returns to basic adjustments when making other develop adjustments.** This happens when you are editing a photo that is synced to Lightroom Mobile and you make the other adjustments before the tracking delay has expired. [Tracking delay is adjustable in the Options Dialog under *Other*](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#tracking-delay). In other situations, the only way to stop this is to turn off GPU acceleration in Lightroom. This is a Lightroom bug.
 1. **Horizontal perspective control switched with vertical for portrait photos.** This appears to be a Lightroom bug. See [issue #107 for details](https://github.com/rsjaffe/MIDI2LR/issues/107).
 1. **Lightroom sometimes responds very slowly to control changes.** This may happen after starting/stopping Lightroom several times. The only fix I know is to reboot the computer. This appears to be a Lightroom bug.
-1. **App can't connect to Lightroom**. Before trying to debug this, check your Lightroom version. MIDI2LR only runs on Lightroom 6/CC or later. See FAQ #1 for more details. Then, check your firewall. MIDI2LR uses ports 58763 and 58764 on localhost (127.0.0.1) to communicate between the application and the plugin.
+1. **App can't connect to Lightroom**. Before trying to debug this, check your Lightroom version. MIDI2LR only runs on Lightroom Classic 6 or later. See FAQ #1 for more details. Then, check your firewall. MIDI2LR uses ports 58763 and 58764 on localhost (127.0.0.1) to communicate between the application and the plugin.
 1. **Motorized faders stop working** after upgrading MIDI2LR. Closing the MIDI2LR app then restarting Lightroom should fix this. This is a Lightroom issue.
 2. **Motorized faders move slightly when new picture selected**. This appears to be due to the effect of rounding off the values, and so far I have been unable to stop that from happening.
 1. **Error Assertion failed: err == noErr**. This will occur in OSX if the app does not have execution privilege for the user. A quick fix is to, in Terminal do `chmod +x "MIDI2LR.lrplugin/MIDI2LR.app/Contents/MacOS/MIDI2LR"`. If you encounter this, please [open up an issue](https://github.com/rsjaffe/MIDI2LR/issues) to notify me so I can fix the distribution files.

@@ -14,5 +14,5 @@ Under Lightroom’s **Help → Plug-in Extras** menu, MIDI2LR has several option
 * **View latest release**: opens the [latest MIDI2LR downloads page](https://github.com/rsjaffe/MIDI2LR/releases) in your browser.
 * **Donate to support project development**: opens a [PayPal page to send money to support development](https://www.paypal.me/MIDI2LR) in your browser.
 * **About**: shows a brief introductory message.
-* **Generate diagnostic report**: provides access to the log file, to be used when asking for help in diagnosing a program failure at the [MIDI2LR wiki](https://github.com/rsjaffe/MIDI2LR/wiki).
+* **Generate diagnostic report**: provides access to the log file, to be used when asking for help in diagnosing a program failure.
 
