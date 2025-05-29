@@ -18,26 +18,28 @@ The tables below list all commands currently available in MIDI2LR for all submen
 - [Quick develop](#8)
 - [Develop](#9)
 - [Basic Tone](#10)
-- [Tone Curve](#11)
-- [Color Adjustments](#12)
-- [Reset Color Adjustments](#13)
-- [Color Grading](#14)
-- [Detail](#15)
-- [Lens Corrections](#16)
-- [Transform](#17)
-- [Effects](#18)
-- [Calibration](#19)
-- [Develop Presets](#20)
-- [Keywords](#21)
-- [Toggle Keyword](#22)
-- [Masking](#23)
-- [Local Adjustments](#24)
-- [Reset Local Adjustments](#25)
-- [Local adjustments presets](#26)
-- [Crop](#27)
-- [Select Tools, Modules and Panels](#28)
-- [Secondary Display](#29)
-- [Profiles](#30)
+- [HDR](#11)
+- [Tone Curve](#12)
+- [Color Adjustments](#13)
+- [Reset Color Adjustments](#14)
+- [Color Grading](#15)
+- [Detail](#16)
+- [Lens Corrections](#17)
+- [Transform](#18)
+- [Lens Blur](#19)
+- [Effects](#20)
+- [Calibration](#21)
+- [Develop Presets](#22)
+- [Keywords](#23)
+- [Toggle Keyword](#24)
+- [Masking](#25)
+- [Local Adjustments](#26)
+- [Reset Local Adjustments](#27)
+- [Local adjustments presets](#28)
+- [Crop](#29)
+- [Select Tools, Modules and Panels](#30)
+- [Secondary Display](#31)
+- [Profiles](#32)
 
 
 [back to top](#top)
@@ -142,7 +144,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Library filter 10 | Library filter 10. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_10`. |
 | Library filter 11 | Library filter 11. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_11`. |
 | Library filter 12 | Library filter 12. See [Library Filters](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#library-filter) for more information. *button* Abbreviation: `Filter_12`. |
-| Filters off | Library filters off. *button* Abbreviation: `FilterNone`. |
+| No filter | Library filters off. *button* Abbreviation: `FilterNone`. |
 
 [back to top](#top)
 
@@ -168,6 +170,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Zoom Out Less |  *button* Abbreviation: `ZoomOutSmallStep`. |
 | Zoom Out |  *button* Abbreviation: `ZoomOutLargeStep`. |
 | Zoom to 100%<strong>※</strong> |  *button* Abbreviation: `ZoomTo100`. |
+| Enter Impromptu Slideshow mode | Shows the current selected photos in a slideshow based on the current Slideshow module settings. Press button to start. Press again to exit slideshow. *button* Abbreviation: `ShowSlideShow`. |
 
 [back to top](#top)
 
@@ -222,15 +225,15 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 | <a id="8">Quick develop</a> |  |
 | ---- | ---- |
-| Quick develop Increase Temperature: 20 | Using the Library’s quick develop mode, adjusts Temperature by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempLarge`. |
-| Quick develop Decrease Temperature: -20 | Using the Library’s quick develop mode, adjusts Temperature by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempLargeDec`. |
-| Quick develop Increase Temperature: 5 | Using the Library’s quick develop mode, adjusts Temperature by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempSmall`. |
-| Quick develop Decrease Temperature: -5 | Using the Library’s quick develop mode, adjusts Temperature by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempSmalDec`. |
+| Quick develop Make warmer 20 | Using the Library’s quick develop mode, adjusts Temperature by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempLarge`. |
+| Quick develop Make cooler -20 | Using the Library’s quick develop mode, adjusts Temperature by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempLargeDec`. |
+| Quick develop Make warmer 5 | Using the Library’s quick develop mode, adjusts Temperature by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempSmall`. |
+| Quick develop Make cooler -5 | Using the Library’s quick develop mode, adjusts Temperature by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTempSmalDec`. |
 | Quick develop Temperature | Using the Library’s quick develop mode, turning knob clockwise increases Temperature, counterclockwise decreases Temperature for all selected photos. Works in Library and Develop modules. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `QuickDevTempAdj`. |
-| Quick develop Increase Tint: 20 | Using the Library’s quick develop mode, adjusts Tint by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintLarge`. |
-| Quick develop Decrease Tint: -20 | Using the Library’s quick develop mode, adjusts Tint by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintLargeDec`. |
-| Quick develop Increase Tint: 5 | Using the Library’s quick develop mode, adjusts Tint by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintSmall`. |
-| Quick develop Decrease Tint: -5 | Using the Library’s quick develop mode, adjusts Tint by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintSmallDec`. |
+| Quick develop Tint more magenta 20 | Using the Library’s quick develop mode, adjusts Tint by 20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintLarge`. |
+| Quick develop Tint more green -20 | Using the Library’s quick develop mode, adjusts Tint by -20 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintLargeDec`. |
+| Quick develop Tint more magenta 5 | Using the Library’s quick develop mode, adjusts Tint by 5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintSmall`. |
+| Quick develop Tint more green -5 | Using the Library’s quick develop mode, adjusts Tint by -5 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevTintSmallDec`. |
 | Quick develop Tint | Using the Library’s quick develop mode, turning knob clockwise increases Tint, counterclockwise decreases Tint for all selected photos. Works in Library and Develop modules. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `QuickDevTintAdj`. |
 | Quick develop Increase exposure 1 stop | Using the Library’s quick develop mode, adjusts Exposure by 1 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevExpLarge`. |
 | Quick develop Decrease exposure 1 stop | Using the Library’s quick develop mode, adjusts Exposure by -1 for all selected photos. Works in Library and Develop modules. *button* Abbreviation: `QuickDevExpLargeDec`. |
@@ -383,7 +386,27 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="11">Tone Curve</a> |  |
+| <a id="11">HDR</a> |  |
+| ---- | ---- |
+| Enable HDR Edit Mode<strong>※</strong> | Press to enable HDR edit mode. Press again to disable. *button* Abbreviation: `HDREditMode`. |
+| SDR Rendition Settings: Highlight Saturation | Adjust how your HDR photo is tone mapped to SDR: highlight saturation. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRBlend`. |
+| Reset SDR Rendition Settings: Highlight Saturation | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRBlend`. |
+| SDR Rendition Settings: Brightness | Adjust how your HDR photo is tone mapped to SDR: brightness. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRBrightness`. |
+| Reset SDR Rendition Settings: Brightness | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRBrightness`. |
+| SDR Rendition Settings: Clarity | Adjust how your HDR photo is tone mapped to SDR: clarity. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRClarity`. |
+| Reset SDR Rendition Settings: Clarity | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRClarity`. |
+| SDR Rendition Settings: Contrast | Adjust how your HDR photo is tone mapped to SDR: contrast. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRContrast`. |
+| Reset SDR Rendition Settings: Contrast | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRContrast`. |
+| SDR Rendition Settings: Highlights | Adjust how your HDR photo is tone mapped to SDR: highlights. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRHighlights`. |
+| Reset SDR Rendition Settings: Highlights | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRHighlights`. |
+| SDR Rendition Settings: Shadows | Adjust how your HDR photo is tone mapped to SDR: shadows. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRShadows`. |
+| Reset SDR Rendition Settings: Shadows | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRShadows`. |
+| SDR Rendition Settings: Whites | Adjust how your HDR photo is tone mapped to SDR: whites. SDR preview *must* be enabled for this to work properly. Abbreviation: `SDRWhites`. |
+| Reset SDR Rendition Settings: Whites | Reset to default. SDR preview *must* be enabled for this to work properly. *button* Abbreviation: `ResetSDRWhites`. |
+
+[back to top](#top)
+
+| <a id="12">Tone Curve</a> |  |
 | ---- | ---- |
 | Show Tone Curve | Open Tone Curve Panel in Develop Module. *button* Abbreviation: `RevealPanelTone`. |
 | Tone curve enable/disable | Enable or disable tone curve.. *button* Abbreviation: `EnableToneCurve`. |
@@ -411,7 +434,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="12">Color Adjustments</a> |  |
+| <a id="13">Color Adjustments</a> |  |
 | ---- | ---- |
 | Show Color Adjustments | Open Mixer Panel in Develop Module. *button* Abbreviation: `RevealPanelMixer`. |
 | Color adjustments enable/disable | Enable or disable color adjustments. *button* Abbreviation: `EnableColorAdjustments`. |
@@ -453,7 +476,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="13">Reset Color Adjustments</a> |  |
+| <a id="14">Reset Color Adjustments</a> |  |
 | ---- | ---- |
 | Reset Saturation Adjustment Red | Reset to default. *button* Abbreviation: `ResetSaturationAdjustmentRed`. |
 | Reset Saturation Adjustment Orange | Reset to default. *button* Abbreviation: `ResetSaturationAdjustmentOrange`. |
@@ -494,7 +517,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="14">Color Grading</a> |  |
+| <a id="15">Color Grading</a> |  |
 | ---- | ---- |
 | Show Color Grading | Open Color Grading Panel in Develop Module. *button* Abbreviation: `RevealPanelColorGrading`. |
 | Color grading enable/disable | Enable or disable color grading. *button* Abbreviation: `EnableColorGrading`. |
@@ -539,7 +562,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="15">Detail</a> |  |
+| <a id="16">Detail</a> |  |
 | ---- | ---- |
 | Show Detail | Open Detail Panel in Develop Module. *button* Abbreviation: `RevealPanelDetail`. |
 | Detail enable/disable | Enable or disable noise reduction and sharpening. *button* Abbreviation: `EnableDetail`. |
@@ -566,7 +589,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="16">Lens Corrections</a> |  |
+| <a id="17">Lens Corrections</a> |  |
 | ---- | ---- |
 | Show Lens Corrections | Open Lens Corrections Panel in Develop Module. *button* Abbreviation: `RevealPanelLens`. |
 | Lens corrections enable/disable | Enable or disable all lens corrections. *button* Abbreviation: `EnableLensCorrections`. |
@@ -599,7 +622,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="17">Transform</a> |  |
+| <a id="18">Transform</a> |  |
 | ---- | ---- |
 | Show Transform | Open Transform Panel in Develop Module. *button* Abbreviation: `RevealPanelTransform`. |
 | Transform enable/disable | Enable or disable all transforms. *button* Abbreviation: `EnableTransform`. |
@@ -629,7 +652,24 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="18">Effects</a> |  |
+| <a id="19">Lens Blur</a> |  |
+| ---- | ---- |
+| Show Lens Blur | Open Lens Blur Panel in Develop Module. *button* Abbreviation: `RevealPanelLensBlur`. |
+| Apply Lens Blur | Activate/deactivate lens blur *button* Abbreviation: `LensBlurActive`. |
+| Lens Blur Amount | Adjust the strength of the blur effect Abbreviation: `LensBlurAmount`. |
+| Highlights Boost | Adjust the brightness of out-of-focus light sources Abbreviation: `LensBlurHighlightsBoost`. |
+| Reset Lens Blur Amount | Reset to default. *button* Abbreviation: `ResetLensBlurAmount`. |
+| Reset Highlights Boost | Reset to default. *button* Abbreviation: `ResetLensBlurHighlightsBoost`. |
+| Anamorphic | Oval/Anamorphic: Commonly seen with lenses used in filmmaking *button* Abbreviation: `BokehAnamorphic`. |
+| 5-Blade | 5-Blade: Commonly seen in vintage lenses *button* Abbreviation: `BokehBlade`. |
+| Circle | Circle: Modern circular lens *button* Abbreviation: `BokehCircle`. |
+| Ring | Ring: Commonly seen in reflex or mirror lenses, also known as "Doughnut" *button* Abbreviation: `BokehRing`. |
+| Bubble | Bubble: Standard circular shape with over-corrected spherical aberration *button* Abbreviation: `BokehSoapBubble`. |
+| Visualize Depth | Press to show/hide blur depth visualization. *button* Abbreviation: `BlurDepthShow`. |
+
+[back to top](#top)
+
+| <a id="20">Effects</a> |  |
 | ---- | ---- |
 | Show Effects | Open Effects Panel in Develop Module. *button* Abbreviation: `RevealPanelEffects`. |
 | Effects enable/disable | Enable or disable effects. *button* Abbreviation: `EnableEffects`. |
@@ -657,7 +697,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="19">Calibration</a> |  |
+| <a id="21">Calibration</a> |  |
 | ---- | ---- |
 | Show Calibration | Open Camera Calibration Panel in Develop Module. *button* Abbreviation: `RevealPanelCalibrate`. |
 | Calibration enable/disable | Enable or disable custom camera calibration. *button* Abbreviation: `EnableCalibration`. |
@@ -678,7 +718,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="20">Develop Presets</a> |  |
+| <a id="22">Develop Presets</a> |  |
 | ---- | ---- |
 | Previous preset | Apply previous preset (in numerical order) to active photo only. *button* Abbreviation: `PresetPrevious`. |
 | Next preset | Apply next preset (in numerical order) to active photo only. *button* Abbreviation: `PresetNext`. |
@@ -767,7 +807,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="21">Keywords</a> |  |
+| <a id="23">Keywords</a> |  |
 | ---- | ---- |
 | Keyword 1 | Apply keyword 1 to all selected photos. *button* Abbreviation: `Keyword1`. |
 | Keyword 2 | Apply keyword 2 to all selected photos. *button* Abbreviation: `Keyword2`. |
@@ -836,7 +876,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="22">Toggle Keyword</a> |  |
+| <a id="24">Toggle Keyword</a> |  |
 | ---- | ---- |
 | Toggle Keyword 1 | Toggle keyword 1 in each of the selected photos. *button* Abbreviation: `Keyword1Toggle`. |
 | Toggle Keyword 2 | Toggle keyword 2 in each of the selected photos. *button* Abbreviation: `Keyword2Toggle`. |
@@ -905,7 +945,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="23">Masking</a> |  |
+| <a id="25">Masking</a> |  |
 | ---- | ---- |
 | Show Masking | Select Mask mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `Mask`. |
 | Toggle Mask | Enable or disable mask-based corrections. *button* Abbreviation: `MaskEnable`. |
@@ -932,6 +972,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | New luminance range |  *button* Abbreviation: `MaskNewLum`. |
 | New depth range |  *button* Abbreviation: `MaskNewDepth`. |
 | New persons |  *button* Abbreviation: `MaskNewPeople`. |
+| New Landscape |  *button* Abbreviation: `MaskNewLand`. |
 | Add subject to the mask |  *button* Abbreviation: `MaskAddSubject`. |
 | Add sky to the mask |  *button* Abbreviation: `MaskAddSky`. |
 | Add background |  *button* Abbreviation: `MaskAddBack`. |
@@ -943,6 +984,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Add luminance range to the mask |  *button* Abbreviation: `MaskAddLum`. |
 | Add depth range to the mask |  *button* Abbreviation: `MaskAddDepth`. |
 | Add persons |  *button* Abbreviation: `MaskAddPeople`. |
+| Add Landscape |  *button* Abbreviation: `MaskAddLand`. |
 | Subtract from mask... subject |  *button* Abbreviation: `MaskSubSubject`. |
 | Subtract from mask... sky |  *button* Abbreviation: `MaskSubSky`. |
 | Subtract from mask... background |  *button* Abbreviation: `MaskSubBack`. |
@@ -965,10 +1007,11 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Intersect with mask... background |  *button* Abbreviation: `MaskIntBack`. |
 | Intersect with mask... object |  *button* Abbreviation: `MaskIntObj`. |
 | Intersect with mask... persons |  *button* Abbreviation: `MaskIntPeople`. |
+| Intersect with mask... Landscape |  *button* Abbreviation: `MaskIntLand`. |
 
 [back to top](#top)
 
-| <a id="24">Local Adjustments</a> |  |
+| <a id="26">Local Adjustments</a> |  |
 | ---- | ---- |
 | Show Red-Eye Correction | Select Red Eye mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `RedEye`. |
 | Show Spot Removal | Select Spot Removal mode in Develop Module. Repeated press toggles Loupe View. *button* Abbreviation: `SpotRemoval`. |
@@ -983,53 +1026,72 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Brush — Feather — smaller | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Reduce adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: `BrushFeatherSmaller`. |
 | Brush — Feather — larger | Sends keystroke to Lightroom. The keystroke varies according to the which Language Lightroom is set to. Increase adjustment brush feather. This works with spot, gradient, radial filter and localized adjustment tools. **Caution**: With gradient and radial filter, make sure *brush* is selected when using this command. *button* Abbreviation: `BrushFeatherLarger`. |
 | Local Adjustments amount | Adjust amount of application of local presets Abbreviation: `local_Amount`. |
-| Local Adjustments Temp. (PV 3+) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Temperature`. |
-| Local Adjustments Tint (PV 3+) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Tint`. |
 | Local Adjustments Exposure (PV 2 and PV 3+) | Adjust Exposure for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Exposure`. |
 | Local Adjustments Contrast (PV 2 and PV 3+) | Adjust Contrast for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Contrast`. |
 | Local Adjustments Highlights (PV 3+) | Adjust Highlights for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Highlights`. |
 | Local Adjustments Shadows (PV 3+) | Adjust Shadows for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Shadows`. |
 | Local Adjustments Whites (PV 3+) | Adjust Whites for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Whites`. |
 | Local Adjustments Blacks (PV 3+) | Adjust Blacks for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Blacks`. |
+| Local Adjustments Temp. (PV 3+) | Adjust Temperature for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Temperature`. |
+| Local Adjustments Tint (PV 3+) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Tint`. |
+| Local Adjustments Hue (PV 5+) | Adjust Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Hue`. |
+| Local Adjustments Saturation (PV 2 and PV 3+) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Saturation`. |
+| Local Adjustments Point Curve (PV 5+) | Adjust Main Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Maincurve`. |
+| Local Adjustments Red Channel (PV 5+) | Adjust Red Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Redcurve`. |
+| Local Adjustments Green Channel (PV 5+) | Adjust Green Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Greencurve`. |
+| Local Adjustments Blue Channel (PV 5+) | Adjust Blue Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Bluecurve`. |
+| Local Adjustments Refine Sat. (PV 6+) | Adjust Saturation Refinement for the currently active tool: Brush, Radial Filter, or Graduated Filter. Move the slider to the left to reduce saturation shifts. Abbreviation: `local_RefineSaturation`. |
 | Local Adjustments Texture (PV 5+) | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Texture`. |
 | Local Adjustments Clarity (PV 2 and PV 3+) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Clarity`. |
 | Local Adjustments Dehaze (PV 3+) | Adjust Dehaze for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Dehaze`. |
-| Local Adjustments Hue (PV 5+) | Adjust Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Hue`. |
-| Local Adjustments Saturation (PV 2 and PV 3+) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Saturation`. |
+| Local Adjustments Grain (PV 6+) | Adjust Grain for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Grain`. |
 | Local Adjustments Sharpness (PV 2 and PV 3+) | Adjust Sharpness for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Sharpness`. |
 | Local Adjustments Luminance Noise Reduction (PV 3+) | Adjust Luminance Noise for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_LuminanceNoise`. |
 | Local Adjustments Moire (PV 3+) | Adjust Moire for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Moire`. |
 | Local Adjustments Defringe (PV 3+) | Adjust Defringe for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Defringe`. |
-| Local Adjustments Luminance (PV 2) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningLuminance`. |
+| Local Adjustments Toning Hue (PV 3+) | Adjust Toning Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningHue`. |
+| Local Adjustments Toning Saturation (PV 3+) | Adjust Toning Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningSaturation`. |
+| Local Adjustments Toning Luminance (PV 2) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningLuminance`. |
+| Local Adjustments Point Color (PV 6+) | Adjust Point Color for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_PointColors`. |
 
 [back to top](#top)
 
-| <a id="25">Reset Local Adjustments</a> |  |
+| <a id="27">Reset Local Adjustments</a> |  |
 | ---- | ---- |
 | Reset Red-Eye | Delete red eye correction. *button* Abbreviation: `ResetRedeye`. |
 | Reset Spot Removal | Delete spot removal. *button* Abbreviation: `ResetSpotRem`. |
-| Reset Local Adjustments Temp. (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Temperature`. |
-| Reset Local Adjustments Tint (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Tint`. |
+| Reset Local Adjustments amount | Reset to default. *button* Abbreviation: `Resetlocal_Amount`. |
+| Reset Remove | Delete spot removal. *button* Abbreviation: `ResetSpotRem`. |
+| Reset Local Adjustments amount | Reset to default. *button* Abbreviation: `Resetlocal_Amount`. |
 | Reset Local Adjustments Exposure (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Exposure`. |
 | Reset Local Adjustments Contrast (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Contrast`. |
 | Reset Local Adjustments Highlights (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Highlights`. |
 | Reset Local Adjustments Shadows (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Shadows`. |
 | Reset Local Adjustments Whites (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Whites`. |
 | Reset Local Adjustments Blacks (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Blacks`. |
+| Reset Local Adjustments Temp. (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Temperature`. |
+| Reset Local Adjustments Tint (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Tint`. |
+| Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
+| Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Saturation`. |
+| Reset Local Adjustments Point Curve (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Maincurve`. |
+| Reset Local Adjustments Red Channel (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Redcurve`. |
+| Reset Local Adjustments Green Channel (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Greencurve`. |
+| Reset Local Adjustments Blue Channel (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Bluecurve`. |
+| Reset Local Adjustments Refine Sat. (PV 6+) | Reset to default. *button* Abbreviation: `Resetlocal_RefineSaturation`. |
 | Reset Local Adjustments Texture (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Texture`. |
 | Reset Local Adjustments Clarity (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Clarity`. |
 | Reset Local Adjustments Dehaze (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Dehaze`. |
-| Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
-| Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Saturation`. |
+| Reset Local Adjustments Grain (PV 6+) | Reset to default. *button* Abbreviation: `Resetlocal_Grain`. |
 | Reset Local Adjustments Sharpness (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Sharpness`. |
 | Reset Local Adjustments Luminance Noise Reduction (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_LuminanceNoise`. |
 | Reset Local Adjustments Moire (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Moire`. |
 | Reset Local Adjustments Defringe (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Defringe`. |
 | Reset Local Adjustments Luminance (PV 2) | Reset to default. *button* Abbreviation: `Resetlocal_ToningLuminance`. |
+| Reset Local Adjustments Point Color (PV 6+) | Reset to default. *button* Abbreviation: `Resetlocal_PointColors`. |
 
 [back to top](#top)
 
-| <a id="26">Local adjustments presets</a> |  |
+| <a id="28">Local adjustments presets</a> |  |
 | ---- | ---- |
 | Local adjustments presets 1 | Use preset 1 for localized adjustments. *button* Abbreviation: `LocalPreset1`. |
 | Local adjustments presets 2 | Use preset 2 for localized adjustments. *button* Abbreviation: `LocalPreset2`. |
@@ -1084,7 +1146,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="27">Crop</a> |  |
+| <a id="29">Crop</a> |  |
 | ---- | ---- |
 | Straighten Angle | Rotate crop angle. Moves angle in crop tool panel from -45 to 45. Abbreviation: `straightenAngle`. |
 | Crop - Bottom<strong>※</strong> | Adjust bottom of crop rectangle. Abbreviation: `CropBottom`. |
@@ -1104,7 +1166,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="28">Select Tools, Modules and Panels</a> |  |
+| <a id="30">Select Tools, Modules and Panels</a> |  |
 | ---- | ---- |
 | Show Loupe | Select Loupe View mode in Develop Module. Repeated press toggles in and out of Loupe View. *button* Abbreviation: `Loupe`. |
 | Show Map | Switch to Map module. *button* Abbreviation: `SwToMmap`. |
@@ -1115,7 +1177,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="29">Secondary Display</a> |  |
+| <a id="31">Secondary Display</a> |  |
 | ---- | ---- |
 | Secondary Display Loupe | Shows Loupe view on the secondary screen or hides the secondary screen if Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwloupe`. |
 | Secondary Display Live Loupe | Shows Live Loupe view on the secondary screen or hides the secondary screen if Live Loupe view was previously being shown. *button* Abbreviation: `ShoScndVwlive_loupe`. |
@@ -1128,7 +1190,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 
 [back to top](#top)
 
-| <a id="30">Profiles</a> |  |
+| <a id="32">Profiles</a> |  |
 | ---- | ---- |
 | Profile: 1 | Change to MIDI mapping profile 1. *button* Abbreviation: `profile1`. |
 | Profile: 2 | Change to MIDI mapping profile 2. *button* Abbreviation: `profile2`. |

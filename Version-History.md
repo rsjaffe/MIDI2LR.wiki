@@ -1,3 +1,18 @@
+# Version 6.2.0.1
+## New features
+  * **New commands**:
+      * HDR portion of basic adjustments panel added. See [list of commands, section on HDR](https://github.com/rsjaffe/MIDI2LR/wiki/Commands#11) for details.
+      * Lens blur commands added. See [list of commands, section on Lens blur](https://github.com/rsjaffe/MIDI2LR/wiki/Commands#19) for details.
+      * More local adjustments commands added, for point colors, main curve, red curve, green curve, blue curve, grain, refine saturation, and toning hue/saturation/luminance.
+      * Masking now available for landscape.
+      * Impromptu slideshow (under View submenu).
+## Improvements
+  * Improved speed in communication with Lightroom.
+  * Sped up loading of keywords at startup.
+## Bug fixes
+  * Occasional crash on close in macOS fixed.
+  * Minor bug fixes (probably unnoticed by most if not all users).
+  * A few translations fixed.
 # Version 6.1.0.0
 ## New features
   * **Fine adjustments** This enables more precise adjustments of development parameters than were formerly available. There are new commands under the MIDI2LR develop submenu: 
