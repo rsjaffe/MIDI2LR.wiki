@@ -12,6 +12,7 @@
 ## Bug fixes
   * Occasional crash on close in macOS fixed.
   * Minor bug fixes (probably unnoticed by most if not all users).
+  * Improved handling of keyboard language identification on Windows machines.
   * A few translations fixed.
 # Version 6.1.0.0
 ## New features
