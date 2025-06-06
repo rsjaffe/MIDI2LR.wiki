@@ -14,6 +14,9 @@
   * Minor bug fixes (probably unnoticed by most if not all users).
   * Improved handling of keyboard language identification on Windows machines.
   * A few translations fixed.
+## Known bugs in this release
+  * Local adjustments apply preset fails to apply point curve.
+  * Local adjustments curve controls don't work (Maincurve, Pointcurve, etc.).
 # Version 6.1.0.0
 ## New features
   * **Fine adjustments** This enables more precise adjustments of development parameters than were formerly available. There are new commands under the MIDI2LR develop submenu: 
