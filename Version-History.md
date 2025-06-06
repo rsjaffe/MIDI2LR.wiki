@@ -3,7 +3,7 @@
   * **New commands**:
       * HDR portion of basic adjustments panel added. See [list of commands, section on HDR](https://github.com/rsjaffe/MIDI2LR/wiki/Commands#11) for details.
       * Lens blur commands added. See [list of commands, section on Lens blur](https://github.com/rsjaffe/MIDI2LR/wiki/Commands#19) for details.
-      * More local adjustments commands added, for point colors, main curve, red curve, green curve, blue curve, grain, refine saturation, and toning hue/saturation/luminance.
+      * More local adjustments commands added, for ~~point colors, main curve, red curve, green curve, blue curve,~~ grain, refine saturation, and toning hue/saturation/luminance.
       * Masking now available for landscape.
       * Impromptu slideshow (under View submenu).
 ## Improvements
