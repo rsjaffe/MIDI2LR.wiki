@@ -1036,10 +1036,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Tint (PV 3+) | Adjust Tint for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Tint`. |
 | Local Adjustments Hue (PV 5+) | Adjust Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Hue`. |
 | Local Adjustments Saturation (PV 2 and PV 3+) | Adjust Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Saturation`. |
-| Local Adjustments Point Curve (PV 5+) | Adjust Main Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Maincurve`. |
-| Local Adjustments Red Channel (PV 5+) | Adjust Red Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Redcurve`. |
-| Local Adjustments Green Channel (PV 5+) | Adjust Green Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Greencurve`. |
-| Local Adjustments Blue Channel (PV 5+) | Adjust Blue Curve for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Bluecurve`. |
 | Local Adjustments Refine Sat. (PV 6+) | Adjust Saturation Refinement for the currently active tool: Brush, Radial Filter, or Graduated Filter. Move the slider to the left to reduce saturation shifts. Abbreviation: `local_RefineSaturation`. |
 | Local Adjustments Texture (PV 5+) | Adjust Texture for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Texture`. |
 | Local Adjustments Clarity (PV 2 and PV 3+) | Adjust Clarity for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_Clarity`. |
@@ -1052,7 +1048,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Local Adjustments Toning Hue (PV 3+) | Adjust Toning Hue for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningHue`. |
 | Local Adjustments Toning Saturation (PV 3+) | Adjust Toning Saturation for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningSaturation`. |
 | Local Adjustments Toning Luminance (PV 2) | Adjust Toning Luminance for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_ToningLuminance`. |
-| Local Adjustments Point Color (PV 6+) | Adjust Point Color for the currently active tool: Brush, Radial Filter, or Graduated Filter. Abbreviation: `local_PointColors`. |
 
 [back to top](#top)
 
@@ -1073,10 +1068,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Tint (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Tint`. |
 | Reset Local Adjustments Hue (PV 5+) | Reset to default. Abbreviation: `Resetlocal_Hue`. |
 | Reset Local Adjustments Saturation (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Saturation`. |
-| Reset Local Adjustments Point Curve (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Maincurve`. |
-| Reset Local Adjustments Red Channel (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Redcurve`. |
-| Reset Local Adjustments Green Channel (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Greencurve`. |
-| Reset Local Adjustments Blue Channel (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Bluecurve`. |
 | Reset Local Adjustments Refine Sat. (PV 6+) | Reset to default. *button* Abbreviation: `Resetlocal_RefineSaturation`. |
 | Reset Local Adjustments Texture (PV 5+) | Reset to default. *button* Abbreviation: `Resetlocal_Texture`. |
 | Reset Local Adjustments Clarity (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Clarity`. |
@@ -1087,7 +1078,6 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Reset Local Adjustments Moire (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Moire`. |
 | Reset Local Adjustments Defringe (PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Defringe`. |
 | Reset Local Adjustments Luminance (PV 2) | Reset to default. *button* Abbreviation: `Resetlocal_ToningLuminance`. |
-| Reset Local Adjustments Point Color (PV 6+) | Reset to default. *button* Abbreviation: `Resetlocal_PointColors`. |
 
 [back to top](#top)
 
