@@ -1,3 +1,8 @@
+# Version 6.2.1.0
+## Bug fix for 6.2.0.1
+  * Removed local adjustments curve controls as they were non-functional.
+  * Local adjustments apply preset still fails to apply point curve, but will clear the point curve if the local preset does not have a point curve.
+  * Users of 6.2.0.1 do not need to update.
 # Version 6.2.0.1
 ## New features
   * **New commands**:
