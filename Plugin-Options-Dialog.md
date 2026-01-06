@@ -119,7 +119,7 @@ Function keys are entered in the box as **f** plus the number of the function, s
 
 ![Series of commands dialog](https://raw.githubusercontent.com/rsjaffe/MIDI2LR/gh-pages/images/DialogActions.png)
 
-In this dialog, you can set up a series of commands to execute with one button press. There are nine command sets you can program. In the app, these are located under the General tab of the command assignment dialog, as *Series of Commands* 1 through 16.
+In this dialog, you can set up a series of commands to execute with one button press. There are sixteen command sets you can program. In the app, these are located under the General tab of the command assignment dialog, as *Series of Commands* 1 through 16.
 
 To set this up, first identify the command abbreviations you want to use. These are documented in the [Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Commands) wiki page. Then, in the dialog, in the slot number you want to use for this set, type in the list of commands, each separated by a space or comma. Extra spaces are ignored, so format this as you wish. Then, in the app, assign the same number to a button. For example, if you use slot 1 in the dialog, assign *Series of commands 1* to a button.
 
