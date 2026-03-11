@@ -218,6 +218,7 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | Previous Photo |  *button* Abbreviation: `Prev`. |
 | Rotate left | Rotates all selected photos left. *button* Abbreviation: `RotateLeft`. |
 | Rotate right | Rotates all selected photos right. *button* Abbreviation: `RotateRight`. |
+| Rotate right — Rotate left | Rotate all selected photos right or left. Turning knob clockwise rotates right, counterclockwise left. Not suitable for controls with hard stops like faders. This command not usable in [Series of Commands](https://github.com/rsjaffe/MIDI2LR/wiki/Plugin-Options-Dialog#series-of-commands). Abbreviation: `RotateRightLeft`. |
 | Manual Update | Force an update of all develop settings in MIDI controller, even if MIDI2LR believes MIDI controller is up to date. Useful if controller out of sync with Lightroom (e.g., with layer changes). *button* Abbreviation: `FullRefresh`. |
 | Stop Server | Closes the MIDI2LR application. *button* Abbreviation: `CloseApp`. |
 
@@ -1054,9 +1055,8 @@ The tables below list all commands currently available in MIDI2LR for all submen
 | <a id="27">Reset Local Adjustments</a> |  |
 | ---- | ---- |
 | Reset Red-Eye | Delete red eye correction. *button* Abbreviation: `ResetRedeye`. |
-| Reset Spot Removal | Delete spot removal. *button* Abbreviation: `ResetSpotRem`. |
+| Reset $$$/ProvideFeedback/HealingCategory=healing | Delete healing corrections. *button* Abbreviation: `ResetHealing`. |
 | Reset Local Adjustments amount | Reset to default. *button* Abbreviation: `Resetlocal_Amount`. |
-| Reset Remove | Delete spot removal. *button* Abbreviation: `ResetSpotRem`. |
 | Reset Local Adjustments amount | Reset to default. *button* Abbreviation: `Resetlocal_Amount`. |
 | Reset Local Adjustments Exposure (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Exposure`. |
 | Reset Local Adjustments Contrast (PV 2 and PV 3+) | Reset to default. *button* Abbreviation: `Resetlocal_Contrast`. |

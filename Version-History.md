@@ -1,3 +1,13 @@
+# Version 6.3.0.1
+## Changes
+  * Reset Spot Removal now called Reset Healing, to correspond with terminology change in Lightroom. Presets with the prior command will automatically be converted but if you want the change to be remembered permanently, you must save the preset after loading it.
+  * New command: Rotate Right Left: when assigned to knob, will rotate right or left in 90 degree increments as you rotate the knob.
+## Bug fixes
+  * Local hue adjustment fixed.
+  * Minor bug fixes (probably unnoticed by most if not all users). For example, if two knobs mapped to repeating commands are moved simultaneously, updating is now smoother.
+  * A few translations updated (latest version of Lightroom uses different terminology for some items).
+## Known bugs in this release
+  * Local adjustments apply preset fails to apply point curve. I have a request in to Adobe to improve their API in this area.
 # Version 6.2.1.0
 ## Bug fix for 6.2.0.1
   * Removed local adjustments curve controls as they were non-functional.
