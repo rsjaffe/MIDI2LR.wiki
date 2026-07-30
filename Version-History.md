@@ -1,3 +1,6 @@
+# Version 6.3.1.0
+## Bug fixes
+ * This release fixes two concurrent operation bugs that may crash the program under certain rapid usage cases. All users should update to this version even if they have not yet encountered this issue.
 # Version 6.3.0.1
 ## Changes
   * Reset Spot Removal now called Reset Healing, to correspond with terminology change in Lightroom. Presets with the prior command will automatically be converted but if you want the change to be remembered permanently, you must save the preset after loading it.
